@@ -1,4 +1,4 @@
-Welcome to the Fiks-Arkiv protocol wiki!
+# Fiks-Arkiv V1 wiki
 
 ## Dokumentasjon
 
@@ -37,7 +37,7 @@ Noarks datamodell er hierarkisk med fire nivåer over mappe. Disse inngår dels 
 
 ## Valgt infrastruktur
 
-GeoIntegrasjon 2.0 baserer seg på asynkron meldingsutveksling. Dette vil si at avsender ikke kan forvente at det vil utføres en handling på bakgrunn av sendt melding med det samme, men at handlingen vil skje en gang i fremtiden.
+Fiks-Arkiv baserer seg på asynkron meldingsutveksling via Fiks-Protokoll plattformen. Dette vil si at avsender ikke kan forvente at det vil utføres en handling på bakgrunn av sendt melding med det samme, men at handlingen vil skje en gang i fremtiden.
 
 Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldinger ikke nødvendigvis blir utført med en gang, men at man får svar på meldingen på et senere tidspunkt. Det vil være 4 mulige utfall av en melding:
 - Svar som bekrefter at handlingen meldingen skulle utføre var vellykket
@@ -47,17 +47,17 @@ Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldin
 
 ![](https://ezzwuq.am.files.1drv.com/y4mWyYWe79WHYpmhLHSejZtLOgZq1lDBse8H4kuOjnLAln9j76KQ55KacJGaIWhAwcaBBv6m0xg-Fo4kqpr6GQFi2Vh17vZoqYVewDSE99DNJCtZ7eqzfGTex-a0I1VxmklYABdeA7Z8sjLjlq7C_yvYzsT9fOUUtNOkRSv7gt8iKl3459cR0F7qSeZAOoNdASyEm1lo1qbp007okgZ6j7ZMw)
 
-GeoIntegrasjon 2.0 vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
+Fiks-Arkiv vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
 
-Fiks IO er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan benyttes for å bygge prosesser på tvers av systemer og organisasjoner, for eksempel når et fagsystem skal arkivere et dokument i et arkivsystem eller spørre om informasjon som er lagret i et annet system. Dokumentasjon for hvordan du kommer i gang med FIKS IO finnes [her](https://ks-no.github.io/fiks-plattform/tjenester/fiksio/).
+Fiks-Protokoll (Fiks-IO) er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan benyttes for å bygge prosesser på tvers av systemer og organisasjoner, for eksempel når et fagsystem skal arkivere et dokument i et arkivsystem eller spørre om informasjon som er lagret i et annet system. Dokumentasjon for hvordan du kommer i gang med Fiks Protokoll finnes [her](https://developers.fiks.ks.no/tjenester/fiksprotokoll/).
 
 
-### GeoIntegrasjon 2.0 - eFormidling
-Arkivmeldingene som sendes er standardisert for å kunne sendes mellom GeoIntegrasjon og eFormidling uten at det er nødvendig å mappe mellom forskjellige formater underveis. Dette gjør at en statlig virksomhet kan sende en arkivmelding via sitt integrasjonspunkt til en kommunal varsomhets GeoIntegrasjon2.0 mottak via FIKS IO som vist i modellen under
+### Fiks-Arkiv - eFormidling
+Arkivmeldingene som sendes er standardisert for å kunne sendes mellom Fiks-Arkiv og eFormidling uten at det er nødvendig å mappe mellom forskjellige formater underveis. Dette gjør at en statlig virksomhet kan sende en arkivmelding via sitt integrasjonspunkt til en kommunal varsomhets GeoIntegrasjon2.0 mottak via FIKS IO som vist i modellen under
 
 ![](https://ezzzuq.am.files.1drv.com/y4mftMDZkavuac9m7cLYhGpkDvY3kO8GGvK5h6UqwOqsZJISefSeHwmHL4zSK1FGmv6KaBjcmsL0kJSU2lIg_WuuKRDiYEBHCviCX5-_NoKIHCIkn157Wc-UlmRlev5SHpSpadWxCMmHkQlpgM6dbCT2ZouHz1fy8Aps2GgIg2B-EMIZ0EANof58oJh3Jn0vFgwIBwBEPABUxEtB1qpcX7u6A)
 
-## GI Arkiv prinsipper
+## Fiks Arkiv prinsipper
 
 ![](https://lucid.app/publicSegments/view/da22b28b-e77b-4086-9b1d-a76c2fc595b8/image.png)
 
@@ -70,7 +70,14 @@ Siden hver bruker av Fiks IO kopler opp til Fiks IO som står sentralt, vil det 
 Hvert system må autentisere seg for å få tilgang til en konto i Fiks IO. Hver konto kan velge hvilken andre kontoer den vil motta meldinger fra. Autentisering foregår med maskinporten og Fiks autentisering. se https://ks-no.github.io for mer detaljer. 
 
 ### Asynkrone meldinger
-GI Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i framtida. En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkviering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høgt kan systemer gå ned og komme opp igjen før den utfører oppgaven. Fiks IO garanterer heller ikke at meldingen kommer fram eller at de kommer fram i den rekkefølgen de ble sendt, så klienten må da ha en egen sjekk på om det er komt svar og eventuelt prøve på nytt hvis det er fornuftig.
+Fiks Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i framtida. En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkviering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høgt kan systemer gå ned og komme opp igjen før den utfører oppgaven. Fiks IO garanterer heller ikke at meldingen kommer fram eller at de kommer fram i den rekkefølgen de ble sendt, så klienten må da ha en egen sjekk på om det er komt svar og eventuelt prøve på nytt hvis det er fornuftig.
+
+### Meldingstyper
+
+Protokollen Fiks Arkiv har et gitt antall meldingstyper som støttes. 
+
+[Les mer om meldingstypene her.](Meldingstyper)
+
 
 ### Protokoll versjoner
 Protokollen er versjonert, hvis du lurer på hvilken protokollversjon mottaker støtter kan en sjekke dette i FiksIO konto katalogen.
