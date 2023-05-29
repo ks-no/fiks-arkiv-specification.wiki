@@ -3,6 +3,26 @@
 Hver meldingstype som har innhold har et tilhørende skjema, med samme navn, som følger med i denne versjonen av protokollen.
 Mottat-melding f.eks. har ikke noe skjema da den ikke har noe innhold.
 
+## Kart over meldingstypene
+
+Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML
+
+### Forklaringer til meldingstyper.json
+
+**id**: Navn på meldingstypen.
+
+**harPayload**: Skal melding inneholde payload.
+
+**payloadFilnavn**: Navnet payload-filen skal ha. Payload er meldingen som skal være i henhold til skjemaet som tilhører denne meldingstypen.
+
+**kanSvareMed**: Meldingstyper denne meldingen kan svare med. Typisk en respons, kvittering, mottatt eller eventuelle feilmeldinger.
+
+**erSvarPaa**: Hvilken melding(er) er denne meldingen et svar på.
+
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Schema/V1/meldingstyper/meldingstyper.svg)
+
+
 ## Arkivering
  
 ### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.arkivmelding.xsd)
