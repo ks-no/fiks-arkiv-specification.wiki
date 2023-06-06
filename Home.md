@@ -78,6 +78,17 @@ Protokollen Fiks Arkiv har et gitt antall meldingstyper som støttes.
 
 [Les mer om meldingstypene her.](Meldingstyper)
 
+### Skjema
+
+Alle meldinger som har en xml-payload som er standardisert innenfor protokollen har et tilhørende skjema med eventuelle fellesskjema som inneholder felles datatyper.
+
+Skjema som tilhører en meldingstype sin payload har tilsvarende navn som meldingstypen.
+F.eks. har meldingstypen `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett` et tilhørende skjema med navn `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` som inkluderer skjemaet `metadatakatalog.xsd` med felles datatyper.
+
+Oversikt over skjema og hvilke felles skjema som er inkludert hvor:
+![skjema-oversikt](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.png)
+
+
 
 ### Protokoll versjoner
 Protokollen er versjonert, hvis du lurer på hvilken protokollversjon mottaker støtter kan en sjekke dette i FiksIO konto katalogen.
