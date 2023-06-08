@@ -37,7 +37,7 @@ Her er lenker til mer informasjon for meldingstypene som har payload og dermed t
 
 #### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater](no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater)
 
-#### [no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd)
+#### [no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett](no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett)
 
 #### [no.ks.fiks.arkiv.v1.arkivering.avskrivning.slett](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.avskrivning.slett.xsd)
 
