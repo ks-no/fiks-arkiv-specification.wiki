@@ -86,7 +86,7 @@ Skjema som tilhører en meldingstype sin payload har tilsvarende navn som meldin
 F.eks. har meldingstypen `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett` et tilhørende skjema med navn `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` som inkluderer skjemaet `metadatakatalog.xsd` med felles datatyper.
 
 Oversikt over skjema og hvilke felles skjema som er inkludert hvor:
-![skjema-oversikt](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.png)
+![skjema-oversikt](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.svg)
 
 
 

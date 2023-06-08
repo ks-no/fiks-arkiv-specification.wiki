@@ -24,13 +24,16 @@ Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML
 
 ## Meldingstypene som har tilhørende skjema
 
-Lenker til skjema for meldingstypene som har payload og dermed tilhørende xsd skjema i protokollen
+Oversikt over skjema og hvilke felles skjema som er inkludert hvor:
+![skjema-oversikt](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.svg)
+
+Her er lenker til mer informasjon for meldingstypene som har payload og dermed tilhørende xsd skjema i protokollen
 
 ### Arkivering
  
-#### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd)
+#### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett](no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett)
 
-#### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering.xsd)
+#### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering](no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering)
 
 #### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater.xsd)
 
