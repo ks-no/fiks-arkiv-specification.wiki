@@ -1,0 +1,19 @@
+# no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering
+
+## Formål 
+Kvittering for opprettet dokumentobjekt
+
+## Skjema
+
+[no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering.xsd)
+
+## Model
+
+Generert PlantUML model fra xsd skjema `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering.xsd`
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/dokumentobjekt/opprett/kvittering.svg)
+
+
+Generert PlantUML model fra xsd fellest skjema `metadatakatalog.xsd` som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.xsd` for datatyper.
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)

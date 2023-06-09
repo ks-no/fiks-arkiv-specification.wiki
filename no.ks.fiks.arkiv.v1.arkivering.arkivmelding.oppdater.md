@@ -20,7 +20,6 @@ Generert PlantUML model fra xsd fellest skjema `metadatakatalog.xsd` som er inkl
 
 Generert PlantUML model fra xsd fellest skjema `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater.xsd` for datatyper.
 
-
 ![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/opprett.svg)
 
 
