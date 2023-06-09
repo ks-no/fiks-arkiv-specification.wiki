@@ -5,7 +5,7 @@ Mottat-melding f.eks. har ikke noe skjema da den ikke har noe innhold.
 
 ## Kart over meldingstypene
 
-Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML
+Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML og viser hvilke meldingstyper som eksisterer i protokollen og hvordan meldingstypene henger sammen.
 
 ### Forklaringer til meldingstyper.json
 
@@ -24,10 +24,10 @@ Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML
 
 ## Meldingstypene som har tilhørende skjema
 
-Oversikt over skjema og hvilke felles skjema som er inkludert hvor:
+Oversikt over skjema og hvilke felles xsd-skjema med felles datatyper som er inkludert hvor:
 ![skjema-oversikt](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.svg)
 
-Her er lenker til mer informasjon for meldingstypene som har payload og dermed tilhørende xsd skjema i protokollen
+Her er lenker til mer informasjon med generert UML for meldingstypene som har payload og dermed tilhørende xsd skjema i protokollen
 
 ### Arkivering
  
@@ -48,28 +48,28 @@ Her er lenker til mer informasjon for meldingstypene som har payload og dermed t
 
 ### Innsyn
 
-#### [no.ks.fiks.arkiv.v1.innsyn.sok](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.sok.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.sok](no.ks.fiks.arkiv.v1.innsyn.sok)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet](no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum](no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler](no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.mappe.hent](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.mappe.hent.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.mappe.hent](no.ks.fiks.arkiv.v1.innsyn.mappe.hent)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat](no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.registrering.hent](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.registrering.hent.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.registrering.hent](no.ks.fiks.arkiv.v1.innsyn.registrering.hent)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat](no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent.xsd)
+#### [no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent](no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent)
 
 ### Feilmelding
 
-#### [no.ks.fiks.arkiv.v1.feilmelding.serverfeil](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.feilmelding.serverfeil.xsd)
+#### [no.ks.fiks.arkiv.v1.feilmelding.serverfeil](no.ks.fiks.arkiv.v1.feilmelding.serverfeil)
 
-#### [no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet.xsd)
+#### [no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet](no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet)
 
-#### [no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel.xsd)
+#### [no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel](no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel)

@@ -14,11 +14,11 @@ Generert PlantUML model fra xsd skjema `no.ks.fiks.arkiv.v1.arkivering.arkivmeld
 ![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/oppdater.svg)
 
 
-Generert PlantUML model fra xsd fellest skjema `metadatakatalog.xsd` som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater.xsd` for datatyper.
+Generert PlantUML model fra xsd felles skjema [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd) som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater.xsd` for datatyper.
 
 ![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
 
-Generert PlantUML model fra xsd fellest skjema `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater.xsd` for datatyper.
+Generert PlantUML model fra xsd felles skjema `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater.xsd` for datatyper.
 
 ![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/opprett.svg)
 
