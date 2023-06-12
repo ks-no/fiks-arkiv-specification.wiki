@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.innsyn.sok
+# Søk
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.sok`
 
 ## Formål 
 Søk i arkiv

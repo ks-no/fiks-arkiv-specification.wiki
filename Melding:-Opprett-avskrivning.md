@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett
+# Opprett avskrivning
+Meldingstype `no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett`
 
 ## Formål 
 Opprette avskrivning

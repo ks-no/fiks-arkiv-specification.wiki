@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat
+# Resultat for hent mappe
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat`
 
 ## Formål 
 Resultat for hent mappe. Herunder mappe og saksmappe

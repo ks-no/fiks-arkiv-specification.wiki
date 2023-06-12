@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.feilmelding.serverfeil
+# Feilmelding serverfeil 
+Meldingstype `no.ks.fiks.arkiv.v1.feilmelding.serverfeil`
 
 ## Formål 
 Feilmelding hvor noe har gått galt i mottakende system

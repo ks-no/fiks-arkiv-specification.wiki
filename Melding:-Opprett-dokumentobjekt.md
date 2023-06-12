@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett
+# Opprett dokumentobjekt
+Meldingstype: `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett`
 
 ## Formål 
 Opprette dokumentobjekt

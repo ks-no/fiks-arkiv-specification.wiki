@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel
+# Feilmelding ugyldigforespoersel
+Meldingstype: `no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel`
 
 ## Formål 
 Feilmelding hvor forespørsel er ugyldig, f.eks. ikke stemmer overens med regler i tilhørende xsd-skjema

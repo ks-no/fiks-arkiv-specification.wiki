@@ -1,7 +1,8 @@
-# no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler
+# Resultat for søk med resultattypen "noekler"
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler`
 
 ## Formål 
-Resultat for søk med resultattypen **noekler**. Det vil si at man bare ønsker å få nøkler tilbake i søkeresultat.
+Resultat for søk med resultattypen **noekler**. Det vil si at man bare ønsker å få nøkler tilbake i søkeresultatet.
 
 ## Skjema
 

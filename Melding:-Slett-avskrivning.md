@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.arkivering.avskrivning.slett
+# Slett avskrivning
+Meldingstype: `no.ks.fiks.arkiv.v1.arkivering.avskrivning.slett`
 
 ## Formål 
 Slette avskrivning

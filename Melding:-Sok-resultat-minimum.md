@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum
+# Resultat for søk med resultattypen "minimum"
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum`
 
 ## Formål 
 Resultat for søk med resultattypen **minimum**

@@ -1,7 +1,9 @@
-# no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering
+# Kvittering for opprett arkivmelding 
+Meldingstype: `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering`
 
 ## Formål 
-Kvittering for opprettet objekter i arkivet etter mottat `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett` melding 
+Kvittering for opprettet objekter i arkivet etter mottat `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett` melding. 
+Se 
 
 ## Skjema
 

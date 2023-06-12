@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater
+# Opprett arkivmelding
+Meldingstype: `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater`
 
 ## Formål 
 Oppdatere objekter i arkivet

@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.innsyn.registrering.hent
+#  Hent registrering
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.registrering.hent`
 
 ## Formål 
 Hente registrering. Herunder journalpost

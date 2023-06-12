@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.innsyn.mappe.hent
+# Hent mappe
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.mappe.hent`
 
 ## Formål 
 Hente mappe. Herunder mappe og saksmappe

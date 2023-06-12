@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet
+# Resultat for søk med resultattypen "utvidet"
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet`
 
 ## Formål 
 Resultat for søk med resultattypen **utvidet**. Det vil si at man ønsker utvidet data i søkeresultat.

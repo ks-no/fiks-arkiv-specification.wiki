@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat
+# Resultat for hent registrering
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat`
 
 ## Formål 
 Resultat for hent registrering. Herunder journalpost og registrering

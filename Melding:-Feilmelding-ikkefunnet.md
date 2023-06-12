@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet
+# Feilmelding ikkefunnet
+Meldingstype: `no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet`
 
 ## Formål 
 Feilmelding hvor det er gjort en forespørsel på et objekt som ikke finnes

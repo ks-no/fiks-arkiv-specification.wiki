@@ -1,4 +1,5 @@
-# no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent
+# Hent dokumentfil
+Meldingstype: `no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent`
 
 ## Formål 
 Hente dokumentfil
