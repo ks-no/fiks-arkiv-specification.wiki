@@ -17,6 +17,7 @@ Generert PlantUML model fra xsd skjema `no.ks.fiks.arkiv.v1.innsyn.sok.resultat.
 Generert PlantUML model fra xsd felles skjema [arkivstrukturMinimum.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/arkivstrukturMinimum.xsd) som er inkludert og brukes i `no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum.xsd` for datatyper.
 
 ![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/arkivstrukturMinimum.svg)
+For å se hele bildet i full størrelse gå direkte her til [SVG-filen for arkivstrukturMinimum](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/arkivstrukturMinimum.svg)
 
 
 
