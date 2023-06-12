@@ -26,50 +26,51 @@ Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML og viser hvi
 
 Oversikt over skjema og hvilke felles xsd-skjema med felles datatyper som er inkludert hvor:
 ![skjema-oversikt](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.svg)
+For å se hele bildet i full størrelse gå direkte her til [SVG-filen for alle skjema](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.svg)
 
 Her er lenker til mer informasjon med generert UML for meldingstypene som har payload og dermed tilhørende xsd skjema i protokollen
 
 ### Arkivering
  
-#### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett](Melding:-Opprett-arkivmelding)
+#### Opprett arkivmelding : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett](Melding:-Opprett-arkivmelding)
 
-#### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering](Melding:-Opprett-arkivmelding-kvittering)
+#### Opprett akrivmelding kvittering : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering](Melding:-Opprett-arkivmelding-kvittering)
 
-#### [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater](Melding:-Oppdater-arkivmelding)
+#### Oppdater arkivmelding : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater](Melding:-Oppdater-arkivmelding)
 
-#### [no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett](Melding:-Opprett-avskrivning)
+#### Opprett avskrivning : [no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett](Melding:-Opprett-avskrivning)
 
-#### [no.ks.fiks.arkiv.v1.arkivering.avskrivning.slett](Melding:-Slett-avskrivning)
+#### Slett avskrivning : [no.ks.fiks.arkiv.v1.arkivering.avskrivning.slett](Melding:-Slett-avskrivning)
 
-#### [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett](Melding:-Opprett-dokumentobjekt)
+#### Opprett dokumentobjekt : [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett](Melding:-Opprett-dokumentobjekt)
 
-#### [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering](Melding:-Opprett-dokumentobjekt-kvittering)
+#### Opprett dokumentobjekt kvittering : [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering](Melding:-Opprett-dokumentobjekt-kvittering)
 
 
 ### Innsyn
 
-#### [no.ks.fiks.arkiv.v1.innsyn.sok](Melding:-Sok)
+#### Søk : [no.ks.fiks.arkiv.v1.innsyn.sok](Melding:-Sok)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet](Melding:-Sok-resultat-utvidet)
+#### Søk resultat utvidet : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet](Melding:-Sok-resultat-utvidet)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum](Melding:-Sok-resultat-minimum)
+#### Søk resultat minimum : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum](Melding:-Sok-resultat-minimum)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler](Melding:-Sok-resultat-noekler)
+#### Søk resultat nøkler : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler](Melding:-Sok-resultat-noekler)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.mappe.hent](Melding:-Hent-mappe)
+#### Hent mappe : [no.ks.fiks.arkiv.v1.innsyn.mappe.hent](Melding:-Hent-mappe)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat](Melding:-Hent-mappe-resultat)
+#### Hent mappe resultat : [no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat](Melding:-Hent-mappe-resultat)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.registrering.hent](Melding:-Hent-registrering)
+#### Hent registrering : [no.ks.fiks.arkiv.v1.innsyn.registrering.hent](Melding:-Hent-registrering)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat](Melding:-Hent-registrering-resultat)
+#### Hent registrering resultat : [no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat](Melding:-Hent-registrering-resultat)
 
-#### [no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent](Melding:-Hent-dokumentfil)
+#### Hent dokumentfil : [no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent](Melding:-Hent-dokumentfil)
 
 ### Feilmelding
 
-#### [no.ks.fiks.arkiv.v1.feilmelding.serverfeil](Melding:-Feilmelding-serverfeil)
+#### Serverfeil : [no.ks.fiks.arkiv.v1.feilmelding.serverfeil](Melding:-Feilmelding-serverfeil)
 
-#### [no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet](Melding:-Feilmelding-ikkefunnet)
+#### Ikkefunnet : [no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet](Melding:-Feilmelding-ikkefunnet)
 
-#### [no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel](Melding:-Feilmelding-ugyldigforespoersel)
+#### Ugyldigforespørsel : [no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel](Melding:-Feilmelding-ugyldigforespoersel)

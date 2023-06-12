@@ -61,42 +61,31 @@ Arkivmeldingene som sendes er standardisert for å kunne sendes mellom Fiks-Arki
 
 ![](https://lucid.app/publicSegments/view/da22b28b-e77b-4086-9b1d-a76c2fc595b8/image.png)
 
-GI Arkiv bruker en meldingstjeneste som Fiks IO til å sende meldinger aynkront mellom to systemer. 
+Fiks Arkiv bruker en meldingstjeneste som Fiks Protokoll (Fiks IO) til å sende meldinger asynkront mellom to systemer. 
+Les gjerne mer om Fiks Protokoll og Fiks-IO [her](https://developers.fiks.ks.no/tjenester/fiksprotokoll/).
 
 ### Nettverk
-Siden hver bruker av Fiks IO kopler opp til Fiks IO som står sentralt, vil det kun være nødvendig med åpning mot Fiks IO for alle som bruker GI Arkiv.
+Siden hver bruker av Fiks Protokoll kopler opp til Fiks Protokoll som står sentralt, vil det kun være nødvendig med åpning mot Fiks Protokoll for alle som bruker GI Arkiv.
 
 ### Tilgangskontroll
-Hvert system må autentisere seg for å få tilgang til en konto i Fiks IO. Hver konto kan velge hvilken andre kontoer den vil motta meldinger fra. Autentisering foregår med maskinporten og Fiks autentisering. se https://ks-no.github.io for mer detaljer. 
+Hvert system må autentisere seg for å få tilgang til en konto i Fiks Protokoll. Hver konto kan velge hvilken andre kontoer den vil motta meldinger fra. Autentisering foregår med maskinporten og Fiks autentisering. se [developers.fiks.ks.no](https://developers.fiks.ks.no/) for mer detaljer. 
 
 ### Asynkrone meldinger
-Fiks Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i framtida. En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkviering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høgt kan systemer gå ned og komme opp igjen før den utfører oppgaven. Fiks IO garanterer heller ikke at meldingen kommer fram eller at de kommer fram i den rekkefølgen de ble sendt, så klienten må da ha en egen sjekk på om det er komt svar og eventuelt prøve på nytt hvis det er fornuftig.
+Fiks Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i framtida. En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkviering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høgt kan systemer gå ned og komme opp igjen før den utfører oppgaven. Fiks Protokoll garanterer heller ikke at meldingen kommer fram eller at de kommer fram i den rekkefølgen de ble sendt, så klienten må da ha en egen sjekk på om det er komt svar og eventuelt prøve på nytt hvis det er fornuftig.
 
-### Meldingstyper
+### Meldingstyper og skjema
 
-Protokollen Fiks Arkiv har et gitt antall meldingstyper som støttes. 
+Protokollen Fiks Arkiv har et gitt antall meldingstyper som støttes.
+
+Alle meldinger som har en xml-payload som er standardisert innenfor protokollen har et tilhørende skjema med eventuelle fellesskjema som inneholder felles datatyper.
 
 [Les mer om meldingstypene her.](Meldingstyper)
 
-### Skjema
 
-Alle meldinger som har en xml-payload som er standardisert innenfor protokollen har et tilhørende skjema med eventuelle fellesskjema som inneholder felles datatyper.
 
 Skjema som tilhører en meldingstype sin payload har tilsvarende navn som meldingstypen.
 F.eks. har meldingstypen `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett` et tilhørende skjema med navn `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` som inkluderer skjemaet `metadatakatalog.xsd` med felles datatyper.
 
 Oversikt over skjema og hvilke felles skjema som er inkludert hvor:
 ![skjema-oversikt](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.svg)
-
-
-
-### Protokoll versjoner
-Protokollen er versjonert, hvis du lurer på hvilken protokollversjon mottaker støtter kan en sjekke dette i FiksIO konto katalogen.
-
-Link til Gjennomgang av ulike brukstilfeller. - Mal For brukstilfelle - Arne.[Brukstilfeller](https://github.com/ks-no/fiks-arkiv-specification/wiki/Brukstilfeller)
-
-Meldingsprotokollen- med meldinger og klient bibliotek - Tor kjetil
-
-Implementasjon av grensesnittet – bruk av klient bibliotek - Tor kjetil
-
-Validator - godkjente system
+For å se hele bildet i full størrelse gå direkte her til [SVG-filen for alle skjema](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/xsd-schemas-overview.svg)

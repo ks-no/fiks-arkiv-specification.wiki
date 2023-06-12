@@ -1,28 +1,16 @@
 # Brukerhistorier
 
+**Merk**: Eksempelkode er ikke oppdatert for øyeblikket. Eksempelkoden skal opppdateres og flyttes til nytt sted for å lettere oppdateres ved justeringer av protkollen
+
 ## Mal for brukstilfelle
 
-Overskrift
+_Overskrift_
 
-Tekstlig beskrivelse av brukstilfelle med eventuelle forutsettninger.
+_Tekstlig beskrivelse av brukstilfelle med eventuelle forutsettninger._
 
-Detaljert beskrivelse av brukstilfelle
+_Detaljert beskrivelse av brukstilfelle_
 
-Link til eksempelkode
-
-### Eksempel
-
-Finn areal for rektangel
-
-Beregner areal for et rektangel. Bruker angir lengde og bredde programmet finner areal og viser dette.
-
-1) Bruker angir lengde
-2) Bruker angir bredde
-3) Programmet beregner areal som lengde multiplisert med bredde
-4) programmet skriver resultatet
-
-[Eksemplekode ](https://github.com/ks-no/fiks-arkiv-specification/wiki/Finn-areal-eksemplekode)
-
+_Link til eksempelkode_
 
 ## 1) Isy WinMap oppmålingsdialog
 Gjør ikke noe i fagsystemet
