@@ -32,7 +32,7 @@ Her er lenker til mer informasjon med generert UML for meldingstypene som har pa
 
 ### Arkivering
  
-#### Opprett arkivmelding : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett](Melding:-Opprett-arkivmelding)
+#### Opprett arkivmelding : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett](Melding-Opprett-arkivmelding)
 
 #### Opprett arkivmelding kvittering : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering](Melding:-Opprett-arkivmelding-kvittering)
 
