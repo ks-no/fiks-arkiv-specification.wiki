@@ -12,9 +12,9 @@ Opprette objekter i arkivet som mappe, saksmappe, journalpost, dokumentobjekt os
 
 Dokumentasjon for datatypene som brukes i skjemaet `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` og det inkluderte skjemaet `metadatakatalog.xsd` finnes på følgende sider:
 
-[Arkivmelding](Skjema-datatyper:-Opprett-arkivmelding.md)
+[Arkivmelding](Skjema-datatyper:-Opprett-arkivmelding)
 
-[Metadatakatalog](Skjema-datatyper:-Metadatakatalog.md)
+[Metadatakatalog](Skjema-datatyper:-Metadatakatalog)
 
 
 ## Model
