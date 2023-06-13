@@ -7,6 +7,10 @@ https://developers.fiks.ks.no/tjenester/fiksprotokoll/arkiv/
 
 Der finner man f.eks. lenker til Github prosjekter som hører sammen med protokollen.
 
+#### Her er direkte lenker til undersider for:
+### [Meldingstyper](Meldingstyper)
+### [Xsd-skjema dokumentasjon](Skjema-datatyper)
+
 ## Hovedobjektene i Fiks Arkiv
 Datamodellen følger Noark 5.
 Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden)
