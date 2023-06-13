@@ -19,7 +19,7 @@ Dokumentasjonen her inneholder både tekst og innhold hentet fra Noark-5 dokumen
 
 ## metadatakatalog
 
-### Felter
+### Felter:
 
 ---
 ### `ID` - M001-a
@@ -84,22 +84,236 @@ Ulike klassifikasjonssystemer innenfor samme arkivsystem kan inneholde en eller 
 ---
 ### `mappeID` - M003
 #### Definisjon
-Entydig identifikasjon av klassen innenfor klassifikasjonssystemet.
-
+Entydig identifikasjon av mappen innenfor det arkivet mappen tilhører. Andre arkiver innenfor samme arkivsystem, kan inneholde en eller flere av de samme kodene. Koden kan være rent nummerisk, men kan også ha en logisk oppbygning. Merk at mappeID er identisk med kombinasjonen saksår og sekvensnummer (oftest bare kalt "saksnummer") i Noark 4, se kommentarfeltet.
 #### Arkivenhet
-_klasse_
+_mappe_
 
 #### Kilde
-Alle klasser i et klassifikasjonssystem opprettes vanligvis når et arkivsystem tas i bruk. Men enkelte løsninger kan tillate at det opprettes nye klasser ved behov (mest aktuelt ved objektbasert klassifikasjon).
+Registreres automatisk av systemet etter interne regler
 
 #### Arv
-I hierarkiske klassifikasjonssystemer (f.eks. statens arkivnøkkel) skal en underordnet klasse arve og aggregere (slå sammen) identifikasjonen fra alle overordnede klasser, se kommentar nedenfor.
+Ja til registrering og aggregeres i M004 registreringsID
 
 #### Betingelser
 Skal ikke kunne endres
 
 #### Kommentarer
-Ulike klassifikasjonssystemer innenfor samme arkivsystem kan inneholde en eller flere av de samme identifikasjonene. Identifikasjonen kan være rent nummerisk, men kan også være alfanumerisk og ha et logisk meningsinnhold. Merk at klasseID er identisk med begrepene ordningsverdi og arkivkode i Noark 4.
+Saksår og sekvensnummer er ikke lenger obligatorisk identifikasjon i Noark 5, men det anbefales at dette mønsteret fremdeles brukes i sakarkiver. I slike tilfeller skal verdien i mappeID også kopieres til de to metadataelementene M011 saksaar og M012 sakssekvensnummer i saksmappen. Grunnen til dette er at det i noen tilfeller er nødvendig å skille de to elementene i saksnummeret, f.eks. ved sortering og i tjenestegrensesnittet.
+
+---
+### `registreringsID` - M004
+#### Definisjon
+Entydig identifikasjon av registreringen innenfor arkivet. Andre arkiver innenfor samme system kan inneholde den samme koden. Koden kan være rent nummerisk, men kan også ha en logisk oppbygging. Merk at registreringsID er identisk med saksår og sekvensnummer (oftest bare kalt "saksnummer") i kombinasjon med "dokumentnummer" i Noark 4, se kommentar.
+
+#### Arkivenhet
+_basisregistrering_
+
+#### Kilde
+Registreres automatisk av systemet etter interne regler
+
+#### Arv
+Kan arve M003 mappeID fra mappe og kombinere det med dokumentnummer
+
+#### Betingelser
+Skal normalt ikke kunne endres. Ved flytting til en annen mappe, kan endring av `registreringsID` forekomme.
+
+#### Kommentarer
+Saksnummer og dokumentnummer (f.eks. 2011/3869-8, dvs. dokumentnummer 8 i saksnummer 2011/3869) er ikke lenger obligatorisk identifikasjon i Noark 5, men det anbefales at dette mønsteret fremdeles brukes i sakarkiver. I slike tilfeller skal verdien for "dokumentnummer" kopieres til M015 journalpostnummer i journalposten.
+
+---
+### `versjonsnummer` - M005
+#### Definisjon
+Identifikasjon av versjoner innenfor ett og samme dokument.
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk når en ny versjon arkiveres
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal ikke endres. Den eldste versjonen skal ha det laveste nummeret. Dersom arkiverte versjoner er slettet (gjelder ikke siste versjon), vil dette skape "huller" i nummerrekkefølgen.
+
+#### Kommentarer
+Versjonsnummer gjelder bare arkiverte versjoner. Annen versjons- håndtering ligger i komplett Noark, og genererer ikke metadata skal følge med i et arkivuttrekk.
+
+---
+### `arkivskaperID` - M006
+#### Definisjon
+Unik ID for arkivskaperen
+
+#### Arkivenhet
+_arkiv_
+
+#### Kilde
+Registreres manuelt ved opprettelsen av arkivet
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Kan være organisasjonsnummer (Brønnøysundregistrene) eller annen identifikasjon avtalt med arkivdepotet
+
+---
+### `dokumentnummer` - M007
+#### Definisjon
+Identifikasjon av dokumentene innenfor en registrering
+
+#### Arkivenhet
+_dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk av systemet
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+Dokumentnummeret avgjør i hvilken rekkefølge dokumentene vises i brukergrensesnittet. Normalt skal hoveddokument vises før vedleggene.
+
+---
+### `moetenummer` - M008
+#### Definisjon
+Identifikasjon av møter som et utvalg har avholdt, viser rekkefølgene på møtene
+
+#### Arkivenhet
+_moetemappe_
+
+#### Kilde
+Registreres automatisk av systemet, eventuelt også manuelt
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `sakspartID` - M010
+#### Definisjon
+Unik ID for en sakspart
+
+#### Arkivenhet
+_sakspart_
+
+#### Kilde
+Registreres manuelt når sakspart opprettes
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Kan være personnummer eller annen identifikasjon
+
+---
+### `saksaar` - M011
+#### Definisjon
+Inngår i M003 mappeID. Viser året saksmappen ble opprettet.
+
+#### Arkivenhet
+_saksmappe_
+
+#### Kilde
+Registreres automatisk når saksmappen opprettes
+
+#### Arv
+Kopieres fra M003 mappeID
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+Se kommentar under M012 sakssekvensnummer
+
+--
+### `sakssekvensnummer` - M012
+#### Definisjon
+Inngår i M003 mappeID. Viser rekkefølgen når saksmappen ble opprettet innenfor året.
+
+#### Arkivenhet
+_saksmappe_
+
+#### Kilde
+Registreres automatisk når saksmappen opprettes
+
+#### Arv
+Kopieres fra M003 mappeID
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+Kombinasjonen saksår og sakssekvensnummer er ikke obligatorisk, men anbefales brukt i sakarkiver.
+
+--
+### `journalaar` - M013
+#### Definisjon
+Viser året journalposten ble opprettet
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk når journalposten opprettes
+
+#### Arv
+Kombineres med M014 journalsekvensnummer, se kommentar under denne
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+
+--
+### `journalsekvensnummer` - M014
+#### Definisjon
+Viser rekkefølgen når journalposten ble opprettet under året
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk når journalposten opprettes
+
+#### Arv
+Kombineres med M013 journalaar
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+Kombinasjonen journalår og sekvensnummer er ikke obligatorisk, men anbefales brukt i sakarkiver. Noen rapporter er sortert på denne kombinasjonen, f.eks. løpende- og offentlig journal. Dersom journalår og sekvensnummer ikke brukes, må kronologiske utskrifter sorteres etter andre kriterier (f.eks. journalpostens opprettetDato). I Noark 4 skal sekvensnummeret vises før journalåret (f.eks. 25367/2011) for at det ikke skal blandes sammen med saksnummeret som har året først.
+
+--
+### `journalpostnummer` - M015
+#### Definisjon
+Inngår i M004 journalpostID. Viser rekkefølgen journalpostene ble opprettet innenfor saksmappen, f.eks. 2011/3869-8 (dokument nr. 8 i sak 2011/3869).
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk når journalposten opprettes
+
+#### Arv
+Kombineres med M003 mappeID
+
+#### Betingelser
+Skal normalt ikke endres, men ved flytting til en annen saksmappe kan journalposten få et nytt nummer (fordi det inngår i en annen nummerrekkefølge i denne mappen).
+
+#### Kommentarer
+Er ikke obligatorisk, men anbefales brukt i sakarkiver. Dersom journalpostnummer ikke brukes, må andre kriterier kunne identifisere journalpostenes rekkefølge innenfor saksmappen.
 
 ---
 ### `arkivdelstatus` - M051
