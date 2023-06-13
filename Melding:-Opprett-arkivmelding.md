@@ -8,6 +8,13 @@ Opprette objekter i arkivet som mappe, saksmappe, journalpost, dokumentobjekt os
 
 [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd)
 
+### Datatyper i skjema
+
+Dokumentasjon for datatypene som brukes i skjemaet `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` og det inkluderte skjemaet `metadatakatalog.xsd` finnes på følgende sider.
+- [Arkivmelding](Skjema-datatyper:-Opprett-arkivmelding.md)
+- [Metadatakatalog](Skjema-datatyper:-Metadatakatalog.md)
+
+
 ## Model
 
 Her vises en generert PlantUML datamodel fra xsd skjema `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd`
