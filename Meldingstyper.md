@@ -32,45 +32,45 @@ Her er lenker til mer informasjon med generert UML for meldingstypene som har pa
 
 ### Arkivering
  
-#### Opprett arkivmelding : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett](Melding_Opprett_arkivmelding)
+#### Opprett arkivmelding : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett](Melding:-Opprett-arkivmelding)
 
-#### Opprett arkivmelding kvittering : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering](Melding_Opprett_arkivmelding_kvittering)
+#### Opprett arkivmelding kvittering : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering](Melding:-Opprett-arkivmelding-kvittering)
 
-#### Oppdater arkivmelding : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater](Melding_Oppdater_arkivmelding)
+#### Oppdater arkivmelding : [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.oppdater](Melding:-Oppdater-arkivmelding)
 
-#### Opprett avskrivning : [no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett](Melding_Opprett_avskrivning)
+#### Opprett avskrivning : [no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett](Melding:-Opprett-avskrivning)
 
-#### Slett avskrivning : [no.ks.fiks.arkiv.v1.arkivering.avskrivning.slett](Melding_Slett_avskrivning)
+#### Slett avskrivning : [no.ks.fiks.arkiv.v1.arkivering.avskrivning.slett](Melding:-Slett-avskrivning)
 
-#### Opprett dokumentobjekt : [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett](Melding_Opprett_dokumentobjekt)
+#### Opprett dokumentobjekt : [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett](Melding:-Opprett-dokumentobjekt)
 
-#### Opprett dokumentobjekt kvittering : [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering](Melding_Opprett_dokumentobjekt_kvittering)
+#### Opprett dokumentobjekt kvittering : [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering](Melding:-Opprett-dokumentobjekt-kvittering)
 
 
 ### Innsyn
 
-#### Søk : [no.ks.fiks.arkiv.v1.innsyn.sok](Melding_Sok)
+#### Søk : [no.ks.fiks.arkiv.v1.innsyn.sok](Melding:-Sok)
 
-#### Søk resultat utvidet : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet](Melding_Sok_resultat_utvidet)
+#### Søk resultat utvidet : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.utvidet](Melding:-Sok-resultat-utvidet)
 
-#### Søk resultat minimum : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum](Melding_Sok_resultat_minimum)
+#### Søk resultat minimum : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.minimum](Melding:-Sok-resultat-minimum)
 
-#### Søk resultat nøkler : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler](Melding_Sok_resultat_noekler)
+#### Søk resultat nøkler : [no.ks.fiks.arkiv.v1.innsyn.sok.resultat.noekler](Melding:-Sok-resultat-noekler)
 
-#### Hent mappe : [no.ks.fiks.arkiv.v1.innsyn.mappe.hent](Melding_Hent_mappe)
+#### Hent mappe : [no.ks.fiks.arkiv.v1.innsyn.mappe.hent](Melding:-Hent-mappe)
 
-#### Hent mappe resultat : [no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat](Melding_Hent_mappe_resultat)
+#### Hent mappe resultat : [no.ks.fiks.arkiv.v1.innsyn.mappe.hent.resultat](Melding:-Hent-mappe-resultat)
 
-#### Hent registrering : [no.ks.fiks.arkiv.v1.innsyn.registrering.hent](Melding_Hent_registrering)
+#### Hent registrering : [no.ks.fiks.arkiv.v1.innsyn.registrering.hent](Melding:-Hent-registrering)
 
-#### Hent registrering resultat : [no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat](Melding_Hent_registrering_resultat)
+#### Hent registrering resultat : [no.ks.fiks.arkiv.v1.innsyn.registrering.hent.resultat](Melding:-Hent-registrering-resultat)
 
-#### Hent dokumentfil : [no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent](Melding_Hent_dokumentfil)
+#### Hent dokumentfil : [no.ks.fiks.arkiv.v1.innsyn.dokumentfil.hent](Melding:-Hent-dokumentfil)
 
 ### Feilmelding
 
-#### Serverfeil : [no.ks.fiks.arkiv.v1.feilmelding.serverfeil](Melding_Feilmelding_serverfeil)
+#### Serverfeil : [no.ks.fiks.arkiv.v1.feilmelding.serverfeil](Melding:-Feilmelding-serverfeil)
 
-#### Ikkefunnet : [no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet](Melding_Feilmelding_ikkefunnet)
+#### Ikkefunnet : [no.ks.fiks.arkiv.v1.feilmelding.ikkefunnet](Melding:-Feilmelding-ikkefunnet)
 
-#### Ugyldigforespørsel : [no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel](Melding_Feilmelding_ugyldigforespoersel)
+#### Ugyldigforespørsel : [no.ks.fiks.arkiv.v1.feilmelding.ugyldigforespoersel](Melding:-Feilmelding-ugyldigforespoersel)
