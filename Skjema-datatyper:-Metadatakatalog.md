@@ -134,7 +134,7 @@ Kodeliste eksempel:
 
 #### Kommentarer
 Arkivdeler som avleveres skal ha status "Avsluttet periode".
-Se gjerne kodelister fra GI-standarden [her](/images/gi-kodelister.png).
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
@@ -172,7 +172,7 @@ Kodeliste eksempel:
 
 #### Kommentarer
 Saksmapper som avleveres skal ha status "Avsluttet" eller "Utgår".
-Se gjerne kodelister fra GI-standarden [her](/images/gi-kodelister.png).
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 
@@ -209,7 +209,7 @@ Ingen obligatoriske typer. Aktuelle kode/beskrivelser kan f.eks. være:
 
 
 #### Kommentarer
-Se gjerne kodelister fra GI-standarden [her](./images/gi-kodelister.png).
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
