@@ -236,7 +236,7 @@ Skal ikke kunne endres
 #### Kommentarer
 Se kommentar under M012 sakssekvensnummer
 
---
+---
 ### `sakssekvensnummer` - M012
 #### Definisjon
 Inngår i M003 mappeID. Viser rekkefølgen når saksmappen ble opprettet innenfor året.
@@ -256,7 +256,7 @@ Skal ikke kunne endres
 #### Kommentarer
 Kombinasjonen saksår og sakssekvensnummer er ikke obligatorisk, men anbefales brukt i sakarkiver.
 
---
+---
 ### `journalaar` - M013
 #### Definisjon
 Viser året journalposten ble opprettet
@@ -275,7 +275,7 @@ Skal ikke kunne endres
 
 #### Kommentarer
 
---
+---
 ### `journalsekvensnummer` - M014
 #### Definisjon
 Viser rekkefølgen når journalposten ble opprettet under året
@@ -295,7 +295,7 @@ Skal ikke kunne endres
 #### Kommentarer
 Kombinasjonen journalår og sekvensnummer er ikke obligatorisk, men anbefales brukt i sakarkiver. Noen rapporter er sortert på denne kombinasjonen, f.eks. løpende- og offentlig journal. Dersom journalår og sekvensnummer ikke brukes, må kronologiske utskrifter sorteres etter andre kriterier (f.eks. journalpostens opprettetDato). I Noark 4 skal sekvensnummeret vises før journalåret (f.eks. 25367/2011) for at det ikke skal blandes sammen med saksnummeret som har året først.
 
---
+---
 ### `journalpostnummer` - M015
 #### Definisjon
 Inngår i M004 journalpostID. Viser rekkefølgen journalpostene ble opprettet innenfor saksmappen, f.eks. 2011/3869-8 (dokument nr. 8 i sak 2011/3869).
