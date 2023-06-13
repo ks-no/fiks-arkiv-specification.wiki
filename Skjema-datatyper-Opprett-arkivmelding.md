@@ -18,13 +18,15 @@ Oppdatering eller endring på et arkivert objekt gjøres ved egen meldingstype.
 ## Innhold
 
 Dokumentasjonen her er gruppert på objekter (complexType) i arkivmeldingen som f.eks. arkivmelding, mappe, saksmappe, journalpost, osv.
+Under hvert objekt (complexType) listes **Felter** under objektet.
 
+---
 ## arkivmelding 
 Arkivmelding er topp objektet for arkivmelding meldingstypen og inneholder det som skal registreres av mapper og registreringer.
 
 **Arv:** Nei
 
-### Felter
+### Felter:
 
 ### `system`
 #### Definisjon
@@ -53,6 +55,7 @@ Liste med `mappe` objekter og typer som arver fra `mappe`. Kan inneholde 0 til m
 #### Definisjon
 Liste med `registrering` objekter og typer som arver fra `registrering`. Kan inneholde 0 til mange. Se mer om `registrering` lenger nede.
 
+---
 
 ## mappe
 
@@ -61,129 +64,104 @@ En mappe kan inneholde andre mapper eller registreringer.
 
 **Arv:** Nei
 
-### Felter
+### Felter: 
 
----
 ### `systemID`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `mappeID`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `referanseForelderMappe`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `tittel`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `offentligTittel`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `beskrivelse`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `noekkelord`
 #### Definisjon
 Liste med `noekkelord`. Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `dokumentmedium`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `oppbevaringssted`
 #### Definisjon
 Liste med `oppbevaringssted`. Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `opprettetDato`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `opprettetAv`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `avsluttetDato`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `avsluttetAv`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `arkivdel`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `virksomhetsspesifikkeMetadata`
 #### Definisjon
 Definert som xs:anyType og er ikke bundet til noen datatype. Åpent for virksomhet å sette metadata om mappe.
 
----
 ### `part`
 #### Definisjon
 Liste med parter. Se mer om datatypen [`part` her]() 
 
----
 ### `kryssreferanse`
 #### Definisjon
 Liste med kryssreferanser. Se mer om datatypen [`kryssreferanse` her]()
 
----
 ### `merknad`
 #### Definisjon
 Liste med merknader. Se mer om datatypen [`merknad` her]()
 
----
 ### `skjerming`
 #### Definisjon
 Se mer om datatypen [`skjerming` her]()
 
----
 ### `gradering`
 #### Definisjon
 Se mer om datatypen [`gradering` her]()
 
----
 ### `klassifikasjon`
 #### Definisjon
 Se mer om datatypen [`klassifikasjon` her]()
 
----
 ### `referanseEksternNoekkel`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
 
----
 ### `mappe`
 #### Definisjon
 Liste med mapper under denne mappen.
 
----
 ### `registrering`
 #### Definisjon
 Liste med registreringer under denne mappen.
 
----
 ### `mappetype`
 #### Definisjon
 Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
@@ -197,10 +175,10 @@ Saksmappe arver felter fra forelder typen `mappe`.
 
 **Arv:** `mappe`
 
-### Felter
+### Felter:
 *flere felter kommer*
 
----
+--- 
 
 ## registrering
 Her er feltene for objektet registrering. 
@@ -210,6 +188,7 @@ Her er feltene for objektet registrering.
 *felter kommer*
 
 ---
+
 ## journalpost
 Her er feltene for objektet journalpost. Se også forelder typen `registrering` for arvet felter.
 
@@ -218,12 +197,12 @@ Her er feltene for objektet journalpost. Se også forelder typen `registrering` 
 *felter kommer*
 
 ---
+
 ## korrespondansepart
 Her er feltene for objektet korrespondansepart.
 
 **Arv:** Nei
 
----
 ### Felter
 
 ### `korrespondansepartID`
@@ -239,7 +218,5 @@ Definerer om korrespondansepart er behandlingsansvarlig. Valgfritt felt hvor def
 Default verdi skal være **false**.
 
 *Flere felter kommer*
-
-
 
 
