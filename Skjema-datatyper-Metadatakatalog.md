@@ -316,6 +316,144 @@ Skal normalt ikke endres, men ved flytting til en annen saksmappe kan journalpos
 Er ikke obligatorisk, men anbefales brukt i sakarkiver. Dersom journalpostnummer ikke brukes, må andre kriterier kunne identifisere journalpostenes rekkefølge innenfor saksmappen.
 
 ---
+### `tittel` - M020
+#### Definisjon
+Tittel eller navn på arkivenheten
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _klassifikasjonssystem_, _klasse_, _mappe_, _basisregistrering_, _dokumentbeskrivelse_ (ikke _registrering_ og _dokumentobjekt_), forekommer også i _presedens_
+
+#### Kilde
+Registreres manuelt eller hentes automatisk fra innholdet i arkivdokumentet. Ja fra klassetittel dersom alle mapper skal ha samme tittel som klassen. Kan også hentes automatisk fra et fagsystem.
+
+#### Arv
+Kan eventuelt arves fra klasse, se ovenfor
+
+#### Betingelser
+Skal normalt ikke kunne endres etter at enheten er lukket, eller dokumentene arkivert
+
+#### Kommentarer
+For saksmappe og journalpost vil dette tilsvare "Sakstittel" og "Dokumentbeskrivelse". Disse navnene kan beholdes i grensesnittet.
+
+---
+### `beskrivelse` - M021
+#### Definisjon
+Tekstlig beskrivelse av arkivenheten
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _klassifikasjonssystem_, _klasse_, _mappe_, _basisregistrering_, _dokumentbeskrivelse_ (ikke _registrering_ og _dokumentobjekt_), forekommer også i arkivskaper og _presedens_
+
+#### Kilde
+Registreres manuelt 
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Tilsvarende attributt finnes ikke i Noark 4 (men noen tabeller hadde egne attributter for merknad som kunne brukes som et beskrivelsesfelt)
+
+---
+### `noekkelord` - M022
+#### Definisjon
+Nøkkeord eller stikkord som beskriver innholdet i enheten
+
+#### Arkivenhet
+_klasse_, _mappe_, _basisregistrering_
+
+#### Kilde
+Registreres vanligvis ved oppslag fra liste (f.eks. en tesaurus). Kan også registreres automatisk på grunnlag av dokumentinnhold eller integrering med fagsystem.
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Nøkkelord kan brukes for å forbedre mulighetene for søking og gjenfinning. Nøkkelord skal ikke erstatte klassifikasjon.
+
+---
+### `arkivskaperNavn` - M023
+#### Definisjon
+Navn på organisasjonen som har skapt arkivet
+
+#### Arkivenhet
+_arkiv_
+
+#### Kilde
+Registreres manuelt ved opprettelsen av arkivet.
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `forfatter` - M024
+#### Definisjon
+Navn på person (eller eventuelt organisasjon) som har forfattet eller skapt dokumentet.
+
+#### Arkivenhet
+_basisregistrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk av systemet, automatisk fra innholdet i dokumentet eller manuelt
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Sakarkiver har tradisjonelt ikke noen forfatter på journalposten, men kan eventuelt ha det på dokumentbeskrivelsen. I en journalpost vil derfor forfatter vanligvis være forstått som M307 saksbehandler (utgående og organinterne dokumenter) eller eventuelt M400 korrespondansepartNavn (ved inngående dokumenter). Fagsystemer uten korrespondansedokumenter bør normal ha en forfatter. Her kan personnavn eventuelt erstattes med en kilde (f.eks. et system).
+
+---
+### `offentligTittel` - M025
+#### Definisjon
+Offentlig tittel på arkivenheten, ord som skal skjermes er fjernet fra innholdet i tittelen (erstattet med ******)
+
+#### Arkivenhet
+_mappe_, _basisregistrering_
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+Obligatorisk i arkivuttrekk dersom tittelen inneholder ord som skal skjermes, jf. M504 skjermingMetadata.
+
+#### Kommentarer
+I løpende og offentlig journaler skal også offentligTittel være med dersom ord i tittelfeltet skal skjermes.
+
+---
+### `arkivstatus` - M050
+#### Definisjon
+Status til arkivet
+
+#### Arkivenhet
+_arkiv_
+
+#### Kilde
+Registreres manuelt når arkivet opprettes eller ved skifte av status.
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier: 
+- "Opprettet"
+- "Avsluttet"
+
+Skifte av status kan bare utføres av autoriserte personer.
+
+#### Kommentarer
+I løpende og offentlig journaler skal også offentligTittel være med dersom ord i tittelfeltet skal skjermes.
+
+
+---
 ### `arkivdelstatus` - M051
 #### Definisjon
 Status til den arkivperioden som arkivdelen omfatter
@@ -348,6 +486,7 @@ Kodeliste eksempel:
 
 #### Kommentarer
 Arkivdeler som avleveres skal ha status "Avsluttet periode".
+
 Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
@@ -386,9 +525,181 @@ Kodeliste eksempel:
 
 #### Kommentarer
 Saksmapper som avleveres skal ha status "Avsluttet" eller "Utgår".
+
 Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
+---
+### `journalstatus` - M053
+#### Definisjon
+Status til journalposten, dvs. om dokumentet er registrert, under behandling eller endelig arkivert.
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk gjennom forskjellig saksbehandlings- funksjonalitet, eller overstyres manuelt.
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier: 
+- "Journalført"
+- "Ferdigstilt fra saksbehandler" 
+- "Godkjent av leder"
+- "Ekspedert"
+- "Arkivert"
+- "Utgår"
+- "Midlertidig registrering av innkommende dokument"
+- "Saksbehandler har registrert innkommende dokument"
+- "Reservert dokument"
+
+Skifte av status kan bare utføres av autoriserte personer.
+
+Kodeliste eksempel:
+
+| kode | beskrivelse                                       |
+|------|---------------------------------------------------|
+| J    | Journalført                                       |
+| F    | Ferdigstilt fra saksbehandler                     |
+| G    | Godkjent av leder                                 |
+| E    | Ekspedert                                         |
+| A    | Arkivert                                          |
+| U    | Utgår                                             |
+| M    | Midlertidig registrering av innkommende dokument  |
+| S    | Saksbehandler har registrert innkommende dokument |
+| R    | Reservert dokument                                |
+
+#### Kommentarer
+Journalposter som avleveres skal ha status "Arkivert" eller "Utgår".
+
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
+
+---
+### `dokumentstatus` - M054
+#### Definisjon
+Status til dokumentet
+
+#### Arkivenhet
+_dokumentbeskrivelse_
+
+#### Kilde
+Kan endres automatisk ved endring i saksstatus eller journalstatus.
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Dokumentet er under redigering" 
+- "Dokumentet er ferdigstilt"
+
+
+Kodeliste eksempel:
+
+| kode | beskrivelse                                       |
+|------|---------------------------------------------------|
+| B    | Dokumentet er under redigering                    |
+| F    | Dokumentet er ferdigstilt                         |
+
+#### Kommentarer
+Dokumentbeskrivelser som avlevers skal ha status "Dokumentet er ferdigstilt".
+
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
+
+---
+### `moeteregistreringsstatus` - M055
+#### Definisjon
+Status til møteregistreringen
+
+#### Arkivenhet
+_moeteregistrering_
+
+#### Kilde
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Valgfrie verdier, eksempler:
+- "Ferdig behandlet av utvalget"
+- "Utsatt til nytt møte i samme utvalg"
+- "Sendt tilbake til foregående utvalg"
+
+#### Kommentarer
+
+
+---
+### `presedensstatus` - M056
+#### Definisjon
+Informasjon om presedensen er gjeldende eller foreldet
+
+#### Arkivenhet
+_saksmappe_ eller _journalpost_
+
+#### Kilde
+Registreres manuelt ved foreldelse
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Gjeldende"
+- "Foreldet"
+
+
+Kodeliste eksempel:
+
+| kode | beskrivelse |
+|------|-------------|
+| G    | Gjeldende   |
+| F    | Foreldet    |
+
+#### Kommentarer
+
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
+
+---
+### `journalposttype` - M082
+#### Definisjon
+Navn på type journalpost
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk av systemet eller manuelt
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Inngående dokument"
+- "Utgående dokument"
+- "Organinternt dokument for oppfølging"
+- "Organinternt dokument uten oppfølging"
+- "Saksframlegg"
+
+| kode         | beskrivelse                           |
+|--------------|---------------------------------------|
+| I            | Inngående dokument                    |
+| U            | Utgående dokument                     |
+| N            | Organinternt dokument for oppfølging  |
+| X            | Organinternt dokument uten oppfølging |
+| S            | Saksframlegg                          |
+
+
+#### Kommentarer
+Tilsvarer "Noark dokumenttype" i Noark 4
+
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
 ### `dokumenttype` - M083
