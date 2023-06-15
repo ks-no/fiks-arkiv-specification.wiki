@@ -29,7 +29,7 @@ Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forv
 
 ## Øvrige hovedobjekter i Noark 5
 
-Noarks datamodell er hierarkisk med fire nivåer over mappe. Disse inngår dels som referanser fra mappe/saksmappe i GeoIntegrasjon:
+Noarks datamodell er hierarkisk med fire nivåer over mappe. Disse inngår dels som referanser fra mappe/saksmappe i Fiks Arkiv:
 
 **Arkiv** er øverste nivå og samler alt som en organisasjon arkiverer.
 
@@ -54,12 +54,6 @@ Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldin
 Fiks-Arkiv vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
 
 Fiks-Protokoll (Fiks-IO) er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan benyttes for å bygge prosesser på tvers av systemer og organisasjoner, for eksempel når et fagsystem skal arkivere et dokument i et arkivsystem eller spørre om informasjon som er lagret i et annet system. Dokumentasjon for hvordan du kommer i gang med Fiks Protokoll finnes [her](https://developers.fiks.ks.no/tjenester/fiksprotokoll/).
-
-
-### Fiks-Arkiv - eFormidling
-Arkivmeldingene som sendes er standardisert for å kunne sendes mellom Fiks-Arkiv og eFormidling uten at det er nødvendig å mappe mellom forskjellige formater underveis. Dette gjør at en statlig virksomhet kan sende en arkivmelding via sitt integrasjonspunkt til en kommunal varsomhets GeoIntegrasjon2.0 mottak via FIKS IO som vist i modellen under
-
-![](https://ezzzuq.am.files.1drv.com/y4mftMDZkavuac9m7cLYhGpkDvY3kO8GGvK5h6UqwOqsZJISefSeHwmHL4zSK1FGmv6KaBjcmsL0kJSU2lIg_WuuKRDiYEBHCviCX5-_NoKIHCIkn157Wc-UlmRlev5SHpSpadWxCMmHkQlpgM6dbCT2ZouHz1fy8Aps2GgIg2B-EMIZ0EANof58oJh3Jn0vFgwIBwBEPABUxEtB1qpcX7u6A)
 
 ## Fiks Arkiv prinsipper
 

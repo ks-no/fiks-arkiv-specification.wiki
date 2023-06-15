@@ -651,7 +651,6 @@ Obligatoriske verdier:
 - "Gjeldende"
 - "Foreldet"
 
-
 Kodeliste eksempel:
 
 | kode | beskrivelse |
@@ -686,6 +685,8 @@ Obligatoriske verdier:
 - "Organinternt dokument uten oppfølging"
 - "Saksframlegg"
 
+Kodeliste eksempel:
+
 | kode         | beskrivelse                           |
 |--------------|---------------------------------------|
 | I            | Inngående dokument                    |
@@ -693,7 +694,6 @@ Obligatoriske verdier:
 | N            | Organinternt dokument for oppfølging  |
 | X            | Organinternt dokument uten oppfølging |
 | S            | Saksframlegg                          |
-
 
 #### Kommentarer
 Tilsvarer "Noark dokumenttype" i Noark 4
@@ -737,6 +737,199 @@ Ingen obligatoriske typer. Aktuelle kode/beskrivelser kan f.eks. være:
 Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
+---
+### `merknadstype` - M084
+#### Definisjon
+Navn på type merknad
+
+#### Arkivenhet
+_mappe_, _basisregistrering_ og _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk av systemet eller manuelt
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være: 
+- "Merknad fra saksbehandler"
+- "Merknad fra leder"
+- "Merknad fra arkivansvarlig"
+
+Kodeliste eksempel:
+
+| kode         | beskrivelse                |
+|--------------|----------------------------|
+| MS           | Merknad fra saksbehandler  |
+| ML           | Merknad fra leder          |
+| MA           | Merknad fra arkivansvarlig |
+
+
+#### Kommentarer
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
+
+--
+### `moeteregistreringstype` - M085
+#### Definisjon
+Navn på type møteregistrering
+
+#### Arkivenhet
+_moeteregistrering_
+
+#### Kilde
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være: 
+- "Møteinnkalling"
+- "Saksframlegg"
+- "Saksprotokoll"
+- "Møteprotokoll"
+- "Saksliste"
+- "Offentlig saksliste"
+- "Vedlegg til møtesak"
+
+Kodeliste eksempel:
+
+| kode | beskrivelse          |
+|------|----------------------|
+| MI   | Møteinnkalling       |
+| SF   | Saksframlegg         |
+| SP   | Saksprotokoll        |
+| MP   | Møteprotokoll        |
+| SL   | Saksliste            |
+| OL   | Offentlig saksliste  |
+| VL   | Vedlegg til møtesak  |
+
+--
+### `klassifikasjonstype` - M086
+#### Definisjon
+Type klassifikasjonssystem
+
+#### Arkivenhet
+_klassifikasjonssystem_
+
+#### Kilde
+Registreres manuelt ved opprettelse av klassifikasjonssystem
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være: 
+- "Gårds- og bruksnummer"
+- "Funksjonsbasert, hierarkisk"
+- "Emnebasert, hierarkisk arkivnøkkel"
+- "Emnebasert, ett nivå"
+- "K-koder"
+- "Mangefasettert, ikke hierarki"
+- "Objektbasert" 
+- "Fødselsnummer"
+
+Kodeliste eksempel:
+
+| kode | beskrivelse                        |
+|------|------------------------------------|
+| GBN  | Gårds- og bruksnummer              |
+| FH   | Funksjonsbasert, hierarkisk        |
+| EH   | Emnebasert, hierarkisk arkivnøkkel |
+| E1   | Emnebasert, ett nivå               |
+| KK   | K-koder                            |
+| MF   | Mangefasettert, ikke hierarki      |
+| UO   | Objektbasert                       |
+| PNR  | Fødselsnummer                      |
+
+
+#### Kommentarer
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
+
+--
+### `korrespondanseparttype` - M087
+#### Definisjon
+Type korrespondansepart
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk knyttet til funksjonalitet i forbindelse med opprettelse av journalpost, kan også registreres manuelt
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier: 
+- "Avsender"
+- "Mottaker"
+- "Kopimottaker"
+- "Gruppemottaker"
+- "Intern avsender"
+- "Intern mottaker"
+- "Intern kopimottaker"
+
+Kodeliste eksempel:
+
+| kode | beskrivelse         |
+|------|---------------------|
+| EA   | Avsender            |
+| EM   | Mottaker            |
+| EK   | Kopimottaker        |
+| GM   | Gruppemottaker      |
+| IA   | Intern avsender     |
+| IM   | Intern mottaker     |
+| IK   | Intern kopimottaker |
+
+
+#### Kommentarer
+Korrespondansetype forekommer én gang innenfor objektet korrespondansepart, men denne kan forekomme flere ganger innenfor en journalpost.
+
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
+
+--
+### `moetesakstype` - M088
+#### Definisjon
+Type korrespondansepart
+
+#### Arkivenhet
+_moeteregistrering_
+
+#### Kilde
+Registreres automatisk knyttet til funksjonalitet i forbindelse med opprettelse av journalpost, kan også registreres manuelt
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Foreslåtte verdier: 
+- "Politisk sak"
+- "Delegert møtesak"
+- "Referatsak" 
+- "Interpellasjon"
+
+Kodeliste eksempel:
+
+| kode | beskrivelse         |
+|------|---------------------|
+| EA   | Avsender            |
+| EM   | Mottaker            |
+| EK   | Kopimottaker        |
+| GM   | Gruppemottaker      |
+| IA   | Intern avsender     |
+| IM   | Intern mottaker     |
+| IK   | Intern kopimottaker |
+
+
+#### Kommentarer
+Korrespondansetype forekommer én gang innenfor objektet korrespondansepart, men denne kan forekomme flere ganger innenfor en journalpost.
+
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 ---
 ### `kode` - FIKS-ARKIV-001
 #### Definisjon
