@@ -9,7 +9,7 @@ Der finner man f.eks. lenker til Github prosjekter som hører sammen med protoko
 
 #### Her er direkte lenker til undersider for:
 ### [Meldingstyper](Meldingstyper)
-### [Xsd-skjema dokumentasjon](Skjema-datatyper)
+### [Xsd-skjema dokumentasjon](Skjema-Datatyper)
 
 ## Hovedobjektene i Fiks Arkiv
 Datamodellen følger Noark 5.

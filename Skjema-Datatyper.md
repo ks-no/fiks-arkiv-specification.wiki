@@ -2,6 +2,6 @@
 Her er liste over dokumentasjonssider for hvert skjema.
 Dokumentasjonssiden kommer med mer informasjon om feltene og datatypene i skjema. 
 
-## [metadatakatalog.xsd](Skjema-datatyper-Metadatakatalog)
+## [metadatakatalog.xsd](Skjema-Datatyper-Metadatakatalog)
 
-## [no.ks.fiks.arkiv.v1.arivmelding.opprett.xsd](Skjema-datatyper-Opprett-arkivmelding)
+## [no.ks.fiks.arkiv.v1.arivmelding.opprett.xsd](Skjema-Datatyper-Opprett-Arkivmelding)
