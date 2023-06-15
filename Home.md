@@ -66,10 +66,12 @@ Les gjerne mer om Fiks Protokoll og Fiks-IO [her](https://developers.fiks.ks.no/
 Siden hver bruker av Fiks Protokoll kopler opp til Fiks Protokoll som står sentralt, vil det kun være nødvendig med åpning mot Fiks Protokoll for alle som bruker GI Arkiv.
 
 ### Tilgangskontroll
-Hvert system må autentisere seg for å få tilgang til en konto i Fiks Protokoll. Hver konto kan velge hvilken andre kontoer den vil motta meldinger fra. Autentisering foregår med maskinporten og Fiks autentisering. se [developers.fiks.ks.no](https://developers.fiks.ks.no/) for mer detaljer. 
+Hvert system må autentisere seg for å få tilgang til en konto i Fiks Protokoll. Hver konto kan velge hvilke andre kontoer den vil motta meldinger fra. Autentisering foregår med maskinporten og Fiks autentisering. se [developers.fiks.ks.no](https://developers.fiks.ks.no/) for mer detaljer. 
 
 ### Asynkrone meldinger
-Fiks Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i framtida. En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkviering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høgt kan systemer gå ned og komme opp igjen før den utfører oppgaven. Fiks Protokoll garanterer heller ikke at meldingen kommer fram eller at de kommer fram i den rekkefølgen de ble sendt, så klienten må da ha en egen sjekk på om det er komt svar og eventuelt prøve på nytt hvis det er fornuftig.
+Fiks Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i fremtiden. 
+En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkivering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høyt kan systemer gå ned og komme opp igjen før den utfører oppgaven. 
+Fiks Protokoll garanterer heller ikke at meldingen kommer fram eller at de kommer fram i den rekkefølgen de ble sendt, så klienten må da ha en egen sjekk på om det er kommet svar og eventuelt prøve på nytt hvis det er fornuftig.
 
 ### Meldingstyper og skjema
 
