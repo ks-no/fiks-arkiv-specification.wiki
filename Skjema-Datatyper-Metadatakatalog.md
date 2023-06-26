@@ -770,7 +770,7 @@ Kodeliste eksempel:
 Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
---
+---
 ### `moeteregistreringstype` - M085
 #### Definisjon
 Navn på type møteregistrering
@@ -805,7 +805,7 @@ Kodeliste eksempel:
 | OL   | Offentlig saksliste  |
 | VL   | Vedlegg til møtesak  |
 
---
+---
 ### `klassifikasjonstype` - M086
 #### Definisjon
 Type klassifikasjonssystem
@@ -848,7 +848,7 @@ Kodeliste eksempel:
 Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
---
+---
 ### `korrespondanseparttype` - M087
 #### Definisjon
 Type korrespondansepart
@@ -891,10 +891,10 @@ Korrespondansetype forekommer én gang innenfor objektet korrespondansepart, men
 Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
---
+---
 ### `moetesakstype` - M088
 #### Definisjon
-Type korrespondansepart
+Navn på type møtesak
 
 #### Arkivenhet
 _moeteregistrering_
@@ -914,22 +914,249 @@ Foreslåtte verdier:
 
 Kodeliste eksempel:
 
-| kode | beskrivelse         |
-|------|---------------------|
-| EA   | Avsender            |
-| EM   | Mottaker            |
-| EK   | Kopimottaker        |
-| GM   | Gruppemottaker      |
-| IA   | Intern avsender     |
-| IM   | Intern mottaker     |
-| IK   | Intern kopimottaker |
+| kode | beskrivelse                  |
+|------|------------------------------|
+| PS   | Politisk sak                 |
+| SD   | Delegert møtesak             |
+| RS   | Referatsak                   |
+| FO   | Forespørsel (interpellasjon) |
 
 
 #### Kommentarer
-Korrespondansetype forekommer én gang innenfor objektet korrespondansepart, men denne kan forekomme flere ganger innenfor en journalpost.
+Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
+Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
+
+---
+### `slettingstype` - M089
+#### Definisjon
+Navn på hvilket objekt som er slettet
+
+#### Arkivenhet
+_arkivdel_, _dokumentbeskrivelse_
+
+#### Kilde
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Sletting av produksjonsformat"
+- "Sletting av tidligere versjon"
+- "Sletting av variant med sladdet informasjon" 
+- "Sletting av hele innholdet i arkivdelen"
+
+Kodeliste eksempel:
+
+| kode | beskrivelse                                 |
+|------|---------------------------------------------|
+| SP   | Sletting av produksjonsformat               |
+| SV   | Sletting av tidligere versjon               |
+| SS   | Sletting av variant med sladdet informasjon |
+| SA   | Sletting av hele innholdet i arkivdelen     |
+
+
+#### Kommentarer
+Siste versjon av et dokument skal vanligvis ikke kunne slettes. Sletting av innholdet i en arkivdel skal bare kunne utføres av autorisert personale.
 
 Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/kodelister/gi-kodelister.png).
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
+
+---
+### `saksdato` - M100
+#### Definisjon
+Datoen saken er opprettet
+
+#### Arkivenhet
+_saksmappe_
+
+#### Kilde
+Settes automatisk til samme dato som _M600 opprettetDato_
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal kunne endres manuelt inntil saksmappen avsluttes
+
+#### Kommentarer
+
+---
+### `journaldato` - M101
+#### Definisjon
+Datoen journalposten er opprettet/arkivert
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Settes automatisk til samme dato som _M600 opprettetDato_. Oppdateres til _M604 arkivertDato_ når dokumentene som tilhørere journalposten arkiveres.
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal kunne endres manuelt inntil arkivering
+
+#### Kommentarer
+
+---
+### `moetedato` - M102
+#### Definisjon
+Datoen når et utvalgsmøte blir avholdt
+
+#### Arkivenhet
+_moetemappe_
+
+#### Kilde
+Registreres manuelt ved opprettelsen av en møtemappe
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal kunne endres manuelt inntil arkivering
+
+#### Kommentarer
+
+---
+### `dokumentetsDato` - M103
+#### Definisjon
+Dato som er påført selve dokumentet
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Datoen hentes automatisk fra dokumentet, eller registreres manuelt
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal kunne endres manuelt inntil arkivering
+
+#### Kommentarer
+Kan brukes både for inngående, utgående og organinterne dokumenter
+
+---
+### `mottattDato` - M104
+#### Definisjon
+Dato et eksternt dokument ble mottatt
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres manuelt eller automatisk av systemet ved elektronisk kommunikasjon
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal ikke kunne endres ved automatisk registrering, dato for mottak av fysiske dokumenter skal kunne endres inntil arkivering
+
+#### Kommentarer
+Merk at mottattDato ikke behøver å være identisk med _M600 opprettetDato_
+
+---
+### `sendtDato` - M105
+#### Definisjon
+Dato et internt produsert dokument ble sendt/ekspedert
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres manuelt eller automatisk av systemet ved elektronisk kommunikasjon
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal ikke kunne endres ved automatisk registrering, dato for forsendelse av fysiske dokumenter skal kunne endres inntil arkivering
+
+#### Kommentarer
+
+---
+### `utlaantDato` - M106
+#### Definisjon
+Dato når en fysisk saksmappe eller journalpost ble utlånt
+
+#### Arkivenhet
+_saksmappe_, _journalpost_
+
+#### Kilde
+Registreres manuelt ved utlån
+
+#### Arv
+Nei
+
+#### Betingelser
+Utlån skal også kunne registreres etter at en saksmappe er avsluttet, eller etter at dokumentene i en journalpost ble arkivert.
+
+#### Kommentarer
+Det er ikke spesifisert noen dato for tilbakelevering. Tilbakelevering kan markeres ved at _M106 utlaantDato_ slettes. Det er ingen krav om obligatorisk logging av utlån av fysiske dokumenter.
+
+---
+### `arkivperiodeStartDato` - M107
+#### Definisjon
+Dato for starten av en arkivperiode
+
+#### Arkivenhet
+_arkivdel_
+
+#### Kilde
+Settes automatisk til samme dato som M600 opprettetDato
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal kunne endres manuelt
+
+#### Kommentarer
+Det kan tenkes tilfeller hvor startdatoen ikke er identisk med datoen arkivdelen ble opprettet
+
+---
+### `arkivperiodeSluttDato` - M108
+#### Definisjon
+Dato for slutten av en arkivperiode
+
+#### Arkivenhet
+_arkivdel_
+
+#### Kilde
+Settes automatisk til samme dato som _M602 avsluttetDato_
+
+#### Arv
+Nei
+
+#### Betingelser
+Skal kunne endres manuelt
+
+#### Kommentarer
+Det kan forekomme tilfeller hvor sluttdatoen ikke er identisk med datoen arkivdelen ble avsluttet.
+
+---
+### `forfallsdato` - M109
+#### Definisjon
+Dato som angir fristen for når et inngående dokument må være besvart
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres manuelt
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Forfallsdato kan være angitt som en betingelse i det inngående dokumentet
+
 ---
 ### `kode` - FIKS-ARKIV-001
 #### Definisjon
