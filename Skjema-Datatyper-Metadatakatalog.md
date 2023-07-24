@@ -1158,6 +1158,541 @@ Nei
 Forfallsdato kan være angitt som en betingelse i det inngående dokumentet
 
 ---
+### `offentlighetsvurdertDato` - M110
+#### Definisjon
+Datoen da offentlighetsvurdering ble foretatt
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk knyttet til funksjonalitet for skjerming
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Dato for offentlighetsvurdering kan brukes dersom inngående dokumenter automatisk blir midlertidig skjermet ved mottak, og offentlighetsvurderingen skjer på et litt senere tidspunkt.
+
+---
+### `presedensDato` - M111
+#### Definisjon
+Datoen på presedensen
+
+#### Arkivenhet
+_saksmappe_ eller _journalpost_
+
+#### Kilde
+Registreres manuelt ved opprettelse av presedens, men bør også kunne hentes automatisk fra M103 dokumentetsDato på journalposten presedensen opprettes på.
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `journalStartDato` - M112
+#### Definisjon
+Startdato for journalutskriftene som inngår i avleveringspakken.
+
+#### Arkivenhet
+Egne filer med journalutskrift for løpende og offentlig journal:
+loependeJournal.xml og offentligJournal.xml.
+
+#### Kilde
+Registreres når avleveringspakken produseres
+
+#### Arv
+Nei
+
+#### Betingelser
+Startdato skal selekteres på M101 journaldato
+
+#### Kommentarer
+Startdatoen vil vanligvis være identisk med M107 arkivperiodeStartdato
+
+---
+### `journalSluttDato` - M113
+#### Definisjon
+Sluttdato for journalutskriftene som inngår i avleveringspakken.
+
+#### Arkivenhet
+Egne filer med journalutskrift for løpende og offentlig journal:
+loependeJournal.xml og offentligJournal.xml.
+
+#### Kilde
+Registreres når avleveringspakken produseres
+
+#### Arv
+Nei
+
+#### Betingelser
+Sluttdato skal selekteres på M101 journaldato
+
+#### Kommentarer
+Sluttdatoen vil vanligvis være identisk med M108 arkivperiodeSluttdato
+
+---
+### `referanseForloeper` - M202
+#### Definisjon
+Referanse til den arkivdelen som er forløper for denne arkivdelen, dvs. inneholder forrige arkivperiode.
+
+#### Arkivenhet
+_arkivdel_
+
+#### Kilde
+Registreres automatisk når arkivdelen som er arvtaker opprettes
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `referanseArvtaker` - M203
+#### Definisjon
+Referanse til den arkivdelen som er arvtaker for denne arkivdelen, dvs.
+inneholder neste arkivperiode.
+
+#### Arkivenhet
+_arkivdel_
+
+#### Kilde
+Registreres automatisk når det opprettes en arkivdel som defineres som arvtaker til en eksisterende arkivdel
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `referanseArkivdel` - M208
+#### Definisjon
+Referanse til arkivdelen som denne arkivenheten er tilknyttet
+
+#### Arkivenhet
+_mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk, kan overstyres manuelt
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Alle mapper skal ha referanse til arkivdel (selv om tilhørigheten til arkivdel også kan finnes via klasse og klassifikasjonssystem). En mappe, registrering eller en dokumentbeskrivelse som har en annen skjerming, kassasjonsbestemmelse eller dokumentmedium (fysisk/elektronisk) enn resten av dokumentene som tilhører arkivdelen, kan ha referanse til en annen arkivdel som inneholder informasjon om disse "unntakene". Slike arkivdeler vil ikke ha egne barn (dvs. underordnede arkivenheter). Merk at selv om disse arkivenhetene har referanse til en "tom" arkivdel, tilhører de indirekte også den arkivdelen som er utgangspunktet for den hierarkiske arkivstrukturen. Opplysninger om skjerming, kassasjonsbestemmelse og dokumentmedium skal arves fra arkivenheten det refereres til. Slik arv skal da overstyre arven gjennom selve arkivstrukturen. Et eksempel: Alle saksmapper som tilhører en bestemt klasse skal kasseres etter 10 år, unntatt de organinterne dokumentene som skal bevares. Disse dokumentene kan da automatisk tilordnes en annen arkivdel når journalposter med organinterne dokumenter opprettes.
+
+---
+### `referanseSekundaerKlassifikasjon` - M209
+#### Definisjon
+Referanse til sekundærklassifikasjon. Kan også referere til flere enn én sekundær klassifikasjon (tertiærklassifikasjon osv.)
+
+#### Arkivenhet
+_saksmappe_
+
+#### Kilde
+Registreres automatisk ved klassifikasjon
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Kan også brukes for å bygge opp mangefasettert klassifikasjon og kommunenes klassifikasjonssystem "K-kodene".
+
+---
+### `referanseTilMappe` - M210
+#### Definisjon
+Kryssreferanse til en _mappe_ fra en annen _mappe_ eller _basisregistrering_
+
+#### Arkivenhet
+_mappe_, _basisregistrering_
+
+#### Kilde
+Registreres automatisk når kryssreferanse opprettes
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `referanseTilRegistrering` - M212
+#### Definisjon
+Kryssreferanse til en _basisregistrering_ fra en annen _basisregistrering_ eller _mappe_
+
+#### Arkivenhet
+_mappe_, _basisregistrering_
+
+#### Kilde
+Registreres automatisk når kryssreferanse opprettes
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `referanseAvskrivesAvJournalpost` - M215
+#### Definisjon
+Referanse til en eller flere journalposter som avskriver denne journalposten
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres manuelt eller automatisk ved avskrivning
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `referanseDokumentfil` - M218
+#### Definisjon
+Referanse til filen som inneholder det elektroniske dokumentet som dokumentobjektet beskriver
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk når et dokument tilknyttes en registrering, når det arkiveres flere versjoner av et dokument, når det lages en egen variant av dokumentet og når dokumentet konverteres til nye formater
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Referansen skal være en "sti" (dvs. også inneholde katalogstrukturen) til filnavnet som gjør det mulig å identifisere riktig fil i et arkivuttrekk. Stien skal angis relativt i forhold til filen arkivstruktur.xml.
+
+---
+### `referanseTilKlasse` - M219
+#### Definisjon
+Referanse til en annen klasse
+
+#### Arkivenhet
+_klasse_
+
+#### Kilde
+Registreres vanligvis manuelt når klassifikasjonssystemet opprettes
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Kryssreferansen kan gå til en eller flere klasser innenfor samme klassifikasjonssystem, og til en eller flere klasser i andre klassifika- sjonssystem. Kan brukes for å knytte sammen beslektede klasser som ikke kan utledes fra det hierarkiske klassifikasjonssystemet.
+
+---
+### `referanseForrigeMoete` - M221
+#### Definisjon
+Referanse til forrige utvalgsmøte
+
+#### Arkivenhet
+_moetemappe_
+
+#### Kilde
+Registreres manuelt
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Kan brukes dersom et møte går over flere dager
+
+---
+### `referanseNesteMoete` - M222
+#### Definisjon
+Referanse til neste utvalgsmøte
+
+#### Arkivenhet
+_moetemappe_
+
+#### Kilde
+Registreres manuelt
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Kan brukes dersom et møte går over flere dager
+
+---
+### `referanseTilMoeteregistrering` - M223
+#### Definisjon
+Referanse til en annen møteregistrering
+
+#### Arkivenhet
+_moeteregistrering_
+
+#### Kilde
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Kan brukes for å knytte sammen dokumenter som tilhører samme "møtesak" (Møtemappen har ikke noe eget nivå for møtesaker.)
+
+---
+### `referanseFraMoeteregistrering` - M224
+#### Definisjon
+Referanse fra en annen møteregistrering
+
+#### Arkivenhet
+_moeteregistrering_
+
+#### Kilde
+
+#### Arv
+Nei
+
+#### Betingelser
+
+#### Kommentarer
+Kan brukes for å knytte sammen dokumenter som tilhører samme "møtesak"
+
+---
+### `dokumentmedium` - M300
+#### Definisjon
+Angivelse av om arkivenheten inneholder fysiske dokumenter, elektroniske dokumenter eller en blanding av fysiske og elektroniske dokumenter
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _mappe_, _basisregistrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Arves fra overordnet nivå, kan overstyres manuelt
+
+#### Arv
+Nei
+
+#### Betingelser
+Obligatoriske verdier:
+- "Fysisk arkiv"
+- "Elektronisk arkiv"
+- "Blandet fysisk og elektronisk arkiv"
+
+#### Kommentarer
+Obligatorisk ved blanding av fysisk og elektronisk arkiv. Er hele arkivet enten fysisk eller elektronisk, er det tilstrekkelig med verdi på arkivnivå. Er en hel arkivdel enten fysisk eller elektronisk, er det tilstrekkelig å angi det på arkivdelnivå. Dersom underordnede arkivdeler inneholder både fysiske og elektroniske dokumenter, må informasjon om dette arves nedover i hierarkiet. Se også kommentar til M208 referanseArkivdel.
+
+---
+### `dokumentmedium` - M300
+#### Definisjon
+Angivelse av om arkivenheten inneholder fysiske dokumenter, elektroniske dokumenter eller en blanding av fysiske og elektroniske dokumenter
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _mappe_, _basisregistrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Arves fra overordnet nivå, kan overstyres manuelt
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Fysisk medium"
+- "Elektronisk arkiv"
+- "Blandet fysisk og elektronisk arkiv"
+
+Kodeliste eksempel:
+
+| kode | beskrivelse                          |
+|------|--------------------------------------|
+| F    | Fysisk medium                        |
+| E    | Elektronisk arkiv                    |
+| B    | Blandet fysisk og elektronisk arkiv" |
+
+#### Kommentarer
+Obligatorisk ved blanding av fysisk og elektronisk arkiv. Er hele arkivet enten fysisk eller elektronisk, er det tilstrekkelig med verdi på arkivnivå. Er en hel arkivdel enten fysisk eller elektronisk, er det tilstrekkelig å angi det på arkivdelnivå. Dersom underordnede arkivdeler inneholder både fysiske og elektroniske dokumenter, må informasjon om dette arves nedover i hierarkiet. Se også kommentar til M208 _referanseArkivdel_.
+
+---
+### `oppbevaringssted` - M301
+#### Definisjon
+Stedet hvor de fysiske dokumentene oppbevares. Kan være angivelse av rom, hylle, skap osv. Overordnede arkivdeler (f.eks. en arkivdel) kan oppbevares på flere steder.
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _mappe_, _basisregistrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Arves fra overordnet nivå, kan overstyres manuelt
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Fysiske dokumenters plassering skal ellers gå fram av arkivstrukturen. Fysiske dokumenter i et sakarkiv skal i utgangspunktet være ordnet i overordnede omslag (f.eks. hengemapper) etter stigende klasseID. Innenfor hver av disse skal omslagene skal dokumentene ligge i fysiske saksmapper som er ordnet etter stigende mappeID. Innenfor saksmappene skal dokumentene være ordnet etter stigende journalpostnummer ("dokumentnummer"). Vedlegg skal legges sammen med tilhørende hoveddokument.
+
+---
+### `partNavn` - M302
+#### Definisjon
+Navn på virksomhet eller person som er part
+
+#### Arkivenhet
+_saksmappe_
+
+#### Kilde
+Registreres manuelt eller automatisk fra fagsystem
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `partRolle` - M303
+#### Definisjon
+Angivelse av rollen til parten
+
+#### Arkivenhet
+_saksmappe_
+
+#### Kilde
+Registreres manuelt eller automatisk fra fagsystem
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+
+#### Betingelser
+Her er det mange tenkelige roller avhengig av type sak, f.eks. 
+- Klient
+- Pårørende 
+- Formynder
+- Advokat
+
+Kodeliste eksempel:
+
+| kode | beskrivelse     |
+|------|-----------------|
+| K    | Klient          |
+| P    | Pårørende arkiv |
+| F    | Formynder       |
+| A    | Advokat         |
+
+#### Kommentarer
+
+---
+### `antallVedlegg` - M304
+#### Definisjon
+Antall fysiske vedlegg til et fysisk hoveddokument
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres manuelt
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `administrativEnhet` - M305
+#### Definisjon
+Identifikator til avdeling, kontor eller annen administrativ enhet som har ansvaret for saksbehandlingen
+
+#### Arkivenhet
+_saksmappe_, _journalpost_, _moeteregistrering_
+
+#### Kilde
+Registreres automatisk f.eks. på grunnlag av innlogget bruker, kan overstyres
+
+#### Arv
+[_identifikatorer_](#identifikatorer---fiks-arkiv-002)
+
+#### Betingelser
+
+#### Kommentarer
+Merk at på journalpostnivå grupperes administrativEnhet sammen med M307 saksbehandler inn i korrespondansepart. Dette muliggjør individuell behandling når det er flere mottakere, noe som er særlig aktuelt ved organinterne dokumenter som skal følges opp.
+
+
+---
+### `saksansvarlig` - M306
+#### Definisjon
+Identifikator til saksansvarlig
+
+#### Arkivenhet
+_saksmappe_
+
+#### Kilde
+Registreres automatisk på grunnlag av innlogget bruker eller annen saksbehandlingsfunksjonalitet (f.eks. saksfordeling), kan overstyres manuelt
+
+#### Arv
+[_identifikatorer_](#identifikatorer---fiks-arkiv-002)
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `saksbehandler` - M307
+#### Definisjon
+Identifikator til saksbehandler
+
+#### Arkivenhet
+_journalpost_, _moeteregistrering_
+
+#### Kilde
+Registreres automatisk på grunnlag av innlogget bruker eller annen saksbehandlingsfunksjonalitet (f.eks. saksfordeling), kan overstyres manuelt.
+
+#### Arv
+[_identifikatorer_](#identifikatorer---fiks-arkiv-002)
+
+#### Betingelser
+
+#### Kommentarer
+Merk at saksbehandler grupperes inn i korrespondansepart på journalpostnivå. Se kommentar til M305 _administrativEnhet_.
+
+---
+### `journalenhet` - M308
+#### Definisjon
+Navn på enhet som har det arkivmessige ansvaret for kvalitetssikring av arkivdanningen, og eventuelt registrering (journalføring) og arkivering av fysiske dokumenter
+
+#### Arkivenhet
+_saksmappe_, _journalpost_
+
+#### Kilde
+Registreres automatisk på grunnlag av innlogget bruker, kan overstyres manuelt
+
+#### Arv
+Ja fra _saksmappe_ til _journalpost_
+
+#### Betingelser
+Er ikke lenger obligatorisk i Noark 5. Journalenhet er helt uavhengig av administrativ enhet. Kan f.eks. brukes som seleksjonskriterium ved produksjon av rapporter. Det anbefales ikke å knytte tilgangsrettigheter til journalenhet.
+
+#### Kommentarer
+
+---
 ### `kode` - FIKS-ARKIV-001
 #### Definisjon
 Kode er basen for felter som f.eks. dokumenttype som er av typen kode. Disse har da verdier fra kodelister.
@@ -1174,3 +1709,18 @@ Elementet **kode** er en kort identifkator mens **beskrivelse** kan være en len
 
 #### Kommentarer
 Elementet **kode** er den som er påkrevd og er typisk en forkortelse for hva den representerer. 
+
+---
+### `identifikatorer` - FIKS-ARKIV-002
+#### Definisjon
+Inneholder forskjellige identifikatorer som "navn", "identifikator" (kan være fra annet system som f.eks. AD), "epostadresse" og "initialer"
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
