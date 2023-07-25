@@ -1693,6 +1693,1225 @@ Er ikke lenger obligatorisk i Noark 5. Journalenhet er helt uavhengig av adminis
 #### Kommentarer
 
 ---
+### `utlaantTil` - M309
+#### Definisjon
+Navnet på person som har lånt en fysisk saksmappe
+
+#### Arkivenhet
+_saksmappe_, _journalpost_
+
+#### Kilde
+Registreres manuelt ved utlån
+
+#### Arv
+
+#### Betingelser
+Utlån skal også kunne registreres etter at en saksmappe er avsluttet, eller at dokumentene i en journalpost ble arkivert
+
+#### Kommentarer
+
+---
+### `merknadstekst` - M310
+#### Definisjon
+Merknad fra saksbehandler, leder eller arkivpersonale.
+
+#### Arkivenhet
+_mappe_, _basisregistrering_ og _dokumentbeskrivelse_
+
+#### Kilde
+Registreres manuelt
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Merknaden bør gjelde selve saksbehandlingen eller forhold rundt arkiveringen av dokumentene som tilhører arkivenheten.
+
+---
+### `presedensHjemmel` - M311
+#### Definisjon
+Lovparagrafen som saken eller journalposten danner presedens for
+
+#### Arkivenhet
+_saksmappe_ eller _journalpost_
+
+#### Kilde
+Registreres manuelt ved opprettelse av presedens
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `rettskildefaktor` - M312
+#### Definisjon
+En argumentkilde som brukes til å løse rettslige problemer. En retts- anvender som skal ta stilling til et juridisk spørsmål, vil ta utgangspunkt i en rettskildefaktor.
+
+#### Arkivenhet
+_saksmappe_ eller _journalpost_
+
+#### Kilde
+Registreres manuelt ved opprettelse av presedens
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+En rettskildefaktor kan være en lov- eller forskriftstekst, lovforarbeider, domstolspraksis, andre myndigheters praksis, privates praksis (kontraktspraksis), rettsoppfatninger, reelle hensyn, folkerett, EU-/ EØS- rett mv.
+
+---
+### `seleksjon` - M313
+#### Definisjon
+Beskrivelse av kriteriene som er brukt ved seleksjon av journalrapportenes innhold.
+
+#### Arkivenhet
+Egne filer med journalutskrift for løpende og offentlig journal:
+loependeJournal.xml og offentligJournal.xml
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Både løpende og offentlig journal er i utgangspunktet selektert etter journaldato. Andre kriterier kan eventuelt brukes i tillegg.
+
+---
+### `utvalg` - M370
+#### Definisjon
+Navn på utvalget som avholdt møte
+
+#### Arkivenhet
+_moetemappe_
+
+#### Kilde
+Registreres manuelt ved opprettelsen av møtemappen
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `moetested` - M371
+#### Definisjon
+Sted hvor møtet ble avholdt
+
+#### Arkivenhet
+_moetemappe_
+
+#### Kilde
+Registreres manuelt ved opprettelsen av møtemappen
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `moetedeltakerNavn` - M372
+#### Definisjon
+Navn på person som var til stedet på møtet
+
+#### Arkivenhet
+_moetemappe_
+
+#### Kilde
+Registreres manuelt ved opprettelsen av møtemappen, kan eventuelt også hentes automatisk fra f.eks. møteinnkalling
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `moetedeltakerFunksjon` - M373
+#### Definisjon
+Funksjon eller rolle til personen som deltok på møtet
+
+#### Arkivenhet
+_moetemappe_
+
+#### Kilde
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være: 
+- "Møteleder"
+- "Referent"
+
+Kodeliste eksempel:
+
+| kode | beskrivelse |
+|------|-------------|
+| M    | Møteleder   |
+| R    | Referent    |
+
+#### Kommentarer
+
+---
+### `korrespondansepartNavn` - M400
+#### Definisjon
+Navn på person eller organisasjon som er avsender eller mottaker av dokumentet
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres manuelt eller automatisk fra dokumentet
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Navn på korrespondansepart forekommer én gang innenfor objektet korrespondansepart, men denne kan forekomme flere ganger innenfor en journalpost. De samme gjelder alle elementene nedenfor.
+
+---
+### `postadresse` - M406
+#### Definisjon
+Postadressen til en avsender/mottaker eller sakspart
+
+#### Arkivenhet
+_journalpost_, _sakspart_
+
+#### Kilde
+Registreres manuelt eller automatisk fra dokumentet
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Navn på korrespondansepart forekommer én gang innenfor objektet korrespondansepart, men denne kan forekomme flere ganger innenfor en journalpost. De samme gjelder alle elementene nedenfor.
+
+---
+### `postnummer` - M407
+#### Definisjon
+Postnummeret til en avsender/mottaker eller sakspart
+
+#### Arkivenhet
+_journalpost_, _sakspart_
+
+#### Kilde
+Registreres manuelt eller automatisk fra dokumentet
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `poststed` - M408
+#### Definisjon
+Poststedet til en avsender/mottaker eller sakspart
+
+#### Arkivenhet
+_journalpost_, _sakspart_
+
+#### Kilde
+Registreres manuelt eller automatisk fra dokumentet
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `land` - M409
+#### Definisjon
+Land dersom adressen er i utlandet
+
+#### Arkivenhet
+_journalpost_, _sakspart_
+
+#### Kilde
+Registreres manuelt eller automatisk fra dokumentet
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `epostadresse` - M410
+#### Definisjon
+E-postadressen til en avsender/mottaker eller sakspart
+
+#### Arkivenhet
+_journalpost_, _sakspart_
+
+#### Kilde
+Registreres manuelt eller automatisk fra dokumentet
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `telefonnummer` - M411
+#### Definisjon
+Telefonnummeret til en avsender/mottaker eller sakspart
+
+#### Arkivenhet
+_journalpost_, _sakspart_
+
+#### Kilde
+Registreres manuelt eller automatisk fra dokumentet
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `kontaktperson` - M412
+#### Definisjon
+Kontaktperson hos en organisasjon som er avsender eller mottaker, eller sakspart
+
+#### Arkivenhet
+_journalpost_, _sakspart_
+
+#### Kilde
+Registreres manuelt eller automatisk fra dokumentet
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `kassasjonsvedtak` - M450
+#### Definisjon
+Handling som skal utføres ved bevaringstidens slutt.
+
+#### Arkivenhet
+_arkivdel_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres manuelt ved opprettelse av arkivdel eller klasse. Arves til underliggende enheter, men kan endres manuelt.
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Bevares"
+- "Kasseres"
+- "Vurderes senere"
+
+Kodeliste eksempel:
+
+| kode | beskrivelse     |
+|------|-----------------|
+| B    | Bevares         |
+| K    | Kasseres        |
+| G    | Vurderes senere |
+
+#### Kommentarer
+
+---
+### `bevaringstid` - M451
+#### Definisjon
+Antall år dokumentene som tilhører denne arkivdelen skal bevares.
+
+#### Arkivenhet
+_arkivdel_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres manuelt ved opprettelse av arkivdel eller klasse. Arves til underliggende enheter, men kan endres manuelt.
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Tidspunktet for når bevaringstiden starter å løpe, vil vanligvis være når en mappe avsluttes. Men andre regler kan være aktuelle.
+
+---
+### `kassasjonsdato` - M452
+#### Definisjon
+Dato for når dokumentene som tilhører denne arkivenheten skal kunne kasseres, eller vurderes for bevaring og kassasjon på ny
+
+#### Arkivenhet
+_mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Datoen beregnes automatisk på grunnlag av _M451 Bevaringstid_, eller registreres manuelt
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `kassasjonshjemmel` - M453
+#### Definisjon
+Angivelse av hjemmel for kassasjon
+
+#### Arkivenhet
+_arkivdel_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres manuelt ved opprettelse av arkivdel eller klasse. Arves til underliggende enheter, men kan endres manuelt
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Hjemmel kan f.eks. være Riksarkivarens bevarings- og kassasjons- vedtak.
+
+---
+### `tilgangsrestriksjon` - M500
+#### Definisjon
+Angivelse av at dokumentene som tilhører arkivenheten ikke er offentlig tilgjengelig i henhold til offentlighetsloven eller av en annen grunn
+
+#### Arkivenhet
+_arkivdel_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres manuelt ved valg fra liste, kan også registres automatisk
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatorisk verdier er de som er av typen "Unntatt etter offentlighetsloven ...". Resten er valgfrie verdier
+
+Kodeliste:
+
+| kode | beskrivelse                                  |
+|------|----------------------------------------------|
+| B    | Begrenset etter sikkerhetsinstruksen         |
+| K    | Konfidensielt etter sikkerhetsinstruksen     |
+| H    | Hemmeling etter sikkerhetsinstruksen         |
+| F    | Fortrolig etter sikkerhetsinstruksen         |
+| SF   | Strengt fortrolig etter sikkerhetsinstruksen |
+| 5    | Unntatt etter offentlighetsloven § 5         |
+| 5a   | Unntatt etter offentlighetsloven § 5a        |
+| 6    | Unntatt etter offentlighetsloven § 6         |
+| 11   | Unntatt etter offentlighetsloven § 11        |
+| XX   | Midlertidig sperret                          |
+| XX   | Midlertidig sperret                          |
+
+#### Kommentarer
+
+---
+### `skjermingshjemmel` - M501
+#### Definisjon
+Henvisning til hjemmel (paragraf) i offentlighetsloven, sikkerhetsloven eller beskyttelsesinstruksen
+
+#### Arkivenhet
+_arkivdel_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk på grunnlag av valgt tilgangskode, kan overstyres manuelt
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `skjermingMetadata` - M502
+#### Definisjon
+Angivelse av hvilke metadataelementer som skal skjermes.
+
+#### Arkivenhet
+_arkivdel_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres manuelt ved valg fra liste eller annen funksjonalitet, kan også registreres automatisk
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+
+Obligatoriske verdier:
+- "Skjerming klasseID"
+- "Skjerming tittel klasse"
+- "Skjerming tittel mappe - unntatt første linje" 
+- "Skjerming tittel mappe - utvalgte ord" 
+- "Skjerming navn part i sak"
+- "Skjerming tittel registrering - unntatt første linje" 
+- "Skjerming tittel registrering - utvalgte ord" 
+- "Skjerming navn avsender"
+- "Skjerming navn mottaker"
+- "Skjerming tittel dokumentbeskrivelse" 
+- "Skjerming merknadstekst"
+- "Midlertidig skjerming"
+
+Kodeliste:
+
+| kode | beskrivelse                                          |
+|------|------------------------------------------------------|
+| KID  | Skjerming klasseID                                   |
+| TKL  | Skjerming tittel klasse                              |
+| TM1  | Skjerming tittel mappe - unntatt første linje        |
+| TMO  | Skjerming tittel mappe - utvalgte ord                |
+| NPS  | Skjerming navn part i sak                            |
+| TR1  | Skjerming tittel registrering - unntatt første linje |
+| TRO  | Skjerming tittel registrering - utvalgte ord         |
+| NA   | Skjerming navn avsender                              |
+| NM   | Skjerming navn mottaker                              |
+| TD   | Skjerming tittel dokumentbeskrivelse                 |
+| MT   | Skjerming merknadstekst                              |
+| M    | Midlertidig skjerming                                |
+
+#### Kommentarer
+Skjerming av klasseID (arkivnøkkel, arkivkode) er f.eks. aktuelt når identifikasjonen er et fødselsnummer. Dersom utvalgte ord fra tittel skjermes, er metadataelementet M025 offentligTittel obligatorisk. Skjerming av navn på part i sak angis for saksmappe, skjerming av navn på avsender og mottaker angis for journalpost, skjerming av merknader angis for saksmappe og journalpost. Ved midlertidig skjerming skal alle metadata ovenfor skjermes, må bare brukes inntil skjermingsbehovet er vurdert.
+
+---
+### `skjermingDokument` - M503
+#### Definisjon
+Angivelse av at hele dokumentet eller deler av det må skjermes.
+
+#### Arkivenhet
+_arkivdel_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres manuelt ved valg fra liste eller annen funksjonalitet, kan også registreres automatisk
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+
+Obligatoriske verdier:
+- "Skjerming av hele dokumentet"
+- "Skjerming av deler av dokumentet"
+
+Kodeliste:
+
+| kode | beskrivelse                      |
+|------|----------------------------------|
+| H    | Skjerming av hele dokumentet     |
+| D    | Skjerming av deler av dokumentet |
+
+
+#### Kommentarer
+Dersom deler av dokumentet skal skjermes, må dokumentet også finnes i en variant. Her må all informasjon som skal skjermes, være "sladdet".
+
+---
+### `skjermingsvarighet` - M504
+#### Definisjon
+Antall år skjermingen skal opprettholdes.
+
+#### Arkivenhet
+_arkivdel_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk knyttet til valg av tilgangskode, kan registreres manuelt.
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Tidspunktet for når skjermingsvarigheten starter å løpe, vil vanligvis være når journalposten ble registrert, men det skal være mulig med andre regler.
+
+---
+### `skjermingOpphoererDato` - M505
+#### Definisjon
+Datoen skjermingen skal oppheves.
+
+#### Arkivenhet
+_mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Datoen beregnes automatisk på grunnlag av _M504 skjermingsvarighet_
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `grad` - M506
+#### Definisjon
+Angivelse av at dokumentene er gradert i henhold til sikkerhetsloven eller beskyttelsesinstruksen.
+
+#### Arkivenhet
+_mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres manuelt ved valg fra liste, kan også registres automatisk
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Strengt hemmelig (sikkerhetsgrad)" 
+- "Hemmelig (sikkerhetsgrad)"
+- "Konfidensielt (sikkerhetsgrad)" 
+- "Begrenset (sikkerhetsgrad)" 
+- "Fortrolig (beskyttelsesgrad)" 
+- "Strengt fortrolig (beskyttelsesgrad)"
+
+ Disse verdiene har et hierarkisk forhold seg i mellom
+
+Kodeliste:
+
+| kode | beskrivelse                          |
+|------|--------------------------------------|
+| SH   | Strengt hemmelig (sikkerhetsgrad)    |
+| H    | Hemmelig (sikkerhetsgrad)            |
+| K    | Konfidensielt (sikkerhetsgrad)       |
+| B    | Begrenset (sikkerhetsgrad)           |
+| F    | Fortrolig (beskyttelsesgrad)         |
+| SF   | Strengt fortrolig (beskyttelsesgrad) |
+
+#### Kommentarer
+Dokumenter gradert "Strengt hemmelig", "Hemmelig", "Konfidensielt" og "Strengt fortrolig" skal føres i en egen journal som i sin helhet er unntatt fra innsyn.
+
+---
+### `elektroniskSignaturSikkerhetsnivaa` - M507
+#### Definisjon
+Angivelse av hvilket sikkerhetsnivå som ble brukt ved forsendelse og mottak av elektroniske dokumenter
+
+#### Arkivenhet
+_journalpost_, _dokumentbeskrivelse_, _dokumentobjekt_
+
+#### Kilde
+Registreres automatisk knyttet til funksjonalitet for elektronisk signatur
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Aktuelle verdier:
+- Symmetrisk kryptert
+- Sendt med PKI/virksomhetssertifikat
+- Sendt med PKI/"person standard"-sertifikat
+- Sendt med PKI/"person høy"-sertifikat
+
+Kodeliste:
+
+| kode | beskrivelse                                |
+|------|--------------------------------------------|
+| SK   | Symmetrisk kryptert                        |
+| V    | Sendt med PKI/virksomhetssertifikat        |
+| PS   | Sendt med PKI/"person standard"-sertifikat |
+| PH   | Sendt med PKI/"person høy"-sertifikat      |
+
+#### Kommentarer
+
+---
+### `elektroniskSignaturVerifisert` - M508
+#### Definisjon
+Angivelse av om et dokument er mottatt med elektronisk signatur, og om signaturen er verifisert.
+
+#### Arkivenhet
+_journalpost_, _dokumentbeskrivelse_, _dokumentobjekt_
+
+#### Kilde
+Registreres automatisk knyttet til funksjonalitet for elektronisk signatur
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Signatur påført, ikke verifisert"
+- "Signatur påført og verifisert"
+
+Kodeliste:
+
+| kode | beskrivelse                      |
+|------|----------------------------------|
+| I    | Signatur påført, ikke verifisert |
+| V    | Signatur påført og verifisert    |
+
+#### Kommentarer
+Dersom signaturen er verifisert, skal det logges hvem som verifiserte den og når det skjedde
+
+---
+### `brukerNavn` - M580
+#### Definisjon
+Navn på bruker av en Noark 5-løsning
+
+#### Arkivenhet
+Brukeradministrasjon inngår ikke i arkivstrukturen
+
+#### Kilde
+Registreres manuelt av administrator
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Navn på bruker vil registreres mange steder i arkivstrukturen, f.eks. som saksansvarlig eller saksbehandler, og ved forskjellige typer logging.
+
+---
+### `brukerRolle` - M581
+#### Definisjon
+Rollen til en bruker av en Noark 5-løsning.
+
+#### Arkivenhet
+Brukeradministrasjon inngår ikke i arkivstrukturen
+
+#### Kilde
+Registreres manuelt av administrator
+
+#### Arv
+
+#### Betingelser
+Ingen obligatoriske verdier. Aktuelle verdier kan være:
+- "Arkivansvarlig" 
+- "Arkivpersonale" 
+- "Leder" 
+- "Saksbehandler"
+
+#### Kommentarer
+
+---
+### `brukerstatus` - M582
+#### Definisjon
+Status til en bruker av en Noark 5-løsning.
+
+#### Arkivenhet
+Brukeradministrasjon inngår ikke i arkivstrukturen
+
+#### Kilde
+Registreres manuelt av administrator
+
+#### Arv
+
+#### Betingelser
+Ingen obligatoriske verdier. Aktuelle verdier kan være:
+- "Ansatt"
+- "Sluttet"
+
+#### Kommentarer
+
+---
+### `administrativEnhetNavn` - M583
+#### Definisjon
+Navn på administrativ enhet
+
+#### Arkivenhet
+Administrasjonsstrukturen inngår ikke i arkivstrukturen
+
+#### Kilde
+Registreres manuelt av administrator
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Navn på administrativ enhet vil registreres flere steder i arkivstrukturen, f.eks. sammen med saksansvarlig eller saksbehandler på saksmappe eller journalpost.
+
+---
+### `administrativEnhetsstatus` - M584
+#### Definisjon
+Status til den administrative enheten
+
+#### Arkivenhet
+Administrasjonsstrukturen inngår ikke i arkivstrukturen
+
+#### Kilde
+Registreres manuelt av administrator
+
+#### Arv
+
+#### Betingelser
+Ingen obligatoriske verdier. Aktuelle verdier kan være:
+- "Aktiv enhet" 
+- "Passiv enhet"
+
+#### Kommentarer
+
+---
+### `referanseOverordnetEnhet` - M585
+#### Definisjon
+Referanse til enhet som er direkte overordnet denne enheten
+
+#### Arkivenhet
+Administrasjonsstrukturen inngår ikke i arkivstrukturen
+
+#### Kilde
+Registreres manuelt av administrator
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `opprettetDato` - M600
+#### Definisjon
+Referanse til enhet som er direkte overordnet denne enheten
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _klassifikasjonssystem_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_, _dokumentobjekt_ også _presedens_
+
+#### Kilde
+Registreres automatisk av systemet ved opprettelse av enheten
+
+#### Arv
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+
+---
+### `opprettetAv` - M601
+#### Definisjon
+Navn på person som opprettet/registrerte arkivenheten
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _klassifikasjonssystem_, _klasse_, _mappe_, _registrering_, _dokumentbeskrivelse_, _dokumentobjekt_
+
+#### Kilde
+Registreres automatisk av systemet ved opprettelse av enheten
+
+#### Arv
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+
+---
+### `avsluttetDato` - M602
+#### Definisjon
+Dato og klokkeslett når arkivenheten ble avsluttet/lukket
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _klassifikasjonssystem_, _klasse_ og _mappe_
+
+#### Kilde
+Registreres automatisk av systemet når enheten avsluttes
+
+#### Arv
+
+#### Betingelser
+Skal ikke kunne endres. Obligatorisk dersom arkivdelen er avsluttet.
+
+#### Kommentarer
+
+---
+### `avsluttetAv` - M603
+#### Definisjon
+Navn på person som avsluttet/lukket arkivenheten
+
+#### Arkivenhet
+_arkiv_, _arkivdel_, _klassifikasjonssystem_, _klasse_ og _mappe_
+
+#### Kilde
+Registreres automatisk av systemet når enheten avsluttes
+
+#### Arv
+
+#### Betingelser
+Skal ikke kunne endres. Obligatorisk dersom arkivdelen er avsluttet.
+
+#### Kommentarer
+
+---
+### `arkivertDato` - M604
+#### Definisjon
+Dato og klokkeslett når alle dokumentene som er tilknyttet registreringen ble arkivert
+
+#### Arkivenhet
+_registrering_
+
+#### Kilde
+Registreres automatisk ved utførelse av en funksjon som markerer at dokumentene er arkivert. For journalposter kan dette knyttes til endring av journalstatus.
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+Arkivering innebærer at dokumentene blir "frosset", dvs. sperret for all videre redigering/endring
+
+---
+### `arkivertAv` - M605
+#### Definisjon
+Navn på person som arkiverte dokumentet og frøs det for all videre redigering
+
+#### Arkivenhet
+_registrering_
+
+#### Kilde
+Registreres automatisk ved utførelse av en funksjon som markerer at dokumentene er arkivert. For journalposter kan dette knyttes til endring av journalstatus.
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `antallJournalposter` - M609
+#### Definisjon
+Antall journalposter i rapporten
+
+#### Arkivenhet
+Egne filer med journalutskrift for løpende og offentlig journal: loependeJournal.xml og offentligJournal.xml.
+
+#### Kilde
+Registreres automatisk ved produksjon av avleveringsuttrekk
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `merknadsdato` - M611
+#### Definisjon
+Dato og klokkeslett når merknaden ble registrert
+
+#### Arkivenhet
+_mappe_, _basisregistrering_ og _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk av systemet
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `merknadRegistrertAv` - M612
+#### Definisjon
+Navn på person som har registrert merknaden
+
+#### Arkivenhet
+_mappe_, _basisregistrering_ og _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk av systemet
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `slettetDato` - M613
+#### Definisjon
+Dato og klokkeslett når et dokument ble slettet
+
+#### Arkivenhet
+_arkivdel_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk når en tidligere versjon eller en variant av et dokument slettes.
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+Informasjon om sletting av dokumenter i produksjonsformat skal ikke avleveres. Sletting må ikke blandes sammen med _kassasjon_.
+
+---
+### `slettetAv` - M614
+#### Definisjon
+Navn på person som har utført en kontrollert kassasjon av dokumenter, eller sletting av versjoner, formater og varianter.
+
+#### Arkivenhet
+_arkivdel_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk når et dokument blir slettet
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+Sletting må ikke blandes sammen med _kassasjon_.
+
+---
+### `konvertertDato` - M615
+#### Definisjon
+Dato og klokkeslett for når et dokument ble konvertert fra et format til et annet
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk ved konvertering
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `konvertertAv` - M616
+#### Definisjon
+Person eller system som har foretatt konverteringen
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk ved konvertering
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `avskrivningsdato` - M617
+#### Definisjon
+Dato et dokument ble avskrevet
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk nå avskrivning foretas
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `avskrevetAv` - M618
+#### Definisjon
+Navn på person som har foretatt avskrivning
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk nå avskrivning foretas
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `avskrivningsmaate` - M619
+#### Definisjon
+Måten en journalpost har blitt avskrevet på
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk nå avskrivning foretas
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Besvart med brev" 
+- "Besvart med e-post"
+- "Besvart på telefon" 
+- "Tatt til etterretning"
+- "Tatt til orientering"
+
+Kodeliste:
+
+| kode | beskrivelse          |
+|------|----------------------|
+| BU   | Besvart med brev     |
+| BE   | Besvart med e-post   |
+| TLF  | Besvart på telefon   |
+| TE   | Tatt til etteretning |
+| TO   | Tatt til orientering |
+
+
+#### Kommentarer
+
+---
+### `tilknyttetDato` - M620
+#### Definisjon
+Datoen et dokument ble knyttet til en registrering
+
+#### Arkivenhet
+_dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk nå tilknytning foretas
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `tilknyttetAv` - M621
+#### Definisjon
+Navn på person som knyttet et dokument til en registrering
+
+#### Arkivenhet
+_dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk nå tilknytning foretas
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `verifisertDato` - M622
+#### Definisjon
+Dato en elektronisk signatur ble verifisert
+
+#### Arkivenhet
+_journalpost_, _dokumentbeskrivelse_, _dokumentobjekt_
+
+#### Kilde
+Registreres automatisk når verifisering utføres
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `verifisertAv` - M623
+#### Definisjon
+Navn på person som har verifisert en elektronisk signatur
+
+#### Arkivenhet
+_journalpost_, _dokumentbeskrivelse_, _dokumentobjekt_
+
+#### Kilde
+Registreres automatisk når verifisering utføres
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `graderingsDato` - M624
+#### Definisjon
+Dato og klokkeslett når et dokument ble gradert
+
+#### Arkivenhet
+_mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk ved gradering
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `gradertAv` - M625
+#### Definisjon
+Navn på person som foretok graderingen
+
+#### Arkivenhet
+_mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk ved gradering
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `nedgraderingsdato` - M626
+#### Definisjon
+Dato og klokkeslett når et dokument ble nedgradert
+
+#### Arkivenhet
+_mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk ved nedgradering
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `nedgradertAv` - M627
+#### Definisjon
+Navn på person som foretok nedgraderingen
+
+#### Arkivenhet
+_mappe_, _registrering_, _dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk ved nedgradering
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
 ### `kode` - FIKS-ARKIV-001
 #### Definisjon
 Kode er basen for felter som f.eks. dokumenttype som er av typen kode. Disse har da verdier fra kodelister.
