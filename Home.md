@@ -7,12 +7,16 @@
 * ### [Brukstilfeller](Brukstilfeller)
 
 
-For mer dokumentasjon om Fiks-Arkiv i sammenheng med Fiks-Protokoll og mer implementasjonsdetaljer anbefaler vi også å se på sidene for Fiks-Arkiv protokollen og Fiks-Protokoll på developers.fiks.ks.no:
-
-* ### [developers.fiks.ks.no - Fiks-Protokoll](https://developers.fiks.ks.no/tjenester/fiksprotokoll/)
-* ### [developers.fiks.ks.no - Fiks-Arkiv](https://developers.fiks.ks.no/tjenester/fiksprotokoll/arkiv/)
-
+For mer dokumentasjon om Fiks-Arkiv i sammenheng med Fiks-Protokoll og mer implementasjonsdetaljer anbefaler vi også å se på sidene for Fiks-Arkiv protokollen og Fiks-Protokoll på developers.fiks.ks.no.
 Der finner man også flere lenker til Github prosjekter som kan være relevante.
+
+* ### [Fiks-Protokoll (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/)
+* ### [Fiks-Arkiv (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/arkiv/)
+
+## Arkivverket
+Hos arkivverket finner man nyttige ressurser som forklaring på ord og begreper i standarden
+
+- ### [Ord og begreper](https://www.arkivverket.no/forvaltning-og-utvikling/ord-og-begreper)
 
 ## Hovedobjektene i Fiks Arkiv
 Datamodellen følger Noark 5.
