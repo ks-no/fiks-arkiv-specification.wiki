@@ -2912,6 +2912,520 @@ Registreres automatisk ved nedgradering
 #### Kommentarer
 
 ---
+### `presedensGodkjentDato` - M628
+#### Definisjon
+Dato og klokkeslett for når presedensen er godkjent
+
+#### Arkivenhet
+_saksmappe_, _journalpost_
+
+#### Kilde
+Registreres automatisk dersom det finnes funksjonalitet for å godkjenne presedenser
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `presedensGodkjentAv` - M629
+#### Definisjon
+Navn på person som har godkjent presedensen
+
+#### Arkivenhet
+_saksmappe_, _journalpost_
+
+#### Kilde
+Registreres automatisk dersom det finnes funksjonalitet for å godkjenne presedenser
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `kassertDato` - M630
+#### Definisjon
+Dato og klokkeslett når kassasjonen ble utført
+
+#### Arkivenhet
+_dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk når kassasjon utføres
+
+#### Arv
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+
+---
+### `kassertAv` - M631
+#### Definisjon
+Navn på person som har utført kassasjonen
+
+#### Arkivenhet
+_dokumentbeskrivelse_
+
+#### Kilde
+Registreres automatisk når kassasjon utføres
+
+#### Arv
+
+#### Betingelser
+Skal ikke kunne endres
+
+#### Kommentarer
+
+---
+### `flytTil` - M660
+#### Definisjon
+Person som har mottatt for godkjennelse et dokument som har vært sendt på flyt
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
+
+#### Arv
+
+#### Betingelser
+Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke kunne endres
+
+#### Kommentarer
+
+---
+### `flytMottattDato` - M661
+#### Definisjon
+Dato og klokkeslett et dokument på flyt ble mottatt
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
+
+#### Arv
+
+#### Betingelser
+Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke kunne endres
+
+#### Kommentarer
+
+---
+### `flytSendtDato` - M662
+#### Definisjon
+Dato og klokkeslett et dokument på flyt ble sendt videre
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
+
+#### Arv
+
+#### Betingelser
+Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke kunne endres
+
+#### Kommentarer
+
+---
+### `flytStatus` - M663
+#### Definisjon
+Godkjennelse/ikke godkjennelse av dokumentet som er sendt på flyt
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Anbefalte verdier:
+- "Godkjent"
+- "Ikke godkjent"
+- "Sendt tilbake til saksbehandler med kommentarer"
+
+Kodeliste:
+
+| kode | beskrivelse                                     |
+|------|-------------------------------------------------|
+| G    | Godkjent                                        |
+| I    | Ikke godkjent                                   |
+| S    | Sendt tilbake til saksbehandler med kommentarer |
+
+#### Kommentarer
+
+---
+### `flytMerknad` - M664
+#### Definisjon
+Merknad eller kommentar til et dokument som er sendt på flyt
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Registreres manuelt
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `flytFra` - M665
+#### Definisjon
+Person som har sendt et dokument på flyt
+
+#### Arkivenhet
+_journalpost_
+
+#### Kilde
+Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke kunne endres.
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `referanseArkivenhet` - M680
+#### Definisjon
+Referanse til arkivenheten (systemID) som inneholder metadata-elementet som ble endret
+
+#### Arkivenhet
+Filen _endringslogg.xml_
+
+#### Kilde
+Registreres automatisk ved endring av metadata
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `referanseMetadata` - M681
+#### Definisjon
+Navnet på metadataelementet som ble endret
+
+#### Arkivenhet
+Filen _endringslogg.xml_
+
+#### Kilde
+Registreres automatisk ved endring av metadata
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `endretDato` - M682
+#### Definisjon
+Dato og klokkeslett når et metadataelement ble endret
+
+#### Arkivenhet
+Filen _endringslogg.xml_
+
+#### Kilde
+Registreres automatisk ved endring av metadata
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `endretAv` - M683
+#### Definisjon
+Dato og klokkeslett når et metadataelement ble endret
+
+#### Arkivenhet
+Filen _endringslogg.xml_
+
+#### Kilde
+Registreres automatisk ved endring av metadata
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `tidligereVerdi` - M684
+#### Definisjon
+Innholdet i metadataelementet før det ble endret
+
+#### Arkivenhet
+Filen _endringslogg.xml_
+
+#### Kilde
+Registreres automatisk ved endring av metadata
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `nyVerdi` - M685
+#### Definisjon
+Det nye innholdet i metadataelementet
+
+#### Arkivenhet
+Filen _endringslogg.xml_
+
+#### Kilde
+Registreres automatisk ved endring av metadata
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `variantformat` - M700
+#### Definisjon
+Angivelse av hvilken variant et dokument forekommer i
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk når dokumentet arkiveres
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+#### Betingelser
+Obligatoriske verdier:
+- "Produksjonsformat"
+- "Arkivformat"
+- "Dokument hvor deler av innholdet er skjermet"
+
+Kan ikke endres
+
+Kodeliste:
+
+| kode | beskrivelse                                   |
+|------|-----------------------------------------------|
+| P    | Produksjonsformat                             |
+| A    | Arkivformat                                   |
+| O    | Dokument hvor deler av innholdet er skjermet  |
+
+
+#### Kommentarer
+
+---
+### `format` - M701
+#### Definisjon
+Dokumentets format
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk når dokumentet arkiveres
+
+#### Arv
+[_kode_](#kode---fiks-arkiv-001)
+
+
+#### Betingelser
+Kan ikke endres
+
+Kodeliste:
+
+| kode      | beskrivelse              |
+|-----------|--------------------------|
+| RA-TEKST  | Ren tekst                |
+| RA-TIFF6  | TIFF versjon 6           |
+| RA-PDF    | PDF/A - ISO 19005-1:2005 |
+| RA-XML    | XML                      |
+| RA-JPEG   | JPEG                     |
+| RA-MPEG-2 | MPEG-2                   |
+| RA-MP3    | MP3                      |
+
+#### Kommentarer
+
+---
+### `formatDetaljer` - M702
+#### Definisjon
+Nærmere spesifikasjon av dokuments format, f.eks. informasjon om komprimering
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk når dokumentet arkiveres
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+
+---
+### `sjekksum` - M705
+#### Definisjon
+En verdi som beregnes ut fra innholdet i dokumentet, og som dermed gir
+integritetssikring til dokumentets innhold
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Påføres automatisk i forbindelse med eksport for avlevering
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres. Sjekksummen skal være heksadesimal uten noen formatteringstegn.
+
+#### Kommentarer
+
+---
+### `sjekksumAlgoritme` - M706
+#### Definisjon
+Algoritmen som er brukt for å beregne sjekksummen
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Påføres automatisk i forbindelse med eksport for avlevering
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres. Algoritmen som skal brukes inntil videre er SHA256.
+
+#### Kommentarer
+
+---
+### `filstoerrelse` - M707
+#### Definisjon
+Størrelsen på fila i antall bytes oppgitt med desimaltall
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Påføres automatisk i forbindelse med eksport for avlevering
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres.
+
+#### Kommentarer
+
+---
+### `virksomhetsspesifikkeMetadata` - M711
+#### Definisjon
+Et overordnet metadataelement som kan inneholde egendefinerte metadata. Disse metadataene må da være spesifisert i et eller flere XML-skjema.
+
+#### Arkivenhet
+_mappe (med sakspart)_, _basisregistrering_
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `konvertertFraFormat` - M712
+#### Definisjon
+Formatet dokumentet hadde før det ble konvertert
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk ved konvertering
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+Dette vil vanligvis være produksjonsformatet, men kan også være et annet arkivformat. Faste verdier bestemmes senere.
+
+---
+### `konvertertTilFormat` - M713
+#### Definisjon
+Formatet dokumentet fikk etter konvertering
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+Registreres automatisk ved konvertering
+
+#### Arv
+
+#### Betingelser
+Kan ikke endres
+
+#### Kommentarer
+Faste verdier bestemmes senere
+
+---
+### `konverteringsverktoey` - M714
+#### Definisjon
+Navn på det IT-verktøyet som ble brukt til å foreta konverteringen
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `konverteringskommentar` - M715
+#### Definisjon
+Kommentarer til konverteringen
+
+#### Arkivenhet
+_dokumentobjekt_
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
 ### `kode` - FIKS-ARKIV-001
 #### Definisjon
 Kode er basen for felter som f.eks. dokumenttype som er av typen kode. Disse har da verdier fra kodelister.
