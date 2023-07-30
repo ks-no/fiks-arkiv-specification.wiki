@@ -3426,6 +3426,433 @@ _dokumentobjekt_
 #### Kommentarer
 
 ---
+
+## GI Arkiv 2.0 felter
+Følgende felter kommer fra GI Arkiv 2.0 og mangler både en definitiv id og utfyllende dokumentasjon.
+ID må bli definert ferdig og endres her i dokumentasjon og i xsd.
+
+F.eks. `fagsystem` M01.. må settes til en definitiv id.
+
+---
+### `fagsystem` - M01..
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `noekkel` - M01..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `erSkjermet` - M5..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `erPersonnavn` - M5..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `forsendelsesmaate` - M4..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `referanseAvskriverJournalpost` - M2..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `hendelsestype` - M4..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `hendelsesdato` - M4..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `personid` - M4..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `organisasjonid` - M4..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `kommunenummer` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `gardsnummer` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `bruksnummer` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `festenummer` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `seksjonsnummer` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `bygningsnummer` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `endringsloepenummer` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `fylkesnummer` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `landkode` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `planidentifikasjon` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `x` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `y` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `z` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `koordinatsystem` - M3..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `referanseTilDokumentbeskrivelse` - M2..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `utfortAv` - M4..
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+## Fiks Arkiv felter
+Følgende felter kommer fra arbeidet med Fiks Arkiv og mangler en utfyllende dokumentasjon.
+
+---
 ### `kode` - FIKS-ARKIV-001
 #### Definisjon
 Kode er basen for felter som f.eks. dokumenttype som er av typen kode. Disse har da verdier fra kodelister.
