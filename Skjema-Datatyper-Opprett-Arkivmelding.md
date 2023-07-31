@@ -68,59 +68,59 @@ En mappe kan inneholde andre mapper eller registreringer.
 
 ### `systemID`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `mappeID`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `referanseForelderMappe`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `tittel`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `offentligTittel`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `beskrivelse`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `noekkelord`
 #### Definisjon
-Liste med `noekkelord`. Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Liste med `noekkelord`. Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `dokumentmedium`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `oppbevaringssted`
 #### Definisjon
-Liste med `oppbevaringssted`. Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Liste med `oppbevaringssted`. Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `opprettetDato`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `opprettetAv`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `avsluttetDato`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `avsluttetAv`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `arkivdel`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `virksomhetsspesifikkeMetadata`
 #### Definisjon
@@ -152,7 +152,7 @@ Se mer om datatypen [`klassifikasjon` her]()
 
 ### `referanseEksternNoekkel`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `mappe`
 #### Definisjon
@@ -164,7 +164,7 @@ Liste med registreringer under denne mappen.
 
 ### `mappetype`
 #### Definisjon
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ---
 ## saksmappe
@@ -176,7 +176,30 @@ Saksmappe arver felter fra forelder typen `mappe`.
 **Arv:** `mappe`
 
 ### Felter:
-*flere felter kommer*
+
+### `saksaar`
+#### Definisjon
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog#saksaar---m011)
+
+### `sakssekvensnummer`
+#### Definisjon
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog#sakssekvensnummer---m012)
+
+### `saksdato`
+#### Definisjon
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog#saksdato---m100)
+
+### `administrativEnhet`
+#### Definisjon
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog#administrativenhet---m305)
+
+### `saksansvarlig`
+#### Definisjon
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog#saksansvarlig---m306)
+
+### `journalenhet`
+#### Definisjon
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog#journalenhet---m308)
 
 --- 
 
@@ -208,7 +231,7 @@ Her er feltene for objektet korrespondansepart.
 ### `korrespondansepartID`
 #### Definisjon
 Identifikator for korrespondansepart.
-Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Dokumentasjon/V1/Meldinger/metadatakatalog)
+Se mer om datatypen i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Datatyper-Metadatakatalog)
 
 ### `erBehandlingsansvarlig`
 #### Definisjon
