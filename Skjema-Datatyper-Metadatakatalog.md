@@ -23,7 +23,7 @@ Dokumentasjonen her inneholder både tekst og innhold hentet fra Noark-5 dokumen
 
 ---
 ### `ID` 
-#### M001-a
+###### M001-a
 #### Definisjon
 Base for ID'er som skal være på formatet for UID.
 
@@ -64,7 +64,8 @@ Skal ikke kunne endres
 Alle referanser fra en arkivenhet til en annen skal peke til arkivenhetens systemidentifikasjon. Dette gjelder også referanser fra en arkivdel til en annen, f.eks. mellom to arkivperioder som avleveres på forskjellig tidspunkt.
 
 ---
-### `klasseID` - M002
+### `klasseID`
+###### M002
 #### Definisjon
 Entydig identifikasjon av klassen innenfor klassifikasjonssystemet.
 
@@ -84,7 +85,8 @@ Skal ikke kunne endres
 Ulike klassifikasjonssystemer innenfor samme arkivsystem kan inneholde en eller flere av de samme identifikasjonene. Identifikasjonen kan være rent nummerisk, men kan også være alfanumerisk og ha et logisk meningsinnhold. Merk at klasseID er identisk med begrepene ordningsverdi og arkivkode i Noark 4.
 
 ---
-### `mappeID` - M003
+### `mappeID`
+###### M003
 #### Definisjon
 Entydig identifikasjon av mappen innenfor det arkivet mappen tilhører. Andre arkiver innenfor samme arkivsystem, kan inneholde en eller flere av de samme kodene. Koden kan være rent nummerisk, men kan også ha en logisk oppbygning. Merk at mappeID er identisk med kombinasjonen saksår og sekvensnummer (oftest bare kalt "saksnummer") i Noark 4, se kommentarfeltet.
 #### Arkivenhet
@@ -103,7 +105,8 @@ Skal ikke kunne endres
 Saksår og sekvensnummer er ikke lenger obligatorisk identifikasjon i Noark 5, men det anbefales at dette mønsteret fremdeles brukes i sakarkiver. I slike tilfeller skal verdien i mappeID også kopieres til de to metadataelementene M011 saksaar og M012 sakssekvensnummer i saksmappen. Grunnen til dette er at det i noen tilfeller er nødvendig å skille de to elementene i saksnummeret, f.eks. ved sortering og i tjenestegrensesnittet.
 
 ---
-### `registreringsID` - M004
+### `registreringsID`
+###### M004
 #### Definisjon
 Entydig identifikasjon av registreringen innenfor arkivet. Andre arkiver innenfor samme system kan inneholde den samme koden. Koden kan være rent nummerisk, men kan også ha en logisk oppbygging. Merk at registreringsID er identisk med saksår og sekvensnummer (oftest bare kalt "saksnummer") i kombinasjon med "dokumentnummer" i Noark 4, se kommentar.
 
@@ -123,7 +126,8 @@ Skal normalt ikke kunne endres. Ved flytting til en annen mappe, kan endring av 
 Saksnummer og dokumentnummer (f.eks. 2011/3869-8, dvs. dokumentnummer 8 i saksnummer 2011/3869) er ikke lenger obligatorisk identifikasjon i Noark 5, men det anbefales at dette mønsteret fremdeles brukes i sakarkiver. I slike tilfeller skal verdien for "dokumentnummer" kopieres til M015 journalpostnummer i journalposten.
 
 ---
-### `versjonsnummer` - M005
+### `versjonsnummer`
+###### M005
 #### Definisjon
 Identifikasjon av versjoner innenfor ett og samme dokument.
 
@@ -143,7 +147,8 @@ Skal ikke endres. Den eldste versjonen skal ha det laveste nummeret. Dersom arki
 Versjonsnummer gjelder bare arkiverte versjoner. Annen versjons- håndtering ligger i komplett Noark, og genererer ikke metadata skal følge med i et arkivuttrekk.
 
 ---
-### `arkivskaperID` - M006
+### `arkivskaperID`
+###### M006
 #### Definisjon
 Unik ID for arkivskaperen
 
@@ -162,7 +167,8 @@ Nei
 Kan være organisasjonsnummer (Brønnøysundregistrene) eller annen identifikasjon avtalt med arkivdepotet
 
 ---
-### `dokumentnummer` - M007
+### `dokumentnummer`
+###### M007
 #### Definisjon
 Identifikasjon av dokumentene innenfor en registrering
 
@@ -182,7 +188,8 @@ Skal ikke kunne endres
 Dokumentnummeret avgjør i hvilken rekkefølge dokumentene vises i brukergrensesnittet. Normalt skal hoveddokument vises før vedleggene.
 
 ---
-### `moetenummer` - M008
+### `moetenummer`
+###### M008
 #### Definisjon
 Identifikasjon av møter som et utvalg har avholdt, viser rekkefølgene på møtene
 
@@ -200,7 +207,8 @@ Nei
 #### Kommentarer
 
 ---
-### `sakspartID` - M010
+### `sakspartID`
+###### M010
 #### Definisjon
 Unik ID for en sakspart
 
@@ -219,7 +227,8 @@ Nei
 Kan være personnummer eller annen identifikasjon
 
 ---
-### `saksaar` - M011
+### `saksaar`
+###### M011
 #### Definisjon
 Inngår i M003 mappeID. Viser året saksmappen ble opprettet.
 
@@ -239,7 +248,8 @@ Skal ikke kunne endres
 Se kommentar under M012 sakssekvensnummer
 
 ---
-### `sakssekvensnummer` - M012
+### `sakssekvensnummer`
+###### M012
 #### Definisjon
 Inngår i M003 mappeID. Viser rekkefølgen når saksmappen ble opprettet innenfor året.
 
@@ -259,7 +269,8 @@ Skal ikke kunne endres
 Kombinasjonen saksår og sakssekvensnummer er ikke obligatorisk, men anbefales brukt i sakarkiver.
 
 ---
-### `journalaar` - M013
+### `journalaar`
+###### M013
 #### Definisjon
 Viser året journalposten ble opprettet
 
@@ -278,7 +289,8 @@ Skal ikke kunne endres
 #### Kommentarer
 
 ---
-### `journalsekvensnummer` - M014
+### `journalsekvensnummer`
+###### M014
 #### Definisjon
 Viser rekkefølgen når journalposten ble opprettet under året
 
@@ -298,7 +310,8 @@ Skal ikke kunne endres
 Kombinasjonen journalår og sekvensnummer er ikke obligatorisk, men anbefales brukt i sakarkiver. Noen rapporter er sortert på denne kombinasjonen, f.eks. løpende- og offentlig journal. Dersom journalår og sekvensnummer ikke brukes, må kronologiske utskrifter sorteres etter andre kriterier (f.eks. journalpostens opprettetDato). I Noark 4 skal sekvensnummeret vises før journalåret (f.eks. 25367/2011) for at det ikke skal blandes sammen med saksnummeret som har året først.
 
 ---
-### `journalpostnummer` - M015
+### `journalpostnummer`
+###### M015
 #### Definisjon
 Inngår i M004 journalpostID. Viser rekkefølgen journalpostene ble opprettet innenfor saksmappen, f.eks. 2011/3869-8 (dokument nr. 8 i sak 2011/3869).
 
@@ -318,7 +331,8 @@ Skal normalt ikke endres, men ved flytting til en annen saksmappe kan journalpos
 Er ikke obligatorisk, men anbefales brukt i sakarkiver. Dersom journalpostnummer ikke brukes, må andre kriterier kunne identifisere journalpostenes rekkefølge innenfor saksmappen.
 
 ---
-### `tittel` - M020
+### `tittel`
+###### M020
 #### Definisjon
 Tittel eller navn på arkivenheten
 
@@ -338,7 +352,8 @@ Skal normalt ikke kunne endres etter at enheten er lukket, eller dokumentene ark
 For saksmappe og journalpost vil dette tilsvare "Sakstittel" og "Dokumentbeskrivelse". Disse navnene kan beholdes i grensesnittet.
 
 ---
-### `beskrivelse` - M021
+### `beskrivelse`
+###### M021
 #### Definisjon
 Tekstlig beskrivelse av arkivenheten
 
@@ -357,7 +372,8 @@ Nei
 Tilsvarende attributt finnes ikke i Noark 4 (men noen tabeller hadde egne attributter for merknad som kunne brukes som et beskrivelsesfelt)
 
 ---
-### `noekkelord` - M022
+### `noekkelord`
+###### M022
 #### Definisjon
 Nøkkeord eller stikkord som beskriver innholdet i enheten
 
@@ -376,7 +392,8 @@ Nei
 Nøkkelord kan brukes for å forbedre mulighetene for søking og gjenfinning. Nøkkelord skal ikke erstatte klassifikasjon.
 
 ---
-### `arkivskaperNavn` - M023
+### `arkivskaperNavn`
+###### M023
 #### Definisjon
 Navn på organisasjonen som har skapt arkivet
 
@@ -394,7 +411,8 @@ Nei
 #### Kommentarer
 
 ---
-### `forfatter` - M024
+### `forfatter`
+###### M024
 #### Definisjon
 Navn på person (eller eventuelt organisasjon) som har forfattet eller skapt dokumentet.
 
@@ -413,7 +431,8 @@ Nei
 Sakarkiver har tradisjonelt ikke noen forfatter på journalposten, men kan eventuelt ha det på dokumentbeskrivelsen. I en journalpost vil derfor forfatter vanligvis være forstått som M307 saksbehandler (utgående og organinterne dokumenter) eller eventuelt M400 korrespondansepartNavn (ved inngående dokumenter). Fagsystemer uten korrespondansedokumenter bør normal ha en forfatter. Her kan personnavn eventuelt erstattes med en kilde (f.eks. et system).
 
 ---
-### `offentligTittel` - M025
+### `offentligTittel`
+###### M025
 #### Definisjon
 Offentlig tittel på arkivenheten, ord som skal skjermes er fjernet fra innholdet i tittelen (erstattet med ******)
 
@@ -431,7 +450,8 @@ Obligatorisk i arkivuttrekk dersom tittelen inneholder ord som skal skjermes, jf
 I løpende og offentlig journaler skal også offentligTittel være med dersom ord i tittelfeltet skal skjermes.
 
 ---
-### `arkivstatus` - M050
+### `arkivstatus`
+###### M050
 #### Definisjon
 Status til arkivet
 
@@ -454,9 +474,9 @@ Skifte av status kan bare utføres av autoriserte personer.
 #### Kommentarer
 I løpende og offentlig journaler skal også offentligTittel være med dersom ord i tittelfeltet skal skjermes.
 
-
 ---
-### `arkivdelstatus` - M051
+### `arkivdelstatus`
+###### M051
 #### Definisjon
 Status til den arkivperioden som arkivdelen omfatter
 
@@ -493,7 +513,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `saksstatus` - M052
+### `saksstatus`
+###### M052
 #### Definisjon
 Status til saksmappen, dvs. hvor langt saksbehandlingen har kommet.
 
@@ -532,7 +553,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `journalstatus` - M053
+### `journalstatus`
+###### M053
 #### Definisjon
 Status til journalposten, dvs. om dokumentet er registrert, under behandling eller endelig arkivert.
 
@@ -580,7 +602,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `dokumentstatus` - M054
+### `dokumentstatus`
+###### M054
 #### Definisjon
 Status til dokumentet
 
@@ -613,7 +636,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `moeteregistreringsstatus` - M055
+### `moeteregistreringsstatus`
+###### M055
 #### Definisjon
 Status til møteregistreringen
 
@@ -635,7 +659,8 @@ Valgfrie verdier, eksempler:
 
 
 ---
-### `presedensstatus` - M056
+### `presedensstatus`
+###### M056
 #### Definisjon
 Informasjon om presedensen er gjeldende eller foreldet
 
@@ -666,7 +691,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `journalposttype` - M082
+### `journalposttype`
+###### M082
 #### Definisjon
 Navn på type journalpost
 
@@ -704,7 +730,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `dokumenttype` - M083
+### `dokumenttype`
+###### M083
 #### Definisjon
 Navn på type dokument
 
@@ -740,7 +767,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `merknadstype` - M084
+### `merknadstype`
+###### M084
 #### Definisjon
 Navn på type merknad
 
@@ -773,7 +801,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `moeteregistreringstype` - M085
+### `moeteregistreringstype`
+###### M085
 #### Definisjon
 Navn på type møteregistrering
 
@@ -808,7 +837,8 @@ Kodeliste eksempel:
 | VL   | Vedlegg til møtesak  |
 
 ---
-### `klassifikasjonstype` - M086
+### `klassifikasjonstype`
+###### M086
 #### Definisjon
 Type klassifikasjonssystem
 
@@ -894,7 +924,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `moetesakstype` - M088
+### `moetesakstype`
+###### M088
 #### Definisjon
 Navn på type møtesak
 
@@ -929,7 +960,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `slettingstype` - M089
+### `slettingstype` 
+###### M089
 #### Definisjon
 Navn på hvilket objekt som er slettet
 
@@ -965,7 +997,8 @@ Se gjerne kodelister fra GI-standarden [her](https://raw.githubusercontent.com/k
 Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 
 ---
-### `saksdato` - M100
+### `saksdato` 
+###### M100
 #### Definisjon
 Datoen saken er opprettet
 
@@ -984,7 +1017,8 @@ Skal kunne endres manuelt inntil saksmappen avsluttes
 #### Kommentarer
 
 ---
-### `journaldato` - M101
+### `journaldato` 
+###### M101
 #### Definisjon
 Datoen journalposten er opprettet/arkivert
 
@@ -1003,7 +1037,8 @@ Skal kunne endres manuelt inntil arkivering
 #### Kommentarer
 
 ---
-### `moetedato` - M102
+### `moetedato` 
+###### M102
 #### Definisjon
 Datoen når et utvalgsmøte blir avholdt
 
@@ -1022,7 +1057,8 @@ Skal kunne endres manuelt inntil arkivering
 #### Kommentarer
 
 ---
-### `dokumentetsDato` - M103
+### `dokumentetsDato` 
+###### M103
 #### Definisjon
 Dato som er påført selve dokumentet
 
@@ -1042,7 +1078,8 @@ Skal kunne endres manuelt inntil arkivering
 Kan brukes både for inngående, utgående og organinterne dokumenter
 
 ---
-### `mottattDato` - M104
+### `mottattDato` 
+###### M104
 #### Definisjon
 Dato et eksternt dokument ble mottatt
 
@@ -1062,7 +1099,8 @@ Skal ikke kunne endres ved automatisk registrering, dato for mottak av fysiske d
 Merk at mottattDato ikke behøver å være identisk med _M600 opprettetDato_
 
 ---
-### `sendtDato` - M105
+### `sendtDato` 
+###### M105
 #### Definisjon
 Dato et internt produsert dokument ble sendt/ekspedert
 
@@ -1081,7 +1119,8 @@ Skal ikke kunne endres ved automatisk registrering, dato for forsendelse av fysi
 #### Kommentarer
 
 ---
-### `utlaantDato` - M106
+### `utlaantDato` 
+###### M106
 #### Definisjon
 Dato når en fysisk saksmappe eller journalpost ble utlånt
 
@@ -1101,7 +1140,8 @@ Utlån skal også kunne registreres etter at en saksmappe er avsluttet, eller et
 Det er ikke spesifisert noen dato for tilbakelevering. Tilbakelevering kan markeres ved at _M106 utlaantDato_ slettes. Det er ingen krav om obligatorisk logging av utlån av fysiske dokumenter.
 
 ---
-### `arkivperiodeStartDato` - M107
+### `arkivperiodeStartDato` 
+###### M107
 #### Definisjon
 Dato for starten av en arkivperiode
 
@@ -1121,7 +1161,8 @@ Skal kunne endres manuelt
 Det kan tenkes tilfeller hvor startdatoen ikke er identisk med datoen arkivdelen ble opprettet
 
 ---
-### `arkivperiodeSluttDato` - M108
+### `arkivperiodeSluttDato` 
+###### M108
 #### Definisjon
 Dato for slutten av en arkivperiode
 
@@ -1141,7 +1182,8 @@ Skal kunne endres manuelt
 Det kan forekomme tilfeller hvor sluttdatoen ikke er identisk med datoen arkivdelen ble avsluttet.
 
 ---
-### `forfallsdato` - M109
+### `forfallsdato` 
+###### M109
 #### Definisjon
 Dato som angir fristen for når et inngående dokument må være besvart
 
@@ -1160,7 +1202,8 @@ Nei
 Forfallsdato kan være angitt som en betingelse i det inngående dokumentet
 
 ---
-### `offentlighetsvurdertDato` - M110
+### `offentlighetsvurdertDato` 
+###### M110
 #### Definisjon
 Datoen da offentlighetsvurdering ble foretatt
 
@@ -1179,7 +1222,8 @@ Nei
 Dato for offentlighetsvurdering kan brukes dersom inngående dokumenter automatisk blir midlertidig skjermet ved mottak, og offentlighetsvurderingen skjer på et litt senere tidspunkt.
 
 ---
-### `presedensDato` - M111
+### `presedensDato` 
+###### M111
 #### Definisjon
 Datoen på presedensen
 
@@ -1197,7 +1241,8 @@ Nei
 #### Kommentarer
 
 ---
-### `journalStartDato` - M112
+### `journalStartDato` 
+###### M112
 #### Definisjon
 Startdato for journalutskriftene som inngår i avleveringspakken.
 
@@ -1218,7 +1263,8 @@ Startdato skal selekteres på M101 journaldato
 Startdatoen vil vanligvis være identisk med M107 arkivperiodeStartdato
 
 ---
-### `journalSluttDato` - M113
+### `journalSluttDato` 
+###### M113
 #### Definisjon
 Sluttdato for journalutskriftene som inngår i avleveringspakken.
 
@@ -1239,7 +1285,8 @@ Sluttdato skal selekteres på M101 journaldato
 Sluttdatoen vil vanligvis være identisk med M108 arkivperiodeSluttdato
 
 ---
-### `referanseForloeper` - M202
+### `referanseForloeper` 
+###### M202
 #### Definisjon
 Referanse til den arkivdelen som er forløper for denne arkivdelen, dvs. inneholder forrige arkivperiode.
 
@@ -1257,7 +1304,8 @@ Nei
 #### Kommentarer
 
 ---
-### `referanseArvtaker` - M203
+### `referanseArvtaker` 
+###### M203
 #### Definisjon
 Referanse til den arkivdelen som er arvtaker for denne arkivdelen, dvs.
 inneholder neste arkivperiode.
@@ -1276,7 +1324,8 @@ Nei
 #### Kommentarer
 
 ---
-### `referanseArkivdel` - M208
+### `referanseArkivdel` 
+###### M208
 #### Definisjon
 Referanse til arkivdelen som denne arkivenheten er tilknyttet
 
@@ -1295,7 +1344,8 @@ Nei
 Alle mapper skal ha referanse til arkivdel (selv om tilhørigheten til arkivdel også kan finnes via klasse og klassifikasjonssystem). En mappe, registrering eller en dokumentbeskrivelse som har en annen skjerming, kassasjonsbestemmelse eller dokumentmedium (fysisk/elektronisk) enn resten av dokumentene som tilhører arkivdelen, kan ha referanse til en annen arkivdel som inneholder informasjon om disse "unntakene". Slike arkivdeler vil ikke ha egne barn (dvs. underordnede arkivenheter). Merk at selv om disse arkivenhetene har referanse til en "tom" arkivdel, tilhører de indirekte også den arkivdelen som er utgangspunktet for den hierarkiske arkivstrukturen. Opplysninger om skjerming, kassasjonsbestemmelse og dokumentmedium skal arves fra arkivenheten det refereres til. Slik arv skal da overstyre arven gjennom selve arkivstrukturen. Et eksempel: Alle saksmapper som tilhører en bestemt klasse skal kasseres etter 10 år, unntatt de organinterne dokumentene som skal bevares. Disse dokumentene kan da automatisk tilordnes en annen arkivdel når journalposter med organinterne dokumenter opprettes.
 
 ---
-### `referanseSekundaerKlassifikasjon` - M209
+### `referanseSekundaerKlassifikasjon` 
+###### M209
 #### Definisjon
 Referanse til sekundærklassifikasjon. Kan også referere til flere enn én sekundær klassifikasjon (tertiærklassifikasjon osv.)
 
@@ -1314,7 +1364,8 @@ Nei
 Kan også brukes for å bygge opp mangefasettert klassifikasjon og kommunenes klassifikasjonssystem "K-kodene".
 
 ---
-### `referanseTilMappe` - M210
+### `referanseTilMappe` 
+###### M210
 #### Definisjon
 Kryssreferanse til en _mappe_ fra en annen _mappe_ eller _basisregistrering_
 
@@ -1332,7 +1383,8 @@ Nei
 #### Kommentarer
 
 ---
-### `referanseTilRegistrering` - M212
+### `referanseTilRegistrering` 
+###### M212
 #### Definisjon
 Kryssreferanse til en _basisregistrering_ fra en annen _basisregistrering_ eller _mappe_
 
@@ -1350,7 +1402,8 @@ Nei
 #### Kommentarer
 
 ---
-### `referanseAvskrivesAvJournalpost` - M215
+### `referanseAvskrivesAvJournalpost` 
+###### M215
 #### Definisjon
 Referanse til en eller flere journalposter som avskriver denne journalposten
 
@@ -1368,7 +1421,8 @@ Nei
 #### Kommentarer
 
 ---
-### `referanseDokumentfil` - M218
+### `referanseDokumentfil` 
+###### M218
 #### Definisjon
 Referanse til filen som inneholder det elektroniske dokumentet som dokumentobjektet beskriver
 
@@ -1387,7 +1441,8 @@ Nei
 Referansen skal være en "sti" (dvs. også inneholde katalogstrukturen) til filnavnet som gjør det mulig å identifisere riktig fil i et arkivuttrekk. Stien skal angis relativt i forhold til filen arkivstruktur.xml.
 
 ---
-### `referanseTilKlasse` - M219
+### `referanseTilKlasse` 
+###### M219
 #### Definisjon
 Referanse til en annen klasse
 
@@ -1406,7 +1461,8 @@ Nei
 Kryssreferansen kan gå til en eller flere klasser innenfor samme klassifikasjonssystem, og til en eller flere klasser i andre klassifika- sjonssystem. Kan brukes for å knytte sammen beslektede klasser som ikke kan utledes fra det hierarkiske klassifikasjonssystemet.
 
 ---
-### `referanseForrigeMoete` - M221
+### `referanseForrigeMoete` 
+###### M221
 #### Definisjon
 Referanse til forrige utvalgsmøte
 
@@ -1425,7 +1481,8 @@ Nei
 Kan brukes dersom et møte går over flere dager
 
 ---
-### `referanseNesteMoete` - M222
+### `referanseNesteMoete` 
+###### M222
 #### Definisjon
 Referanse til neste utvalgsmøte
 
@@ -1444,7 +1501,8 @@ Nei
 Kan brukes dersom et møte går over flere dager
 
 ---
-### `referanseTilMoeteregistrering` - M223
+### `referanseTilMoeteregistrering` 
+###### M223
 #### Definisjon
 Referanse til en annen møteregistrering
 
@@ -1462,7 +1520,8 @@ Nei
 Kan brukes for å knytte sammen dokumenter som tilhører samme "møtesak" (Møtemappen har ikke noe eget nivå for møtesaker.)
 
 ---
-### `referanseFraMoeteregistrering` - M224
+### `referanseFraMoeteregistrering` 
+###### M224
 #### Definisjon
 Referanse fra en annen møteregistrering
 
@@ -1480,30 +1539,8 @@ Nei
 Kan brukes for å knytte sammen dokumenter som tilhører samme "møtesak"
 
 ---
-### `dokumentmedium` - M300
-#### Definisjon
-Angivelse av om arkivenheten inneholder fysiske dokumenter, elektroniske dokumenter eller en blanding av fysiske og elektroniske dokumenter
-
-#### Arkivenhet
-_arkiv_, _arkivdel_, _mappe_, _basisregistrering_, _dokumentbeskrivelse_
-
-#### Kilde
-Arves fra overordnet nivå, kan overstyres manuelt
-
-#### Arv
-Nei
-
-#### Betingelser
-Obligatoriske verdier:
-- "Fysisk arkiv"
-- "Elektronisk arkiv"
-- "Blandet fysisk og elektronisk arkiv"
-
-#### Kommentarer
-Obligatorisk ved blanding av fysisk og elektronisk arkiv. Er hele arkivet enten fysisk eller elektronisk, er det tilstrekkelig med verdi på arkivnivå. Er en hel arkivdel enten fysisk eller elektronisk, er det tilstrekkelig å angi det på arkivdelnivå. Dersom underordnede arkivdeler inneholder både fysiske og elektroniske dokumenter, må informasjon om dette arves nedover i hierarkiet. Se også kommentar til M208 referanseArkivdel.
-
----
-### `dokumentmedium` - M300
+### `dokumentmedium` 
+###### M300
 #### Definisjon
 Angivelse av om arkivenheten inneholder fysiske dokumenter, elektroniske dokumenter eller en blanding av fysiske og elektroniske dokumenter
 
@@ -1534,7 +1571,8 @@ Kodeliste eksempel:
 Obligatorisk ved blanding av fysisk og elektronisk arkiv. Er hele arkivet enten fysisk eller elektronisk, er det tilstrekkelig med verdi på arkivnivå. Er en hel arkivdel enten fysisk eller elektronisk, er det tilstrekkelig å angi det på arkivdelnivå. Dersom underordnede arkivdeler inneholder både fysiske og elektroniske dokumenter, må informasjon om dette arves nedover i hierarkiet. Se også kommentar til M208 _referanseArkivdel_.
 
 ---
-### `oppbevaringssted` - M301
+### `oppbevaringssted` 
+###### M301
 #### Definisjon
 Stedet hvor de fysiske dokumentene oppbevares. Kan være angivelse av rom, hylle, skap osv. Overordnede arkivdeler (f.eks. en arkivdel) kan oppbevares på flere steder.
 
@@ -1552,7 +1590,8 @@ Arves fra overordnet nivå, kan overstyres manuelt
 Fysiske dokumenters plassering skal ellers gå fram av arkivstrukturen. Fysiske dokumenter i et sakarkiv skal i utgangspunktet være ordnet i overordnede omslag (f.eks. hengemapper) etter stigende klasseID. Innenfor hver av disse skal omslagene skal dokumentene ligge i fysiske saksmapper som er ordnet etter stigende mappeID. Innenfor saksmappene skal dokumentene være ordnet etter stigende journalpostnummer ("dokumentnummer"). Vedlegg skal legges sammen med tilhørende hoveddokument.
 
 ---
-### `partNavn` - M302
+### `partNavn` 
+###### M302
 #### Definisjon
 Navn på virksomhet eller person som er part
 
@@ -1569,7 +1608,8 @@ Registreres manuelt eller automatisk fra fagsystem
 #### Kommentarer
 
 ---
-### `partRolle` - M303
+### `partRolle` 
+###### M303
 #### Definisjon
 Angivelse av rollen til parten
 
@@ -1602,7 +1642,8 @@ Kodeliste eksempel:
 #### Kommentarer
 
 ---
-### `antallVedlegg` - M304
+### `antallVedlegg` 
+###### M304
 #### Definisjon
 Antall fysiske vedlegg til et fysisk hoveddokument
 
@@ -1619,7 +1660,8 @@ Registreres manuelt
 #### Kommentarer
 
 ---
-### `administrativEnhet` - M305
+### `administrativEnhet` 
+###### M305
 #### Definisjon
 Identifikator til avdeling, kontor eller annen administrativ enhet som har ansvaret for saksbehandlingen
 
@@ -1639,7 +1681,8 @@ Merk at på journalpostnivå grupperes administrativEnhet sammen med M307 saksbe
 
 
 ---
-### `saksansvarlig` - M306
+### `saksansvarlig`
+###### M306
 #### Definisjon
 Identifikator til saksansvarlig
 
@@ -1657,7 +1700,8 @@ Registreres automatisk på grunnlag av innlogget bruker eller annen saksbehandli
 #### Kommentarer
 
 ---
-### `saksbehandler` - M307
+### `saksbehandler`
+###### M307
 #### Definisjon
 Identifikator til saksbehandler
 
@@ -1676,7 +1720,8 @@ Registreres automatisk på grunnlag av innlogget bruker eller annen saksbehandli
 Merk at saksbehandler grupperes inn i korrespondansepart på journalpostnivå. Se kommentar til M305 _administrativEnhet_.
 
 ---
-### `journalenhet` - M308
+### `journalenhet`
+###### M308
 #### Definisjon
 Navn på enhet som har det arkivmessige ansvaret for kvalitetssikring av arkivdanningen, og eventuelt registrering (journalføring) og arkivering av fysiske dokumenter
 
@@ -1695,7 +1740,8 @@ Er ikke lenger obligatorisk i Noark 5. Journalenhet er helt uavhengig av adminis
 #### Kommentarer
 
 ---
-### `utlaantTil` - M309
+### `utlaantTil` 
+###### M309
 #### Definisjon
 Navnet på person som har lånt en fysisk saksmappe
 
@@ -1713,7 +1759,8 @@ Utlån skal også kunne registreres etter at en saksmappe er avsluttet, eller at
 #### Kommentarer
 
 ---
-### `merknadstekst` - M310
+### `merknadstekst` 
+###### M310
 #### Definisjon
 Merknad fra saksbehandler, leder eller arkivpersonale.
 
@@ -1731,7 +1778,8 @@ Registreres manuelt
 Merknaden bør gjelde selve saksbehandlingen eller forhold rundt arkiveringen av dokumentene som tilhører arkivenheten.
 
 ---
-### `presedensHjemmel` - M311
+### `presedensHjemmel` 
+###### M311
 #### Definisjon
 Lovparagrafen som saken eller journalposten danner presedens for
 
@@ -1748,7 +1796,8 @@ Registreres manuelt ved opprettelse av presedens
 #### Kommentarer
 
 ---
-### `rettskildefaktor` - M312
+### `rettskildefaktor` 
+###### M312
 #### Definisjon
 En argumentkilde som brukes til å løse rettslige problemer. En retts- anvender som skal ta stilling til et juridisk spørsmål, vil ta utgangspunkt i en rettskildefaktor.
 
@@ -1766,7 +1815,8 @@ Registreres manuelt ved opprettelse av presedens
 En rettskildefaktor kan være en lov- eller forskriftstekst, lovforarbeider, domstolspraksis, andre myndigheters praksis, privates praksis (kontraktspraksis), rettsoppfatninger, reelle hensyn, folkerett, EU-/ EØS- rett mv.
 
 ---
-### `seleksjon` - M313
+### `seleksjon`
+###### M313
 #### Definisjon
 Beskrivelse av kriteriene som er brukt ved seleksjon av journalrapportenes innhold.
 
@@ -1784,7 +1834,8 @@ loependeJournal.xml og offentligJournal.xml
 Både løpende og offentlig journal er i utgangspunktet selektert etter journaldato. Andre kriterier kan eventuelt brukes i tillegg.
 
 ---
-### `utvalg` - M370
+### `utvalg` 
+###### M370
 #### Definisjon
 Navn på utvalget som avholdt møte
 
@@ -1801,7 +1852,8 @@ Registreres manuelt ved opprettelsen av møtemappen
 #### Kommentarer
 
 ---
-### `moetested` - M371
+### `moetested` 
+###### M371
 #### Definisjon
 Sted hvor møtet ble avholdt
 
@@ -1818,7 +1870,8 @@ Registreres manuelt ved opprettelsen av møtemappen
 #### Kommentarer
 
 ---
-### `moetedeltakerNavn` - M372
+### `moetedeltakerNavn` 
+###### M372
 #### Definisjon
 Navn på person som var til stedet på møtet
 
@@ -1835,7 +1888,8 @@ Registreres manuelt ved opprettelsen av møtemappen, kan eventuelt også hentes 
 #### Kommentarer
 
 ---
-### `moetedeltakerFunksjon` - M373
+### `moetedeltakerFunksjon` 
+###### M373
 #### Definisjon
 Funksjon eller rolle til personen som deltok på møtet
 
@@ -1862,7 +1916,8 @@ Kodeliste eksempel:
 #### Kommentarer
 
 ---
-### `korrespondansepartNavn` - M400
+### `korrespondansepartNavn` 
+###### M400
 #### Definisjon
 Navn på person eller organisasjon som er avsender eller mottaker av dokumentet
 
@@ -1880,7 +1935,8 @@ Registreres manuelt eller automatisk fra dokumentet
 Navn på korrespondansepart forekommer én gang innenfor objektet korrespondansepart, men denne kan forekomme flere ganger innenfor en journalpost. De samme gjelder alle elementene nedenfor.
 
 ---
-### `postadresse` - M406
+### `postadresse` 
+###### M406
 #### Definisjon
 Postadressen til en avsender/mottaker eller sakspart
 
@@ -1898,7 +1954,8 @@ Registreres manuelt eller automatisk fra dokumentet
 Navn på korrespondansepart forekommer én gang innenfor objektet korrespondansepart, men denne kan forekomme flere ganger innenfor en journalpost. De samme gjelder alle elementene nedenfor.
 
 ---
-### `postnummer` - M407
+### `postnummer` 
+###### M407
 #### Definisjon
 Postnummeret til en avsender/mottaker eller sakspart
 
@@ -1915,7 +1972,8 @@ Registreres manuelt eller automatisk fra dokumentet
 #### Kommentarer
 
 ---
-### `poststed` - M408
+### `poststed` 
+###### M408
 #### Definisjon
 Poststedet til en avsender/mottaker eller sakspart
 
@@ -1932,7 +1990,8 @@ Registreres manuelt eller automatisk fra dokumentet
 #### Kommentarer
 
 ---
-### `land` - M409
+### `land` 
+###### M409
 #### Definisjon
 Land dersom adressen er i utlandet
 
@@ -1949,7 +2008,8 @@ Registreres manuelt eller automatisk fra dokumentet
 #### Kommentarer
 
 ---
-### `epostadresse` - M410
+### `epostadresse` 
+###### M410
 #### Definisjon
 E-postadressen til en avsender/mottaker eller sakspart
 
@@ -1966,7 +2026,8 @@ Registreres manuelt eller automatisk fra dokumentet
 #### Kommentarer
 
 ---
-### `telefonnummer` - M411
+### `telefonnummer` 
+###### M411
 #### Definisjon
 Telefonnummeret til en avsender/mottaker eller sakspart
 
@@ -1983,7 +2044,8 @@ Registreres manuelt eller automatisk fra dokumentet
 #### Kommentarer
 
 ---
-### `kontaktperson` - M412
+### `kontaktperson` 
+###### M412
 #### Definisjon
 Kontaktperson hos en organisasjon som er avsender eller mottaker, eller sakspart
 
@@ -2000,7 +2062,8 @@ Registreres manuelt eller automatisk fra dokumentet
 #### Kommentarer
 
 ---
-### `kassasjonsvedtak` - M450
+### `kassasjonsvedtak` 
+###### M450
 #### Definisjon
 Handling som skal utføres ved bevaringstidens slutt.
 
@@ -2030,7 +2093,8 @@ Kodeliste eksempel:
 #### Kommentarer
 
 ---
-### `bevaringstid` - M451
+### `bevaringstid` 
+###### M451
 #### Definisjon
 Antall år dokumentene som tilhører denne arkivdelen skal bevares.
 
@@ -2048,7 +2112,8 @@ Registreres manuelt ved opprettelse av arkivdel eller klasse. Arves til underlig
 Tidspunktet for når bevaringstiden starter å løpe, vil vanligvis være når en mappe avsluttes. Men andre regler kan være aktuelle.
 
 ---
-### `kassasjonsdato` - M452
+### `kassasjonsdato` 
+###### M452
 #### Definisjon
 Dato for når dokumentene som tilhører denne arkivenheten skal kunne kasseres, eller vurderes for bevaring og kassasjon på ny
 
@@ -2065,7 +2130,8 @@ Datoen beregnes automatisk på grunnlag av _M451 Bevaringstid_, eller registrere
 #### Kommentarer
 
 ---
-### `kassasjonshjemmel` - M453
+### `kassasjonshjemmel` 
+###### M453
 #### Definisjon
 Angivelse av hjemmel for kassasjon
 
@@ -2083,7 +2149,8 @@ Registreres manuelt ved opprettelse av arkivdel eller klasse. Arves til underlig
 Hjemmel kan f.eks. være Riksarkivarens bevarings- og kassasjons- vedtak.
 
 ---
-### `tilgangsrestriksjon` - M500
+### `tilgangsrestriksjon` 
+###### M500
 #### Definisjon
 Angivelse av at dokumentene som tilhører arkivenheten ikke er offentlig tilgjengelig i henhold til offentlighetsloven eller av en annen grunn
 
@@ -2118,7 +2185,8 @@ Kodeliste:
 #### Kommentarer
 
 ---
-### `skjermingshjemmel` - M501
+### `skjermingshjemmel` 
+###### M501
 #### Definisjon
 Henvisning til hjemmel (paragraf) i offentlighetsloven, sikkerhetsloven eller beskyttelsesinstruksen
 
@@ -2135,7 +2203,8 @@ Registreres automatisk på grunnlag av valgt tilgangskode, kan overstyres manuel
 #### Kommentarer
 
 ---
-### `skjermingMetadata` - M502
+### `skjermingMetadata` 
+###### M502
 #### Definisjon
 Angivelse av hvilke metadataelementer som skal skjermes.
 
@@ -2185,7 +2254,8 @@ Kodeliste:
 Skjerming av klasseID (arkivnøkkel, arkivkode) er f.eks. aktuelt når identifikasjonen er et fødselsnummer. Dersom utvalgte ord fra tittel skjermes, er metadataelementet M025 offentligTittel obligatorisk. Skjerming av navn på part i sak angis for saksmappe, skjerming av navn på avsender og mottaker angis for journalpost, skjerming av merknader angis for saksmappe og journalpost. Ved midlertidig skjerming skal alle metadata ovenfor skjermes, må bare brukes inntil skjermingsbehovet er vurdert.
 
 ---
-### `skjermingDokument` - M503
+### `skjermingDokument` 
+###### M503
 #### Definisjon
 Angivelse av at hele dokumentet eller deler av det må skjermes.
 
@@ -2216,7 +2286,8 @@ Kodeliste:
 Dersom deler av dokumentet skal skjermes, må dokumentet også finnes i en variant. Her må all informasjon som skal skjermes, være "sladdet".
 
 ---
-### `skjermingsvarighet` - M504
+### `skjermingsvarighet`
+###### M504
 #### Definisjon
 Antall år skjermingen skal opprettholdes.
 
@@ -2234,7 +2305,8 @@ Registreres automatisk knyttet til valg av tilgangskode, kan registreres manuelt
 Tidspunktet for når skjermingsvarigheten starter å løpe, vil vanligvis være når journalposten ble registrert, men det skal være mulig med andre regler.
 
 ---
-### `skjermingOpphoererDato` - M505
+### `skjermingOpphoererDato`
+###### M505
 #### Definisjon
 Datoen skjermingen skal oppheves.
 
@@ -2290,7 +2362,8 @@ Kodeliste:
 Dokumenter gradert "Strengt hemmelig", "Hemmelig", "Konfidensielt" og "Strengt fortrolig" skal føres i en egen journal som i sin helhet er unntatt fra innsyn.
 
 ---
-### `elektroniskSignaturSikkerhetsnivaa` - M507
+### `elektroniskSignaturSikkerhetsnivaa`
+###### M507
 #### Definisjon
 Angivelse av hvilket sikkerhetsnivå som ble brukt ved forsendelse og mottak av elektroniske dokumenter
 
@@ -2322,7 +2395,8 @@ Kodeliste:
 #### Kommentarer
 
 ---
-### `elektroniskSignaturVerifisert` - M508
+### `elektroniskSignaturVerifisert`
+###### M508
 #### Definisjon
 Angivelse av om et dokument er mottatt med elektronisk signatur, og om signaturen er verifisert.
 
@@ -2351,7 +2425,8 @@ Kodeliste:
 Dersom signaturen er verifisert, skal det logges hvem som verifiserte den og når det skjedde
 
 ---
-### `brukerNavn` - M580
+### `brukerNavn`
+###### M580
 #### Definisjon
 Navn på bruker av en Noark 5-løsning
 
@@ -2391,7 +2466,8 @@ Ingen obligatoriske verdier. Aktuelle verdier kan være:
 #### Kommentarer
 
 ---
-### `brukerstatus` - M582
+### `brukerstatus`
+###### M582
 #### Definisjon
 Status til en bruker av en Noark 5-løsning.
 
@@ -2411,7 +2487,8 @@ Ingen obligatoriske verdier. Aktuelle verdier kan være:
 #### Kommentarer
 
 ---
-### `administrativEnhetNavn` - M583
+### `administrativEnhetNavn`
+###### M583
 #### Definisjon
 Navn på administrativ enhet
 
@@ -2429,7 +2506,8 @@ Registreres manuelt av administrator
 Navn på administrativ enhet vil registreres flere steder i arkivstrukturen, f.eks. sammen med saksansvarlig eller saksbehandler på saksmappe eller journalpost.
 
 ---
-### `administrativEnhetsstatus` - M584
+### `administrativEnhetsstatus`
+###### M584
 #### Definisjon
 Status til den administrative enheten
 
@@ -2449,7 +2527,8 @@ Ingen obligatoriske verdier. Aktuelle verdier kan være:
 #### Kommentarer
 
 ---
-### `referanseOverordnetEnhet` - M585
+### `referanseOverordnetEnhet`
+###### M585
 #### Definisjon
 Referanse til enhet som er direkte overordnet denne enheten
 
@@ -2466,7 +2545,8 @@ Registreres manuelt av administrator
 #### Kommentarer
 
 ---
-### `opprettetDato` - M600
+### `opprettetDato`
+###### M600
 #### Definisjon
 Referanse til enhet som er direkte overordnet denne enheten
 
@@ -2484,7 +2564,8 @@ Skal ikke kunne endres
 #### Kommentarer
 
 ---
-### `opprettetAv` - M601
+### `opprettetAv`
+###### M601
 #### Definisjon
 Navn på person som opprettet/registrerte arkivenheten
 
@@ -2502,7 +2583,8 @@ Skal ikke kunne endres
 #### Kommentarer
 
 ---
-### `avsluttetDato` - M602
+### `avsluttetDato`
+###### M602
 #### Definisjon
 Dato og klokkeslett når arkivenheten ble avsluttet/lukket
 
@@ -2520,7 +2602,8 @@ Skal ikke kunne endres. Obligatorisk dersom arkivdelen er avsluttet.
 #### Kommentarer
 
 ---
-### `avsluttetAv` - M603
+### `avsluttetAv`
+###### M603
 #### Definisjon
 Navn på person som avsluttet/lukket arkivenheten
 
@@ -2538,7 +2621,8 @@ Skal ikke kunne endres. Obligatorisk dersom arkivdelen er avsluttet.
 #### Kommentarer
 
 ---
-### `arkivertDato` - M604
+### `arkivertDato`
+###### M604
 #### Definisjon
 Dato og klokkeslett når alle dokumentene som er tilknyttet registreringen ble arkivert
 
@@ -2557,7 +2641,8 @@ Kan ikke endres
 Arkivering innebærer at dokumentene blir "frosset", dvs. sperret for all videre redigering/endring
 
 ---
-### `arkivertAv` - M605
+### `arkivertAv`
+###### M605
 #### Definisjon
 Navn på person som arkiverte dokumentet og frøs det for all videre redigering
 
@@ -2575,7 +2660,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `antallJournalposter` - M609
+### `antallJournalposter`
+###### M609
 #### Definisjon
 Antall journalposter i rapporten
 
@@ -2593,7 +2679,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `merknadsdato` - M611
+### `merknadsdato`
+###### M611
 #### Definisjon
 Dato og klokkeslett når merknaden ble registrert
 
@@ -2611,7 +2698,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `merknadRegistrertAv` - M612
+### `merknadRegistrertAv`
+###### M612
 #### Definisjon
 Navn på person som har registrert merknaden
 
@@ -2629,7 +2717,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `slettetDato` - M613
+### `slettetDato`
+###### M613
 #### Definisjon
 Dato og klokkeslett når et dokument ble slettet
 
@@ -2648,7 +2737,8 @@ Kan ikke endres
 Informasjon om sletting av dokumenter i produksjonsformat skal ikke avleveres. Sletting må ikke blandes sammen med _kassasjon_.
 
 ---
-### `slettetAv` - M614
+### `slettetAv`
+###### M614
 #### Definisjon
 Navn på person som har utført en kontrollert kassasjon av dokumenter, eller sletting av versjoner, formater og varianter.
 
@@ -2667,7 +2757,8 @@ Kan ikke endres
 Sletting må ikke blandes sammen med _kassasjon_.
 
 ---
-### `konvertertDato` - M615
+### `konvertertDato`
+###### M615
 #### Definisjon
 Dato og klokkeslett for når et dokument ble konvertert fra et format til et annet
 
@@ -2685,7 +2776,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `konvertertAv` - M616
+### `konvertertAv`
+###### M616
 #### Definisjon
 Person eller system som har foretatt konverteringen
 
@@ -2703,7 +2795,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `avskrivningsdato` - M617
+### `avskrivningsdato`
+###### M617
 #### Definisjon
 Dato et dokument ble avskrevet
 
@@ -2721,7 +2814,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `avskrevetAv` - M618
+### `avskrevetAv`
+###### M618
 #### Definisjon
 Navn på person som har foretatt avskrivning
 
@@ -2739,7 +2833,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `avskrivningsmaate` - M619
+### `avskrivningsmaate`
+###### M619
 #### Definisjon
 Måten en journalpost har blitt avskrevet på
 
@@ -2774,7 +2869,8 @@ Kodeliste:
 #### Kommentarer
 
 ---
-### `tilknyttetDato` - M620
+### `tilknyttetDato`
+###### M620
 #### Definisjon
 Datoen et dokument ble knyttet til en registrering
 
@@ -2792,7 +2888,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `tilknyttetAv` - M621
+### `tilknyttetAv`
+###### M621
 #### Definisjon
 Navn på person som knyttet et dokument til en registrering
 
@@ -2810,7 +2907,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `verifisertDato` - M622
+### `verifisertDato`
+###### M622
 #### Definisjon
 Dato en elektronisk signatur ble verifisert
 
@@ -2828,7 +2926,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `verifisertAv` - M623
+### `verifisertAv`
+###### M623
 #### Definisjon
 Navn på person som har verifisert en elektronisk signatur
 
@@ -2846,7 +2945,8 @@ Kan ikke endres
 #### Kommentarer
 
 ---
-### `graderingsDato` - M624
+### `graderingsDato`
+###### M624
 #### Definisjon
 Dato og klokkeslett når et dokument ble gradert
 
@@ -2863,7 +2963,8 @@ Registreres automatisk ved gradering
 #### Kommentarer
 
 ---
-### `gradertAv` - M625
+### `gradertAv`
+###### M625
 #### Definisjon
 Navn på person som foretok graderingen
 
@@ -2880,7 +2981,8 @@ Registreres automatisk ved gradering
 #### Kommentarer
 
 ---
-### `nedgraderingsdato` - M626
+### `nedgraderingsdato`
+###### M626
 #### Definisjon
 Dato og klokkeslett når et dokument ble nedgradert
 
@@ -2897,7 +2999,8 @@ Registreres automatisk ved nedgradering
 #### Kommentarer
 
 ---
-### `nedgradertAv` - M627
+### `nedgradertAv`
+###### M627
 #### Definisjon
 Navn på person som foretok nedgraderingen
 
@@ -2914,7 +3017,8 @@ Registreres automatisk ved nedgradering
 #### Kommentarer
 
 ---
-### `presedensGodkjentDato` - M628
+### `presedensGodkjentDato`
+###### M628
 #### Definisjon
 Dato og klokkeslett for når presedensen er godkjent
 
@@ -2931,7 +3035,8 @@ Registreres automatisk dersom det finnes funksjonalitet for å godkjenne presede
 #### Kommentarer
 
 ---
-### `presedensGodkjentAv` - M629
+### `presedensGodkjentAv`
+###### M629
 #### Definisjon
 Navn på person som har godkjent presedensen
 
@@ -2948,7 +3053,8 @@ Registreres automatisk dersom det finnes funksjonalitet for å godkjenne presede
 #### Kommentarer
 
 ---
-### `kassertDato` - M630
+### `kassertDato`
+###### M630
 #### Definisjon
 Dato og klokkeslett når kassasjonen ble utført
 
@@ -2966,7 +3072,8 @@ Skal ikke kunne endres
 #### Kommentarer
 
 ---
-### `kassertAv` - M631
+### `kassertAv`
+###### M631
 #### Definisjon
 Navn på person som har utført kassasjonen
 
@@ -2984,7 +3091,8 @@ Skal ikke kunne endres
 #### Kommentarer
 
 ---
-### `flytTil` - M660
+### `flytTil`
+###### M660
 #### Definisjon
 Person som har mottatt for godkjennelse et dokument som har vært sendt på flyt
 
@@ -3002,7 +3110,8 @@ Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke kunne endres
 #### Kommentarer
 
 ---
-### `flytMottattDato` - M661
+### `flytMottattDato`
+###### M661
 #### Definisjon
 Dato og klokkeslett et dokument på flyt ble mottatt
 
@@ -3020,7 +3129,8 @@ Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke kunne endres
 #### Kommentarer
 
 ---
-### `flytSendtDato` - M662
+### `flytSendtDato`
+###### M662
 #### Definisjon
 Dato og klokkeslett et dokument på flyt ble sendt videre
 
@@ -3038,7 +3148,8 @@ Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke kunne endres
 #### Kommentarer
 
 ---
-### `flytStatus` - M663
+### `flytStatus`
+###### M663
 #### Definisjon
 Godkjennelse/ikke godkjennelse av dokumentet som er sendt på flyt
 
@@ -3068,7 +3179,8 @@ Kodeliste:
 #### Kommentarer
 
 ---
-### `flytMerknad` - M664
+### `flytMerknad`
+###### M664
 #### Definisjon
 Merknad eller kommentar til et dokument som er sendt på flyt
 
@@ -3085,7 +3197,8 @@ Registreres manuelt
 #### Kommentarer
 
 ---
-### `flytFra` - M665
+### `flytFra`
+###### M665
 #### Definisjon
 Person som har sendt et dokument på flyt
 
@@ -3102,7 +3215,8 @@ Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke kunne endres.
 #### Kommentarer
 
 ---
-### `referanseArkivenhet` - M680
+### `referanseArkivenhet`
+###### M680
 #### Definisjon
 Referanse til arkivenheten (systemID) som inneholder metadata-elementet som ble endret
 
@@ -3119,7 +3233,8 @@ Registreres automatisk ved endring av metadata
 #### Kommentarer
 
 ---
-### `referanseMetadata` - M681
+### `referanseMetadata`
+###### M681
 #### Definisjon
 Navnet på metadataelementet som ble endret
 
@@ -3136,7 +3251,8 @@ Registreres automatisk ved endring av metadata
 #### Kommentarer
 
 ---
-### `endretDato` - M682
+### `endretDato`
+###### M682
 #### Definisjon
 Dato og klokkeslett når et metadataelement ble endret
 
@@ -3153,7 +3269,8 @@ Registreres automatisk ved endring av metadata
 #### Kommentarer
 
 ---
-### `endretAv` - M683
+### `endretAv`
+###### M683
 #### Definisjon
 Dato og klokkeslett når et metadataelement ble endret
 
@@ -3170,7 +3287,8 @@ Registreres automatisk ved endring av metadata
 #### Kommentarer
 
 ---
-### `tidligereVerdi` - M684
+### `tidligereVerdi`
+###### M684
 #### Definisjon
 Innholdet i metadataelementet før det ble endret
 
@@ -3187,7 +3305,8 @@ Registreres automatisk ved endring av metadata
 #### Kommentarer
 
 ---
-### `nyVerdi` - M685
+### `nyVerdi`
+###### M685
 #### Definisjon
 Det nye innholdet i metadataelementet
 
@@ -3204,7 +3323,8 @@ Registreres automatisk ved endring av metadata
 #### Kommentarer
 
 ---
-### `variantformat` - M700
+### `variantformat`
+###### M700
 #### Definisjon
 Angivelse av hvilken variant et dokument forekommer i
 
@@ -3237,7 +3357,8 @@ Kodeliste:
 #### Kommentarer
 
 ---
-### `format` - M701
+### `format`
+###### M701
 #### Definisjon
 Dokumentets format
 
@@ -3269,7 +3390,8 @@ Kodeliste:
 #### Kommentarer
 
 ---
-### `formatDetaljer` - M702
+### `formatDetaljer`
+###### M702
 #### Definisjon
 Nærmere spesifikasjon av dokuments format, f.eks. informasjon om komprimering
 
@@ -3306,7 +3428,8 @@ Kan ikke endres. Sjekksummen skal være heksadesimal uten noen formatteringstegn
 #### Kommentarer
 
 ---
-### `sjekksumAlgoritme` - M706
+### `sjekksumAlgoritme`
+###### M706
 #### Definisjon
 Algoritmen som er brukt for å beregne sjekksummen
 
@@ -3324,7 +3447,8 @@ Kan ikke endres. Algoritmen som skal brukes inntil videre er SHA256.
 #### Kommentarer
 
 ---
-### `filstoerrelse` - M707
+### `filstoerrelse`
+###### M707
 #### Definisjon
 Størrelsen på fila i antall bytes oppgitt med desimaltall
 
@@ -3342,7 +3466,8 @@ Kan ikke endres.
 #### Kommentarer
 
 ---
-### `virksomhetsspesifikkeMetadata` - M711
+### `virksomhetsspesifikkeMetadata`
+###### M711
 #### Definisjon
 Et overordnet metadataelement som kan inneholde egendefinerte metadata. Disse metadataene må da være spesifisert i et eller flere XML-skjema.
 
@@ -3358,7 +3483,8 @@ _mappe (med sakspart)_, _basisregistrering_
 #### Kommentarer
 
 ---
-### `konvertertFraFormat` - M712
+### `konvertertFraFormat`
+###### M712
 #### Definisjon
 Formatet dokumentet hadde før det ble konvertert
 
@@ -3377,7 +3503,8 @@ Kan ikke endres
 Dette vil vanligvis være produksjonsformatet, men kan også være et annet arkivformat. Faste verdier bestemmes senere.
 
 ---
-### `konvertertTilFormat` - M713
+### `konvertertTilFormat`
+###### M713
 #### Definisjon
 Formatet dokumentet fikk etter konvertering
 
@@ -3396,7 +3523,8 @@ Kan ikke endres
 Faste verdier bestemmes senere
 
 ---
-### `konverteringsverktoey` - M714
+### `konverteringsverktoey`
+###### M714
 #### Definisjon
 Navn på det IT-verktøyet som ble brukt til å foreta konverteringen
 
@@ -3412,7 +3540,8 @@ _dokumentobjekt_
 #### Kommentarer
 
 ---
-### `konverteringskommentar` - M715
+### `konverteringskommentar`
+###### M715
 #### Definisjon
 Kommentarer til konverteringen
 
@@ -3433,7 +3562,8 @@ _dokumentobjekt_
 Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokumentasjon.
 
 ---
-### `fagsystem` - GIA2-M010
+### `fagsystem`
+###### GIA2-M010
 #### Definisjon
 
 #### Arkivenhet
@@ -3448,39 +3578,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `noekkel` - GIA2-M011
-
-#### Definisjon
-
-#### Arkivenhet
-
-#### Kilde
-
-#### Arv
-
-#### Betingelser
-
-#### Kommentarer
-
----
-
-### `referanseAvskriverJournalpost` - GIA2-M200
-
-#### Definisjon
-
-#### Arkivenhet
-
-#### Kilde
-
-#### Arv
-
-#### Betingelser
-
-#### Kommentarer
-
----
-
-### `referanseTilDokumentbeskrivelse` - GIA2-M201
+### `noekkel`
+###### GIA2-M011
 
 #### Definisjon
 
@@ -3496,7 +3595,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `kommunenummer` - GIA2-M300
+### `referanseAvskriverJournalpost`
+###### GIA2-M200
 
 #### Definisjon
 
@@ -3512,7 +3612,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `gardsnummer` - GIA2-M301
+### `referanseTilDokumentbeskrivelse`
+###### GIA2-M201
 
 #### Definisjon
 
@@ -3528,7 +3629,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `bruksnummer` - GIA2-M302
+### `kommunenummer`
+###### GIA2-M300
 
 #### Definisjon
 
@@ -3544,7 +3646,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `festenummer` - GIA2-M303
+### `gardsnummer`
+###### GIA2-M301
 
 #### Definisjon
 
@@ -3560,7 +3663,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `seksjonsnummer` - GIA2-M304
+### `bruksnummer`
+###### GIA2-M302
 
 #### Definisjon
 
@@ -3576,7 +3680,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `bygningsnummer` - GIA2-M305
+### `festenummer`
+###### GIA2-M303
 
 #### Definisjon
 
@@ -3592,7 +3697,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `endringsloepenummer` - GIA2-M306
+### `seksjonsnummer`
+###### GIA2-M304
 
 #### Definisjon
 
@@ -3608,7 +3714,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `fylkesnummer` - GIA2-M307
+### `bygningsnummer`
+###### GIA2-M305
 
 #### Definisjon
 
@@ -3624,7 +3731,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `landkode` - GIA2-M308
+### `endringsloepenummer`
+###### GIA2-M306
 
 #### Definisjon
 
@@ -3640,7 +3748,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `planidentifikasjon` - GIA2-M309
+### `fylkesnummer`
+###### GIA2-M307
 
 #### Definisjon
 
@@ -3656,7 +3765,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `x` - GIA2-M310
+### `landkode`
+###### GIA2-M308
 
 #### Definisjon
 
@@ -3672,7 +3782,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `y` - GIA2-M311
+### `planidentifikasjon`
+###### GIA2-M309
 
 #### Definisjon
 
@@ -3688,7 +3799,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `z` - GIA2-M312
+### `x`
+###### GIA2-M310
 
 #### Definisjon
 
@@ -3704,7 +3816,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `koordinatsystem` - GIA2-M313
+### `y`
+###### GIA2-M311
 
 #### Definisjon
 
@@ -3720,7 +3833,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `forsendelsesmaate` - GIA2-M400
+### `z`
+###### GIA2-M312
 
 #### Definisjon
 
@@ -3736,7 +3850,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `hendelsestype` - GIA2-M401
+### `koordinatsystem`
+###### GIA2-M313
 
 #### Definisjon
 
@@ -3752,7 +3867,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `hendelsesdato` - GIA2-M402
+### `forsendelsesmaate`
+###### GIA2-M400
 
 #### Definisjon
 
@@ -3768,7 +3884,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `personid` - GIA2-M403
+### `hendelsestype`
+###### GIA2-M401
 
 #### Definisjon
 
@@ -3784,7 +3901,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `organisasjonid` - GIA2-M404
+### `hendelsesdato`
+###### GIA2-M402
 
 #### Definisjon
 
@@ -3800,7 +3918,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `utfortAv` - M405
+### `personid`
+###### GIA2-M403
 
 #### Definisjon
 
@@ -3816,7 +3935,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `erSkjermet` - GIA2-M500
+### `organisasjonid`
+###### GIA2-M404
 
 #### Definisjon
 
@@ -3832,7 +3952,42 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 
-### `erPersonnavn` - GIA2-M501
+### `utfortAv`
+###### M405
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `erSkjermet`
+###### GIA2-M500
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `erPersonnavn`
+###### GIA2-M501
 
 #### Definisjon
 
@@ -3852,7 +4007,8 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 Følgende felter kommer fra arbeidet med Fiks Arkiv og mangler en utfyllende dokumentasjon.
 
 ---
-### `kode` - FA-M001
+### `kode`
+###### FA-M001
 #### Definisjon
 Kode er basen for felter som f.eks. dokumenttype som er av typen kode. Disse har da verdier fra kodelister.
 Kode består av **kode** og **beskrivelse**.
@@ -3870,7 +4026,8 @@ Elementet **kode** er en kort identifkator mens **beskrivelse** kan være en len
 Elementet **kode** er den som er påkrevd og er typisk en forkortelse for hva den representerer. 
 
 ---
-### `identifikatorer` - FA-M002
+### `identifikatorer`
+###### FA-M002
 #### Definisjon
 Inneholder forskjellige identifikatorer som "navn", "identifikator" (kan være fra annet system som f.eks. AD), "epostadresse" og "initialer"
 
@@ -3885,7 +4042,8 @@ Inneholder forskjellige identifikatorer som "navn", "identifikator" (kan være f
 #### Kommentarer
 
 ---
-### `saksnummer` - FA-M003
+### `saksnummer`
+###### FA-M003
 #### Definisjon
 Saksnummer består av kombinasjonen saksaar og sakssekvensnummer som tilsammen blir et unikt saksnummer. 
 Sikrer at saksnummer alltid er på denne formen. 
@@ -3901,7 +4059,8 @@ Sikrer at saksnummer alltid er på denne formen.
 #### Kommentarer
 
 ---
-### `eksternNoekkel` - FA-M004
+### `eksternNoekkel`
+###### FA-M004
 #### Definisjon
 EksternNoekkel er en nøkkel fra fagsystemet. Består av navn/id (fagsystem) for fagsystem og en nøkkel (noekkel) som er id fra fagsystemet.
 
@@ -3916,7 +4075,8 @@ EksternNoekkel er en nøkkel fra fagsystemet. Består av navn/id (fagsystem) for
 #### Kommentarer
 
 ---
-### `journalnummer` - FA-M005
+### `journalnummer`
+###### FA-M005
 #### Definisjon
 Journalnummer består av kombinasjonen journalaar og journalsekvensnummer som tilsammen blir et unikt journalnummer.
 Sikrer at journalnummer alltid er på denne formen.
@@ -3932,7 +4092,8 @@ Sikrer at journalnummer alltid er på denne formen.
 #### Kommentarer
 
 ---
-### `journalnummer` - FA-M006
+### `journalnummer`
+###### FA-M006
 #### Definisjon
 Journalnummer består av kombinasjonen journalaar og journalsekvensnummer som tilsammen blir et unikt journalnummer.
 Sikrer at journalnummer alltid er på denne formen.
@@ -3948,7 +4109,8 @@ Sikrer at journalnummer alltid er på denne formen.
 #### Kommentarer
 
 ---
-### `klassifikasjonssystemID` - FA-M007
+### `klassifikasjonssystemID`
+###### FA-M007
 #### Definisjon
 Unik ID for et klassifikasjonssystem
 
@@ -3963,7 +4125,8 @@ Unik ID for et klassifikasjonssystem
 #### Kommentarer
 
 ---
-### `korrespondansepartID` - FA-M008
+### `korrespondansepartID`
+###### FA-M008
 #### Definisjon
 Unik ID for en korrespondansepart
 
@@ -3978,7 +4141,8 @@ Unik ID for en korrespondansepart
 #### Kommentarer
 
 ---
-### `merknadID` - FA-M009
+### `merknadID`
+###### FA-M009
 #### Definisjon
 Unik ID for en merknad
 
@@ -3993,7 +4157,8 @@ Unik ID for en merknad
 #### Kommentarer
 
 ---
-### `punktID` - FA-M010
+### `punktID`
+###### FA-M010
 #### Definisjon
 Unik ID for et punkt
 
@@ -4008,7 +4173,8 @@ Unik ID for et punkt
 #### Kommentarer
 
 ---
-### `klassifikasjonID` - FA-M011
+### `klassifikasjonID`
+###### FA-M011
 #### Definisjon
 Unik ID for en klassifikasjon
 
@@ -4023,7 +4189,8 @@ Unik ID for en klassifikasjon
 #### Kommentarer
 
 ---
-### `kryssreferanseID` - FA-M012
+### `kryssreferanseID`
+###### FA-M012
 #### Definisjon
 Unik ID for en kryssreferanse
 
