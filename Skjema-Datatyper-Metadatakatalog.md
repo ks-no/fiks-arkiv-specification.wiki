@@ -3428,13 +3428,10 @@ _dokumentobjekt_
 ---
 
 ## GI Arkiv 2.0 felter
-Følgende felter kommer fra GI Arkiv 2.0 og mangler både en definitiv id og utfyllende dokumentasjon.
-ID må bli definert ferdig og endres her i dokumentasjon og i xsd.
-
-F.eks. `fagsystem` M01.. må settes til en definitiv id.
+Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokumentasjon.
 
 ---
-### `fagsystem` - M01..
+### `fagsystem` - GIA2-M010
 #### Definisjon
 
 #### Arkivenhet
@@ -3449,23 +3446,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `noekkel` - M01..
-
-#### Definisjon
-
-#### Arkivenhet
-
-#### Kilde
-
-#### Arv
-
-#### Betingelser
-
-#### Kommentarer
-
----
-
-### `erSkjermet` - M5..
+### `noekkel` - GIA2-M011
 
 #### Definisjon
 
@@ -3481,7 +3462,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `erPersonnavn` - M5..
+### `referanseAvskriverJournalpost` - GIA2-M200
 
 #### Definisjon
 
@@ -3497,7 +3478,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `forsendelsesmaate` - M4..
+### `referanseTilDokumentbeskrivelse` - GIA2-M201
 
 #### Definisjon
 
@@ -3513,7 +3494,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `referanseAvskriverJournalpost` - M2..
+### `kommunenummer` - GIA2-M300
 
 #### Definisjon
 
@@ -3529,7 +3510,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `hendelsestype` - M4..
+### `gardsnummer` - GIA2-M301
 
 #### Definisjon
 
@@ -3545,7 +3526,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `hendelsesdato` - M4..
+### `bruksnummer` - GIA2-M302
 
 #### Definisjon
 
@@ -3561,7 +3542,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `personid` - M4..
+### `festenummer` - GIA2-M303
 
 #### Definisjon
 
@@ -3577,7 +3558,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `organisasjonid` - M4..
+### `seksjonsnummer` - GIA2-M304
 
 #### Definisjon
 
@@ -3593,7 +3574,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `kommunenummer` - M3..
+### `bygningsnummer` - GIA2-M305
 
 #### Definisjon
 
@@ -3609,7 +3590,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `gardsnummer` - M3..
+### `endringsloepenummer` - GIA2-M306
 
 #### Definisjon
 
@@ -3625,7 +3606,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `bruksnummer` - M3..
+### `fylkesnummer` - GIA2-M307
 
 #### Definisjon
 
@@ -3641,7 +3622,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `festenummer` - M3..
+### `landkode` - GIA2-M308
 
 #### Definisjon
 
@@ -3657,7 +3638,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `seksjonsnummer` - M3..
+### `planidentifikasjon` - GIA2-M309
 
 #### Definisjon
 
@@ -3673,7 +3654,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `bygningsnummer` - M3..
+### `x` - GIA2-M310
 
 #### Definisjon
 
@@ -3689,7 +3670,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `endringsloepenummer` - M3..
+### `y` - GIA2-M311
 
 #### Definisjon
 
@@ -3705,7 +3686,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `fylkesnummer` - M3..
+### `z` - GIA2-M312
 
 #### Definisjon
 
@@ -3721,7 +3702,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `landkode` - M3..
+### `koordinatsystem` - GIA2-M313
 
 #### Definisjon
 
@@ -3737,7 +3718,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `planidentifikasjon` - M3..
+### `forsendelsesmaate` - GIA2-M400
 
 #### Definisjon
 
@@ -3753,7 +3734,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `x` - M3..
+### `hendelsestype` - GIA2-M401
 
 #### Definisjon
 
@@ -3769,7 +3750,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `y` - M3..
+### `hendelsesdato` - GIA2-M402
 
 #### Definisjon
 
@@ -3785,7 +3766,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `z` - M3..
+### `personid` - GIA2-M403
 
 #### Definisjon
 
@@ -3801,7 +3782,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `koordinatsystem` - M3..
+### `organisasjonid` - GIA2-M404
 
 #### Definisjon
 
@@ -3817,7 +3798,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `referanseTilDokumentbeskrivelse` - M2..
+### `utfortAv` - M405
 
 #### Definisjon
 
@@ -3833,7 +3814,23 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 
 ---
 
-### `utfortAv` - M4..
+### `erSkjermet` - GIA2-M500
+
+#### Definisjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+
+### `erPersonnavn` - GIA2-M501
 
 #### Definisjon
 
@@ -3853,7 +3850,7 @@ F.eks. `fagsystem` M01.. må settes til en definitiv id.
 Følgende felter kommer fra arbeidet med Fiks Arkiv og mangler en utfyllende dokumentasjon.
 
 ---
-### `kode` - FIKS-ARKIV-001
+### `kode` - FA-M001
 #### Definisjon
 Kode er basen for felter som f.eks. dokumenttype som er av typen kode. Disse har da verdier fra kodelister.
 Kode består av **kode** og **beskrivelse**.
@@ -3871,9 +3868,162 @@ Elementet **kode** er en kort identifkator mens **beskrivelse** kan være en len
 Elementet **kode** er den som er påkrevd og er typisk en forkortelse for hva den representerer. 
 
 ---
-### `identifikatorer` - FIKS-ARKIV-002
+### `identifikatorer` - FA-M002
 #### Definisjon
 Inneholder forskjellige identifikatorer som "navn", "identifikator" (kan være fra annet system som f.eks. AD), "epostadresse" og "initialer"
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `saksnummer` - FA-M003
+#### Definisjon
+Saksnummer består av kombinasjonen saksaar og sakssekvensnummer som tilsammen blir et unikt saksnummer. 
+Sikrer at saksnummer alltid er på denne formen. 
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `eksternNoekkel` - FA-M004
+#### Definisjon
+EksternNoekkel er en nøkkel fra fagsystemet. Består av navn/id (fagsystem) for fagsystem og en nøkkel (noekkel) som er id fra fagsystemet.
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `journalnummer` - FA-M005
+#### Definisjon
+Journalnummer består av kombinasjonen journalaar og journalsekvensnummer som tilsammen blir et unikt journalnummer.
+Sikrer at journalnummer alltid er på denne formen.
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `journalnummer` - FA-M006
+#### Definisjon
+Journalnummer består av kombinasjonen journalaar og journalsekvensnummer som tilsammen blir et unikt journalnummer.
+Sikrer at journalnummer alltid er på denne formen.
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `klassifikasjonssystemID` - FA-M007
+#### Definisjon
+Unik ID for et klassifikasjonssystem
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `korrespondansepartID` - FA-M008
+#### Definisjon
+Unik ID for en korrespondansepart
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `merknadID` - FA-M009
+#### Definisjon
+Unik ID for en merknad
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `punktID` - FA-M010
+#### Definisjon
+Unik ID for et punkt
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `klassifikasjonID` - FA-M011
+#### Definisjon
+Unik ID for en klassifikasjon
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+
+---
+### `kryssreferanseID` - FA-M012
+#### Definisjon
+Unik ID for en kryssreferanse
 
 #### Arkivenhet
 
