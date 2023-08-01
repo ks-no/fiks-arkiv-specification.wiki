@@ -4035,7 +4035,6 @@ Boolean som sier om brukernavn er et personnavn
 #### Kommentarer
 Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
-
 ---
 
 ## Fiks Arkiv felter
@@ -4060,6 +4059,9 @@ Elementet **kode** er en kort identifkator mens **beskrivelse** kan være en len
 #### Kommentarer
 Elementet **kode** er den som er påkrevd og er typisk en forkortelse for hva den representerer. 
 
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
+
+
 ---
 ### `identifikatorer`
 ###### M801
@@ -4075,6 +4077,7 @@ Inneholder forskjellige identifikatorer som "navn", "identifikator" (kan være f
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `saksnummer`
@@ -4092,6 +4095,7 @@ Sikrer at saksnummer alltid er på denne formen.
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `eksternNoekkel`
@@ -4108,6 +4112,7 @@ EksternNoekkel er en nøkkel fra fagsystemet. Består av navn/id (fagsystem) for
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `journalnummer`
@@ -4125,6 +4130,7 @@ Sikrer at journalnummer alltid er på denne formen.
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `saksJournalpostnummer`
@@ -4141,6 +4147,7 @@ SaksJournalpostnummer er en kombinasjon av saksnummer og journalpostnummer
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `klassifikasjonssystemID`
@@ -4157,6 +4164,7 @@ Unik ID for et klassifikasjonssystem
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `korrespondansepartID`
@@ -4173,6 +4181,7 @@ Unik ID for en korrespondansepart
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `merknadID`
@@ -4189,6 +4198,7 @@ Unik ID for en merknad
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `punktID`
@@ -4205,6 +4215,7 @@ Unik ID for et punkt
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `klassifikasjonID`
@@ -4221,6 +4232,7 @@ Unik ID for en klassifikasjon
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
 
 ---
 ### `kryssreferanseID`
@@ -4237,3 +4249,4 @@ Unik ID for en kryssreferanse
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
