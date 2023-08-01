@@ -3563,8 +3563,9 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 
 ---
 ### `fagsystem`
-###### GIA2-M010
+###### M016
 #### Definisjon
+Unikt navn på klientsystemet som kaller tjenesten. Fagsystem benyttes som del av eksternnoekkel for entydig identifisering av mapper og registreringer, for logging m.m. Sammen med regel brukes fagsystem for å angi standardverdier for tjenester som lager nye mapper, registreringer m.m. Fagsystem kan også (men anbefales ikke) benyttes for tilgangskontroll.
 
 #### Arkivenhet
 
@@ -3575,13 +3576,14 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `noekkel`
-###### GIA2-M011
-
+###### M017
 #### Definisjon
+Fagsystemets entydige nøkkel til objektet. Fagsystemet kan angi sin nøkkel på objekter i arkivet og hente de ut igjen via denne nøkkelen. Feltet brukes sammen med Fagsystem for å angi en entydig nøkkel i arkivsystemet.
 
 #### Arkivenhet
 
@@ -3592,30 +3594,14 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
-
----
-
-### `referanseAvskriverJournalpost`
-###### GIA2-M200
-
-#### Definisjon
-
-#### Arkivenhet
-
-#### Kilde
-
-#### Arv
-
-#### Betingelser
-
-#### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `referanseTilDokumentbeskrivelse`
-###### GIA2-M201
-
+###### M225
 #### Definisjon
+Referanse til en _dokumentbeskrivelse_.  Inneholder _systemID_ som i dag er eneste identifikator for en _dokumentbeskrivelse_  
 
 #### Arkivenhet
 
@@ -3626,13 +3612,14 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `kommunenummer`
-###### GIA2-M300
-
+###### M314
 #### Definisjon
+Nummer til kommuner i Norge.
 
 #### Arkivenhet
 
@@ -3641,13 +3628,16 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Arv
 
 #### Betingelser
+Det presiseres at kommunenummer alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommunenummer benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
+
 
 ---
 
 ### `gardsnummer`
-###### GIA2-M301
+###### M315
 
 #### Definisjon
 
@@ -3660,11 +3650,12 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `bruksnummer`
-###### GIA2-M302
+###### M316
 
 #### Definisjon
 
@@ -3681,7 +3672,7 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 ---
 
 ### `festenummer`
-###### GIA2-M303
+###### M317
 
 #### Definisjon
 
@@ -3694,11 +3685,12 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `seksjonsnummer`
-###### GIA2-M304
+###### M318
 
 #### Definisjon
 
@@ -3711,30 +3703,36 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
+
 
 ---
 
 ### `bygningsnummer`
-###### GIA2-M305
+###### M319
 
 #### Definisjon
+Bygningsnummeret er et unikt nummer for alle bygninger i Norge og tildeles av Kartverket.
 
 #### Arkivenhet
 
 #### Kilde
+Tildeles av Kartverket.
 
 #### Arv
 
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `endringsloepenummer`
-###### GIA2-M306
+###### M320
 
 #### Definisjon
+Løpende versjonsnummer for et bygningsnummer.
 
 #### Arkivenhet
 
@@ -3745,28 +3743,32 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `fylkesnummer`
-###### GIA2-M307
+###### M321
 
 #### Definisjon
+Fylkesnummeret er et tosifret nummer som angir et fylke i Norge.
 
 #### Arkivenhet
 
 #### Kilde
+Numrene tildeles av Kartverket og gjenbrukes ikke.
 
 #### Arv
 
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `landkode`
-###### GIA2-M308
+###### M322
 
 #### Definisjon
 
@@ -3779,13 +3781,15 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `planidentifikasjon`
-###### GIA2-M309
+###### M323
 
 #### Definisjon
+Identifikasjonen til en plan (f.eks. reguleringsplan). Sammen med kommunenummer, fylkesnummer eller landkoden gir planidentifikasjonen en plan en unik ID i Norge.
 
 #### Arkivenhet
 
@@ -3796,13 +3800,15 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `x`
-###### GIA2-M310
+###### M324
 
 #### Definisjon
+X er som en del av kombinasjonen av x, y og z-koordinatene til et geografisk punkt gitt _koordinatsystem_.
 
 #### Arkivenhet
 
@@ -3813,13 +3819,15 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `y`
-###### GIA2-M311
+###### M325
 
 #### Definisjon
+Y er som en del av kombinasjonen av x, y og z-koordinatene til et geografisk punkt gitt _koordinatsystem_.
 
 #### Arkivenhet
 
@@ -3830,13 +3838,15 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `z`
-###### GIA2-M312
+###### M326
 
 #### Definisjon
+Z er som en del av kombinasjonen av x, y og z-koordinatene til et geografisk punkt gitt _koordinatsystem_.
 
 #### Arkivenhet
 
@@ -3847,13 +3857,15 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `koordinatsystem`
-###### GIA2-M313
+###### M327
 
 #### Definisjon
+EPSG-beskrivelsen for et koordinatsystem
 
 #### Arkivenhet
 
@@ -3864,13 +3876,17 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Ref. https://register.geonorge.no/epsg-koder. Ref. GeoIntegrasjon Arkiv.
+
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `forsendelsesmaate`
-###### GIA2-M400
+###### M413
 
 #### Definisjon
+Hvordan en korrespondanse er utført, f.eks. via SvarUt eller via fysisk brev
 
 #### Arkivenhet
 
@@ -3881,13 +3897,18 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Kodeliste er til dels fra Noark 4 som er foreldet. Forbedring kommer.
+
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
+
 
 ---
 
 ### `hendelsestype`
-###### GIA2-M401
+###### M4..
 
 #### Definisjon
+For logging
 
 #### Arkivenhet
 
@@ -3898,13 +3919,15 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `hendelsesdato`
-###### GIA2-M402
+###### M4..
 
 #### Definisjon
+For logging
 
 #### Arkivenhet
 
@@ -3915,13 +3938,15 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `personid`
-###### GIA2-M403
+###### M414
 
 #### Definisjon
+Unik id, f.eks. fødselsnummer til en person.
 
 #### Arkivenhet
 
@@ -3932,17 +3957,20 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `organisasjonid`
-###### GIA2-M404
+###### M415
 
 #### Definisjon
+Unik id til en organisasjon, organisasjonsnummer fra enhetsregisteret.
 
 #### Arkivenhet
 
 #### Kilde
+Enhetsregisteret
 
 #### Arv
 
@@ -3953,7 +3981,7 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 ---
 
 ### `utfortAv`
-###### M405
+###### M4..
 
 #### Definisjon
 
@@ -3966,13 +3994,16 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
+
 
 ---
 
 ### `erSkjermet`
-###### GIA2-M500
+###### M509
 
 #### Definisjon
+Boolean som sier om det er skjermet
 
 #### Arkivenhet
 
@@ -3983,13 +4014,15 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
 ### `erPersonnavn`
-###### GIA2-M501
+###### M586
 
 #### Definisjon
+Boolean som sier om brukernavn er et personnavn
 
 #### Arkivenhet
 
@@ -4000,15 +4033,17 @@ Følgende felter kommer fra GI Arkiv 2.0 og mangler foreløpig utfyllende dokume
 #### Betingelser
 
 #### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
+
 
 ---
 
 ## Fiks Arkiv felter
-Følgende felter kommer fra arbeidet med Fiks Arkiv og mangler en utfyllende dokumentasjon.
+Følgende felter kommer fra arbeidet med Fiks Arkiv
 
 ---
 ### `kode`
-###### FA-M001
+###### M800
 #### Definisjon
 Kode er basen for felter som f.eks. dokumenttype som er av typen kode. Disse har da verdier fra kodelister.
 Kode består av **kode** og **beskrivelse**.
@@ -4027,7 +4062,7 @@ Elementet **kode** er den som er påkrevd og er typisk en forkortelse for hva de
 
 ---
 ### `identifikatorer`
-###### FA-M002
+###### M801
 #### Definisjon
 Inneholder forskjellige identifikatorer som "navn", "identifikator" (kan være fra annet system som f.eks. AD), "epostadresse" og "initialer"
 
@@ -4043,7 +4078,7 @@ Inneholder forskjellige identifikatorer som "navn", "identifikator" (kan være f
 
 ---
 ### `saksnummer`
-###### FA-M003
+###### M802
 #### Definisjon
 Saksnummer består av kombinasjonen saksaar og sakssekvensnummer som tilsammen blir et unikt saksnummer. 
 Sikrer at saksnummer alltid er på denne formen. 
@@ -4060,7 +4095,7 @@ Sikrer at saksnummer alltid er på denne formen.
 
 ---
 ### `eksternNoekkel`
-###### FA-M004
+###### M803
 #### Definisjon
 EksternNoekkel er en nøkkel fra fagsystemet. Består av navn/id (fagsystem) for fagsystem og en nøkkel (noekkel) som er id fra fagsystemet.
 
@@ -4076,7 +4111,7 @@ EksternNoekkel er en nøkkel fra fagsystemet. Består av navn/id (fagsystem) for
 
 ---
 ### `journalnummer`
-###### FA-M005
+###### M804
 #### Definisjon
 Journalnummer består av kombinasjonen journalaar og journalsekvensnummer som tilsammen blir et unikt journalnummer.
 Sikrer at journalnummer alltid er på denne formen.
@@ -4092,11 +4127,10 @@ Sikrer at journalnummer alltid er på denne formen.
 #### Kommentarer
 
 ---
-### `journalnummer`
-###### FA-M006
+### `saksJournalpostnummer`
+###### M805
 #### Definisjon
-Journalnummer består av kombinasjonen journalaar og journalsekvensnummer som tilsammen blir et unikt journalnummer.
-Sikrer at journalnummer alltid er på denne formen.
+SaksJournalpostnummer er en kombinasjon av saksnummer og journalpostnummer
 
 #### Arkivenhet
 
@@ -4110,7 +4144,7 @@ Sikrer at journalnummer alltid er på denne formen.
 
 ---
 ### `klassifikasjonssystemID`
-###### FA-M007
+###### M806
 #### Definisjon
 Unik ID for et klassifikasjonssystem
 
@@ -4126,7 +4160,7 @@ Unik ID for et klassifikasjonssystem
 
 ---
 ### `korrespondansepartID`
-###### FA-M008
+###### M807
 #### Definisjon
 Unik ID for en korrespondansepart
 
@@ -4142,7 +4176,7 @@ Unik ID for en korrespondansepart
 
 ---
 ### `merknadID`
-###### FA-M009
+###### M808
 #### Definisjon
 Unik ID for en merknad
 
@@ -4158,7 +4192,7 @@ Unik ID for en merknad
 
 ---
 ### `punktID`
-###### FA-M010
+###### M809
 #### Definisjon
 Unik ID for et punkt
 
@@ -4174,7 +4208,7 @@ Unik ID for et punkt
 
 ---
 ### `klassifikasjonID`
-###### FA-M011
+###### M810
 #### Definisjon
 Unik ID for en klassifikasjon
 
@@ -4190,7 +4224,7 @@ Unik ID for en klassifikasjon
 
 ---
 ### `kryssreferanseID`
-###### FA-M012
+###### M811
 #### Definisjon
 Unik ID for en kryssreferanse
 
