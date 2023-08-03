@@ -1,10 +1,21 @@
 # Fiks-Arkiv V1 wiki
 
+Fiks Arkiv er en modernisering av GI Arkiv 1.1 og det nye grensesnittet som anbefales brukt når kommunen skal sette opp kommunikasjonen mellom et fagsystem og en arkivløsning.
+
+Fiks Arkiv støtter meldinger for både arkivering og spørring mot arkivet. Grensesnittet er sentralt i forhold til å støtte opp under kravene i den nasjonale produktspesifikasjonen for plan- og byggesak. Grensesnittet tilrettelegger for at andre leverandører enn de tradisjonelle sak/arkivleverandørene kan tilby denne type fagsystem.
+
+Grensesnittet støtter en rekke ulike behov som saksbehandler i et fagsystem vil ha, ikke bare fagsystem som eByggeSak og ePlanSak, men også andre fagsystem/klientløsninger på andre fagområder som har behov for å hente ut eller legge informasjon i kommunens arkiv.
+
+Datamodellen følger Noark 5 som er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden)
+
+
 ## Dokumentasjon
 
+Her er detaljert dokumentasjon for protokollen
+
 * ### [Meldingstyper](Meldingstyper)
-* ### [Xsd-skjema dokumentasjon](Skjema-Datatyper)
-* ### [Brukstilfeller](Brukstilfeller)
+* ### [Dokumentasjon for xsd-skjema som brukes i meldingene](Skjema-Datatyper)
+* ### [Brukstilfeller for protokollen](Brukstilfeller)
 
 
 For mer dokumentasjon om Fiks-Arkiv i sammenheng med Fiks-Protokoll og mer implementasjonsdetaljer anbefaler vi også å se på sidene for Fiks-Arkiv protokollen og Fiks-Protokoll på developers.fiks.ks.no.
@@ -14,13 +25,17 @@ Der finner man også flere lenker til Github prosjekter som kan være relevante.
 * ### [Fiks-Arkiv (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/arkiv/)
 
 ## Arkivverket
-Hos arkivverket finner man nyttige ressurser som forklaring på ord og begreper i standarden
+Hos arkivverket finner man også nyttige ressurser som dokumentasjon for Noark standarden og forklaring på ord og begreper.
 
 - ### [Ord og begreper](https://www.arkivverket.no/forvaltning-og-utvikling/ord-og-begreper)
+- ### [Søk på informasjon om elementer](http://arkivverket.metakat.no/)
+- ### [Dokumentasjon for Noark-5 og tidligere versjoner](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark5-standarden)
 
 ## Hovedobjektene i Fiks Arkiv
-Datamodellen følger Noark 5.
-Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden)
+Datamodellen er som nevnt tidligere basert på [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden), med tilpasninger.
+
+Her følger en kort forklaring på noen av hovedobjektene. For mer utdypende informasjon, se gjerne dokumentet ["Noark 5 v. 5.0 Standard for elektronisk arkiv"](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden) i pdf eller word format.
+
 
 **Mappe** er det overordnede objektet for å samle saker i. Det er mulig å ha mapper i mapper.
 
