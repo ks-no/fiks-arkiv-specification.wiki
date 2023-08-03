@@ -2,7 +2,8 @@
 
 **Meldingstype**
 
-Er ikke en egen meldingstype. Importert og brukt i de fleste skjema for meldingstypene i denne protokollen.
+Metadatakatalog er ikke en egen meldingstype, men den er importert og brukt i de fleste skjema for meldingstypene i denne protokollen.
+
 
 **Skjema**
 
@@ -11,7 +12,7 @@ Er ikke en egen meldingstype. Importert og brukt i de fleste skjema for meldings
 **Definisjon**
 
 Inneholder datatyper brukt i de fleste meldingstypene og xsd-skjema for protokollen.
-Kopiert fra Noark-5 Metadatakatalog og utvidet med flere datatyper.
+Den er basert på [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden) sin metadatakatalog med tilpasninger og tillegg.
 
 ## Innhold
 

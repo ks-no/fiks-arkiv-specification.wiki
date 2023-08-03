@@ -1,28 +1,32 @@
-# Arkivmelding
+# Arkivmelding opprett
+
+_Dokumentasjonen er under arbeid_
 
 **Meldingstype**
 
 `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett`
 
-Meldinger sendt med den meldingstypen skal være i henhold til skjema
+Meldinger sendt med den meldingstypen skal være i henhold til dette skjema
 
 **Skjema**
 
-[no.ks.fiks.arkiv.v1.arkivering.arkivmelding.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.arkivmelding.xsd)
+[no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd)
 
 **Definisjon**
 
 Brukes for arkivering når man skal opprette mappe, saksmappe, journalpost, dokument osv i et arkiv.
+Den er basert på [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden) sin arkivmelding med tilpasninger og tillegg.
 Oppdatering eller endring på et arkivert objekt gjøres ved egen meldingstype.
 
 ## Innhold
 
 Dokumentasjonen her er gruppert på objekter (complexType) i arkivmeldingen som f.eks. arkivmelding, mappe, saksmappe, journalpost, osv.
-Under hvert objekt (complexType) listes **Felter** under objektet.
+Under hvert objekt (complexType) listes **Felter** under objektet. 
+For utvidet informasjon om objekter/felter kan man se dokumentasjon for [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden) hos Arkivverket.
 
 ---
 ## arkivmelding 
-Arkivmelding er topp-objektet for arkivmelding meldingstypen og inneholder det som skal registreres av mapper og registreringer.
+arkivmelding er topp-objektet for arkivmelding meldingstypen og inneholder det som skal registreres av mapper og registreringer.
 
 **Arv:** Nei
 
