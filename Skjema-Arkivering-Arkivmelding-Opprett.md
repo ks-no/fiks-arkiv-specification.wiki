@@ -64,7 +64,8 @@ Liste med `registrering` objekter og typer som arver fra `registrering`. Kan inn
 ## mappe
 
 #### Definisjon
-En mappe kan inneholde andre mapper eller registreringer.
+
+Et nivå i arkivstrukturen, en arkivenhet. En eller flere registreringer med tilhørende arkivdokumenter som er knyttet sammen under en felles identitet.
 
 **Arv:** Nei
 
@@ -176,9 +177,14 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 #### Definisjon
 
 Saksmappe er en spesialisering av mappe og arver dermed felter fra forelder typen `mappe`.
-Saksmappe tilsvarer en ”sak” i Noark-4. Saksmappen skal inneholde metadata fra Mappe
+Saksmappe tilsvarer en ”**sak**” i Noark-4. Saksmappen skal inneholde metadata fra Mappe
 i tillegg til egne metadata. En saksmappe er bakoverkompatibel med en sak i Noark-4, men har
 en del nye metadata. For sakarkiver er det obligatorisk å bruke en saksmappe.
+
+**Sak**:
+1. Abstrakt: Et spørsmål som er til behandling, på grunnlag av en henvendelse utenfra eller på initiativ fra organet selv (jf. forvaltningsloven og offentleglova). Begrepet benyttes også om selve behandlingsforløpet.
+2. Konkret: En sak omfatter de saksdokumenter, registreringer, påskrifter etc. som oppstår og/eller inngår i behandlingsforløpet.
+3. I elektroniske journal- arkivløsninger (Noark): En sak består av en eller flere journalposter med tilhørende dokumenter, som er knyttet sammen under en felles identitet (saksnummer).
 
 **Arv:** `mappe`
 
@@ -227,7 +233,9 @@ Liste med matrikkelnummer. Detaljer om datatypen er definert i dokumentasjonen f
 --- 
 
 ## registrering
-Her er feltene for objektet registrering. 
+
+#### Definisjon
+Et nivå i arkivstrukturen, en arkivenhet. Dokumentasjon av en transaksjon, også metadata til registreringen.
 
 **Arv:** Nei
 
@@ -236,7 +244,10 @@ Her er feltene for objektet registrering.
 ---
 
 ## journalpost
-Her er feltene for objektet journalpost. Se også forelder typen `registrering` for arvet felter.
+
+#### Definisjon
+En enkelt registrering (innførsel) i en journal, dvs. opplysningene om et saksdokument med eventuelle vedlegg.
+Se også forelder typen `registrering` for felter som arves.
 
 **Arv:** `registrering`
 
@@ -245,7 +256,9 @@ Her er feltene for objektet journalpost. Se også forelder typen `registrering` 
 ---
 
 ## korrespondansepart
-Her er feltene for objektet korrespondansepart.
+
+#### Definisjon
+Virksomhet eller person som arkivskaper mottar eller sender arkivdokumenter til.
 
 **Arv:** Nei
 
@@ -265,4 +278,8 @@ Default verdi skal være **false**.
 
 *Flere felter kommer*
 
+---
+## merknad
 
+#### Definisjon
+En eller flere merknader skal kunne knyttes til en mappe, registrering eller en dokumentbeskrivelse. Merknader skal brukes for å dokumentere spesielle forhold rundt saksbehandlingen og arkivering av dokumenter, og denne informasjonen skal tas med i arkivuttrekket. Merknad kan for eksempel brukes til å dokumentere prosesstrinn knyttet til en (saks)mappe, registrering eller dokumentbeskrivelse som ikke nødvendigvis manifesterer seg som et dokument som skal bli en egen registrering.
