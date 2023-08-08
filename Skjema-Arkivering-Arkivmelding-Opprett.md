@@ -18,6 +18,10 @@ Brukes for arkivering når man skal opprette mappe, saksmappe, journalpost, doku
 Den er basert på [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden) sin arkivmelding med tilpasninger og tillegg.
 Oppdatering eller endring på et arkivert objekt gjøres ved egen meldingstype.
 
+**Annen dokumentasjon**
+
+Se gjerne også oppslag på datatyper og objekter arvet fra Noark hos Arkivverket [her](http://arkivverket.metakat.no/) eller forklaringer for ["ord og begreper"](https://www.arkivverket.no/forvaltning-og-utvikling/ord-og-begreper).
+
 ## Innhold
 
 Dokumentasjonen her er gruppert på objekter (complexType) i arkivmeldingen som f.eks. arkivmelding, mappe, saksmappe, journalpost, osv.
