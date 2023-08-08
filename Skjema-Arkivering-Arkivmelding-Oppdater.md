@@ -523,13 +523,347 @@ VSM skal være.
 #### Definisjon
 Dette feltet er et objekt av typen `merknadOppdateringer` som består av lister med merknader som skal eventuelt oppdateres, slettes eller legges til.
 Se mer om objektet `merknadOppdateringer` på denne siden.
+Detaljer om datatypen `merknad` er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#merknad)
 
 ### `korrespondansepartOppdateringer`
 #### Definisjon
 Dette feltet er et objekt av typen `korrespondansepartOppdateringer` som består av lister med korrespondanseparter som skal eventuelt oppdateres, slettes eller legges til.
 Se mer om objektet `korrespondansepartOppdateringer` på denne siden.
+Detaljer om datatypen `korrespondansepart` er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#korrespondansepart)
 
 ### `klassifikasjonOppdateringer`
 #### Definisjon
 Dette feltet er et objekt av typen `klassifikasjonOppdateringer` som består av lister med klassifikasjoner som skal eventuelt oppdateres, slettes eller legges til.
 Se mer om objektet `klassifikasjonOppdateringer` på denne siden. Les gjerne mer om klassifikasjon her hos [arkivverket](https://www.arkivverket.no/for-arkiveiere/klassifikasjon/klassifikasjon-copy)
+
+---
+## `journalpostOppdatering`
+Identifiserer journalpost som skal oppdateres samt hva som skal oppdateres, medregnet eventuelt lister med under objekter som skal oppdateres.
+For eksempel lister med merknader, korrespondanseparter og klassifikasjoner som skal oppdateres under journalposten.
+
+**Arv:** `registreringOppdatering`
+
+### Felter:
+Har ingen egne felter.
+
+---
+## `korrespondansepartOppdateringer`
+Inneholder lister med korrespondanseparter som skal oppdateres, slettes eller legges til som nye korrespondanseparter.
+Detaljer om datatypen `korrespondansepart` er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#korrespondansepart)
+
+**Arv:** Nei
+
+### Felter:
+
+### `oppdatering`
+#### Definisjon
+Liste med objekter av typen `korrespondansepartOppdatering` som identifiserer korrespondanseparten som skal oppdateres og hva som skal oppdateres.
+Se mer om objektet `korrespondansepartOppdatering` på denne siden.
+
+### `slett`
+#### Definisjon
+Liste med objekter av typen `korrespondansepartSlett` som identifiserer parten som skal slettes.
+Se mer om objektet `korrespondansepartSlett` på denne siden.
+
+### `ny`
+#### Definisjon
+Liste med objekter av typen `korrespondansepart` som skal opprettes, definert i skjemaet `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd`.
+Detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#korrespondansepart)
+
+---
+## `korrespondansepartOppdatering`
+Identifiserer korrespondanseparten som skal oppdateres samt hva som skal oppdateres.
+
+**Arv:** Nei
+
+### Felter:
+
+### `korrespondansepartID`
+#### Definisjon
+Identifiserer hvilken `korrespondansepart` som skal oppdateres.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#korrespondansepart)
+
+### `korrespondanseparttype`
+#### Definisjon
+Oppdatering av `korrespondanseparttype`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#korrespondanseparttype)
+
+### `korrespondansepartNavn`
+#### Definisjon
+Oppdatering av `korrespondansepartNavn`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#korrespondansepartnavn)
+
+### `organisasjonid`
+#### Definisjon
+Oppdatering av `organisasjonid`.
+Merk at `korrespondansepartOppdatering` kan enten inneholde `organisasjonid` eller `personid`, ikke begge deler.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#oranisasjonid)
+
+### `personid`
+#### Definisjon
+Oppdatering av `personid`.
+Merk at `korrespondansepartOppdatering` kan enten inneholde `organisasjonid` eller `personid`, ikke begge deler.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#personid)
+
+### `postadresse`
+#### Definisjon
+Oppdatering av `postadresse`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#postadresse)
+
+### `postnummer`
+#### Definisjon
+Oppdatering av `postnummer`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#postnummer)
+
+### `poststed`
+#### Definisjon
+Oppdatering av `poststed`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#poststed)
+
+### `land`
+#### Definisjon
+Oppdatering av `land`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#land)
+
+### `epostadresse`
+#### Definisjon
+Oppdatering av `epostadresse`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#epostadresse)
+
+### `telefonnummer`
+#### Definisjon
+Oppdatering av `telefonnummer`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#telefonnummer)
+
+### `kontaktperson`
+#### Definisjon
+Oppdatering av `kontaktperson`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#kontaktperson)
+
+### `administrativEnhet`
+#### Definisjon
+Oppdatering av `administrativEnhet`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#administrativenhet)
+
+### `saksbehandler`
+#### Definisjon
+Oppdatering av `saksbehandler`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#saksbehandler)
+
+### `erSkjermet`
+#### Definisjon
+Oppdatering av `erSkjermet`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#erskjermet)
+
+### `erPersonnavn`
+#### Definisjon
+Oppdatering av `erPersonnavn`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#erpersonnavn)
+
+### `forsendelsesmaate`
+#### Definisjon
+Oppdatering av `forsendelsesmaate`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#forsendelsesmaate)
+
+### `deresReferanse`
+#### Definisjon
+Oppdatering av `deresReferanse`. Definert som en xs:string. 
+
+---
+## `korrespondansepartSlett`
+Identifiserer parten som skal slettes.
+
+**Arv:** Nei
+
+### Felter:
+
+### `korrespondansepartID`
+#### Definisjon
+Identifiserer hvilken `korrespondansepart` som skal slettes.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#korrespondansepartID)
+
+---
+## `merknadOppdateringer`
+Inneholder lister med merknader som skal oppdateres, slettes eller legges til som nye merknader.
+Detaljer om datatypen `merknad` er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#merknad)
+
+**Arv:** Nei
+
+### Felter:
+
+### `oppdatering`
+#### Definisjon
+Liste med objekter av typen `merknadOppdatering` som identifiserer merknaden som skal oppdateres og hva som skal oppdateres.
+Se mer om objektet `merknadOppdatering` på denne siden.
+
+### `slett`
+#### Definisjon
+Liste med objekter av typen `merknadSlett` som identifiserer parten som skal slettes.
+Se mer om objektet `merknadSlett` på denne siden.
+
+### `ny`
+#### Definisjon
+Liste med objekter av typen `merknad` som skal opprettes, definert i skjemaet `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd`.
+Detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#korrespondansepart)
+
+---
+## `merknadOppdatering`
+Identifiserer merknaden som skal oppdateres samt hva som skal oppdateres.
+
+**Arv:** Nei
+
+### Felter:
+
+### `merknadID`
+#### Definisjon
+Identifiserer hvilken `merknad` som skal oppdateres.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#merknadid)
+
+### `merknadstekst`
+#### Definisjon
+Oppdatering av `merknadstekst`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#merknadstekst)
+
+### `merknadstype`
+#### Definisjon
+Oppdatering av `merknadstype`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#merknadstype)
+
+### `merknadsdato`
+#### Definisjon
+Oppdatering av `merknadsdato`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#merknadsdato)
+
+### `merknadRegistrertAv`
+#### Definisjon
+Oppdatering av `merknadRegistrertAv`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#merknadregistrertav)
+
+### `erSkjermet`
+#### Definisjon
+Oppdatering av `erSkjermet`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#erskjermet)
+
+---
+## `merknadSlett`
+Identifiserer merknad som skal slettes.
+
+**Arv:** Nei
+
+### Felter:
+
+### `merknadID`
+#### Definisjon
+Identifiserer hvilken `merknad` som skal slettes.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#merknadid)
+
+---
+## `klassifikasjonOppdateringer`
+
+#### Definisjon
+Inneholder lister med klassifikasjoner som skal oppdateres, slettes eller legges til som nye klassifikasjoner.
+Detaljer om datatypen `klassifikasjon` er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#klassifikasjon)
+
+**Arv:** Nei
+
+### Felter:
+
+### `oppdatering`
+#### Definisjon
+Liste med objekter av typen `klassifikasjonOppdatering` som identifiserer klassifikasjon som skal oppdateres og hva som skal oppdateres.
+Se mer om objektet `klassifikasjonOppdatering` på denne siden.
+
+### `slett`
+#### Definisjon
+Liste med objekter av typen `klassifikasjonSlett` som identifiserer klassifikasjonen som skal slettes.
+Se mer om objektet `klassifikasjonSlett` på denne siden.
+
+### `ny`
+#### Definisjon
+Liste med objekter av typen `klassifikasjon` som skal opprettes, definert i skjemaet `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd`.
+Detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#klassifikasjon)
+
+---
+## `klassifikasjonOppdatering`
+Identifiserer [`klassifikasjon`](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#klassifikasjon) som skal oppdateres samt hva som skal oppdateres. 
+
+**Arv:** Nei
+
+### Felter:
+
+### `klassifikasjonssystemID`
+#### Definisjon
+Identifiserer hvilken `klassifikasjon` som skal oppdateres.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#klassifikasjonssystemid)
+
+### `klasseID`
+#### Definisjon
+Endre hvilken `klasse` som skal være koblet sammen med klassifkasjon ved denne identifikatoren.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#klasseid)
+
+### `tittel`
+#### Definisjon
+Oppdatere med ny tittel.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#tittel)
+
+--
+## `klassifikasjonSlett`
+Identifiserer [`klassifikasjon`](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#klassifikasjon) som skal slettes.
+
+**Arv:** Nei
+
+### Felter:
+
+### `klassifikasjonssystemID`
+#### Definisjon
+Identifiserer hvilken `klassifikasjon` som skal slettes.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#klassifikasjonssystemid)
+
+---
+## `matrikkelnummerOppdateringer`
+
+#### Definisjon
+Inneholder lister med matrikkelnummer som skal slettes eller legges til som nye.
+Detaljer om datatypen `matrikkelnummer` er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#matrikkelnummer)
+
+**Arv:** Nei
+
+### Felter:
+
+### `slett`
+#### Definisjon
+Liste med objekter av typen `matrikkelnummerSlett` som identifiserer matrikkelnummer som skal slettes.
+Se mer om objektet `matrikkelnummerSlett` på denne siden.
+
+### `ny`
+#### Definisjon
+Liste med objekter av typen `matrikkelnummer` som skal opprettes, definert i skjemaet `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd`.
+Detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#matrikkelnummer)
+
+---
+## `matrikkelnummerSlett`
+
+#### Definisjon
+Alle feltene er identifikatorer som til sammen er et matrikkelnummer og må dermed brukes for å kunne slette korrekt matrikkelnummer.
+
+**Arv:** Nei
+
+### Felter
+
+### `kommunenummer`
+#### Definisjon
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#kommunenummer)
+
+### `gardsnummer`
+#### Definisjon
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#gardsnummer)
+
+#### `bruksnummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#bruksnummer)
+
+#### `festenummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#festenummer)
+
+#### `seksjonsnummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#seksjonsnummer)
+

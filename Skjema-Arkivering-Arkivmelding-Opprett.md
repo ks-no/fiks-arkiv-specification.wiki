@@ -251,7 +251,7 @@ Se også forelder typen `registrering` for felter som arves.
 
 **Arv:** `registrering`
 
-*felter kommer*
+*Felter kommer*
 
 ---
 
@@ -283,3 +283,62 @@ Default verdi skal være **false**.
 
 #### Definisjon
 En eller flere merknader skal kunne knyttes til en mappe, registrering eller en dokumentbeskrivelse. Merknader skal brukes for å dokumentere spesielle forhold rundt saksbehandlingen og arkivering av dokumenter, og denne informasjonen skal tas med i arkivuttrekket. Merknad kan for eksempel brukes til å dokumentere prosesstrinn knyttet til en (saks)mappe, registrering eller dokumentbeskrivelse som ikke nødvendigvis manifesterer seg som et dokument som skal bli en egen registrering.
+
+---
+## klassifikasjon
+
+#### Definisjon
+_Klassifikasjonssystem_:
+Et klassifikasjonssystem består av klasser som kan beskriver arkivskapers funksjoner og aktiviteter. Kan også beskrive emner eller objekter. En arkivnøkkel er et eksempel på et klassifikasjonssystem.
+
+_Klasse_: Bestanddelene i et klassifikasjonssystem. Inngår ofte i et hierarki. En arkivkode er et eksempel på identifikasjonen av en klasse.
+
+
+**Arv:** Nei
+
+### Felter
+
+### `klassifikasjonssystemID`
+#### Definisjon
+Identifikator for klassifikasjon.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#klassifikasjonssystemid)
+
+### `klasseID`
+#### Definisjon
+Identifikator for hvilken `klasse` som hører sammen med denne klassifikasjonen.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#klassifikasjonssystemid)
+
+#### `tittel`
+Valgfri tittel på klassifikasjonen.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#tittel)
+
+#### `erSkjermet`
+Boolean som viser om denne er skjermet.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#erskjermet)
+
+---
+## matrikkelnummer
+
+#### Definisjon
+Alle eiendommer er identifisert med et unikt nummer, kalt et matrikkelnummer. Matrikkelnummeret består av kommune- nummer, gårdsnummer, bruksnummer og eventuelt feste- nummer og/eller seksjonsnummer
+
+**Arv:** Nei
+
+### Felter
+
+### `kommunenummer`
+#### Definisjon
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#kommunenummer)
+
+### `gardsnummer`
+#### Definisjon
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#gardsnummer)
+
+#### `bruksnummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#bruksnummer)
+
+#### `festenummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#festenummer)
+
+#### `seksjonsnummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#seksjonsnummer)
