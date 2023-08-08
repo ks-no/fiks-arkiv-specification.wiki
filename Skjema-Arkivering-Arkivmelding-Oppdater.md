@@ -867,3 +867,130 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 #### `seksjonsnummer`
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#seksjonsnummer)
 
+---
+## `byggidentOppdateringer`
+
+#### Definisjon
+Inneholder lister med byggidenter som skal oppdateres, slettes eller legges til.
+Detaljer om datatypen `byggident` er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#byggident)
+
+**Arv:** Nei
+
+### Felter:
+
+### `oppdatering`
+#### Definisjon
+Liste med objekter av typen `byggidenOppdatering` som identifiserer byggident som skal oppdateres og hva som skal oppdateres.
+Se mer om objektet `byggidentOppdatering` på denne siden.
+
+### `slett`
+#### Definisjon
+Liste med objekter av typen `byggidentSlett` som identifiserer byggident som skal slettes.
+Se mer om objektet `byggidentSlett` på denne siden.
+
+### `ny`
+#### Definisjon
+Liste med objekter av typen `byggident` som skal opprettes, definert i skjemaet `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd`.
+Detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#byggident)
+
+---
+## `byggidentOppdatering`
+Identifiserer [`byggident`](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#klassifikasjon) som skal oppdateres samt hva som skal oppdateres.
+
+**Arv:** Nei
+
+### Felter:
+
+### `opprinneligBygningsnummer`
+#### Definisjon
+Identifiserer hvilken `byggident` som skal oppdateres med et `bygningsnummer` slik det er registrert i arkivet.
+Detaljer om datatypen `bygningsnummer` er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#bygningsnummer)
+
+### `bygningsnummer`
+#### Definisjon
+Det nye bygningsnummeret man ønsker å oppdatere til.
+Detaljer om datatypen `bygningsnummer` er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#bygningsnummer)
+
+### `endringsloepenummer`
+#### Definisjon
+Det nye endringsløpenummeret for denne byggident. Skal inkrementeres med 1 for hver endring. 
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#endringsloepenummer)
+
+---
+## `byggidentSlett`
+
+**Arv:** Nei
+
+### Felter
+
+### `bygningsnummer`
+#### Definisjon
+Identifiserer hvilken byggident som skal slettes.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#bygningsnummer)
+
+---
+## `planidentOppdateringer`
+
+#### Definisjon
+Inneholder lister med planidenter som skal oppdateres, slettes eller legges til.
+Detaljer om datatypen `planident` er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#planident)
+
+**Arv:** Nei
+
+### Felter:
+
+### `oppdatering`
+#### Definisjon
+Liste med objekter av typen `planidentOppdatering` som identifiserer planident som skal oppdateres og hva som skal oppdateres.
+Se mer om objektet `planidentOppdatering` på denne siden.
+
+### `slett`
+#### Definisjon
+Liste med objekter av typen `planidentSlett` som identifiserer planident som skal slettes.
+Se mer om objektet `planidentSlett` på denne siden.
+
+### `ny`
+#### Definisjon
+Liste med objekter av typen `planident` som skal opprettes, definert i skjemaet `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd`.
+Detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#planident)
+
+---
+## `planidentOppdatering`
+Identifiserer [`planident`](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivmelding-Opprett#planident) som skal oppdateres samt hva som skal oppdateres.
+Det er et valg mellom å oppdatere med nytt `kommunenummer`, `fylkesnummer` eller `landkode`.
+
+**Arv:** Nei
+
+### Felter:
+
+### `planidentifikasjon`
+#### Definisjon
+Identifiserer hvilken `planident` som skal oppdateres.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#planidentifikasjon)
+
+### `kommunenummer`
+#### Definisjon
+Oppdatere med nytt `kommunenummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#kommunenummer)
+
+### `fylkesnummer`
+#### Definisjon
+Oppdatere med nytt `fylkesnummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#fylkesnummer)
+
+### `landkode`
+#### Definisjon
+Oppdatere med nytt `fylkesnummer`
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#fylkesnummer)
+
+---
+## `planidentSlett`
+
+**Arv:** Nei
+
+### Felter
+
+### `planidentifikasjon`
+#### Definisjon
+Identifiserer hvilken planident som skal slettes.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#planidentifikasjon)

@@ -320,7 +320,7 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 ## matrikkelnummer
 
 #### Definisjon
-Alle eiendommer er identifisert med et unikt nummer, kalt et matrikkelnummer. Matrikkelnummeret består av kommune- nummer, gårdsnummer, bruksnummer og eventuelt feste- nummer og/eller seksjonsnummer
+Entydig identifisering av matrikkelenhet innen kommune, definert i matrikkelforskrift § 7. Matrikkelnummeret for grunneiendom, anleggseiendom og jordsameie skal bestå av et gårdsnummer og et bruksnummer. Bruksnummeret inngår i en fortløpende nummerering innenfor gårdsnummeret. Matrikkelnummer for festegrunn skal bestå av gårdsnummer, bruksnummer og festenummer. Festenummeret inngår i en fortløpende nummerering av festegrunn på vedkommende grunneiendom eller jordsameie. Matrikkelnummer for eierseksjon skal bestå av gårdsnummer, bruksnummer og seksjonsnummer. Dersom eierseksjonen ligg på festegrunn, skal festenummeret være en del av matrikkelnummeret. Seksjonsnummeret inngår i en fortløpende nummerering av eierseksjonene på vedkommende grunneiendom, festegrunn eller jordsameie.
 
 **Arv:** Nei
 
@@ -342,3 +342,24 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 
 #### `seksjonsnummer`
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#seksjonsnummer)
+
+---
+## byggident
+
+#### Definisjon
+En entydig identifikasjon av bygningen. Bygningsnumrene er unike på landsbasis, 
+og tildeles automatisk. Består av bygningsnummer og endringsløpenummer.
+Dersom det er en _BygningsEndring_, er endringsløpenummer satt til > 0, ellers er den 0 for _Bygning_.
+
+**Arv:** Nei
+
+### Felter
+
+### `bygningsnummer`
+#### Definisjon
+Identifikator for byggident.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#bygningsnummer)
+
+### `endringsloepenummer`
+#### Definisjon
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#endringsloepenummer)
