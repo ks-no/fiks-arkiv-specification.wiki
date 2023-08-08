@@ -57,11 +57,11 @@ Sender man bare en arkivmelding.xml uten hoveddoument eller vedlegg skal `antall
 
 ### `mappe`
 #### Definisjon
-Liste med `mappe` objekter og typer som arver fra `mappe`. Kan inneholde 0 til mange. Se mer om `mappe` lenger nede.
+Liste med `mappe` objekter og typer som arver fra `mappe`. Kan inneholde 0 til mange. Se mer om `mappe` [her](#mappe-1) på denne siden.
 
 ### `registrering`
 #### Definisjon
-Liste med `registrering` objekter og typer som arver fra `registrering`. Kan inneholde 0 til mange. Se mer om `registrering` lenger nede.
+Liste med `registrering` objekter og typer som arver fra `registrering`. Kan inneholde 0 til mange. Se mer om `registrering` [her](#registrering-1) på denne siden.
 
 ---
 

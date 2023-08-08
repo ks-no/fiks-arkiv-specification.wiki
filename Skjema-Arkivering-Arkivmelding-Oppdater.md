@@ -17,6 +17,11 @@ Meldinger sendt med den meldingstypen skal være i henhold til dette skjema
 Brukes når man skal oppdatere `mappe`, `saksmappe`, journalpost, eller dokumentbeskrivelser i et arkiv.
 Det er også mulig å oppdatere underobjekter som `kryssreferanse`, `punkt` og `part` med egne oppdateringsobjekter. 
 
+**Annen dokumentasjon**
+
+Se gjerne også oppslag på datatyper og objekter arvet fra Noark hos Arkivverket [her](http://arkivverket.metakat.no/) eller forklaringer for ["ord og begreper"](https://www.arkivverket.no/forvaltning-og-utvikling/ord-og-begreper).
+
+
 ## Innhold
 
 Dokumentasjonen her er gruppert på objekter (complexType) i arkivmeldingen som f.eks. arkivmelding, mappe, saksmappe, journalpost, osv.
