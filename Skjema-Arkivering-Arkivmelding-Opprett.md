@@ -25,8 +25,8 @@ Under hvert objekt (complexType) listes **Felter** under objektet.
 For utvidet informasjon om objekter/felter kan man se dokumentasjon for [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden) hos Arkivverket.
 
 ---
-## arkivmelding 
-arkivmelding er topp-objektet for arkivmelding meldingstypen og inneholder det som skal registreres av mapper og registreringer.
+## `arkivmelding` 
+arkivmelding er topp-objektet for opprett-arkivmelding meldingstypen og inneholder det som skal registreres av mapper og registreringer.
 
 **Arv:** Nei
 
@@ -61,7 +61,7 @@ Liste med `registrering` objekter og typer som arver fra `registrering`. Kan inn
 
 ---
 
-## mappe
+## `mappe`
 
 #### Definisjon
 
@@ -81,6 +81,7 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 
 ### `referanseForelderMappe`
 #### Definisjon
+Referanse til forelder-mappe, hvis det er en forelder.
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
 
 ### `tittel`
@@ -129,11 +130,13 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 
 ### `virksomhetsspesifikkeMetadata`
 #### Definisjon
-Definert som xs:anyType og er ikke bundet til noen datatype. Åpent for virksomhet å sette metadata om mappe.
+Virksomhetsspesifikke metadata (VSM) benyttes for å arkivere data som det ikke er Noark-felt for.
+Det anbefales å legge fagspesifikke data i felt for VSM, f.eks. data som spesifiserer saksbehandlingen eller søknadsdata som ikke arkiveres som dokumenter.
+VSM skal være strukturerte data slik at de kan benyttes senere, fortrinnsvis i XML.
 
 ### `part`
 #### Definisjon
-Liste med parter. Se mer om datatypen [`part` her]() 
+Liste med parter. Se mer om datatypen `part` et annet sted på denne siden. 
 
 ### `kryssreferanse`
 #### Definisjon
