@@ -14,7 +14,7 @@ Datamodellen følger Noark 5 som er dokumentert her: [Noark 5-standarden](https:
 Her er detaljert dokumentasjon for protokollen
 
 * ### [Meldingstyper](Meldingstyper)
-* ### [Dokumentasjon for xsd-skjema som brukes i meldingene](Skjema-Datatyper)
+* ### [Dokumentasjon for xsd-skjema som brukes i meldingene](Skjema)
 * ### [Brukstilfeller for protokollen](Brukstilfeller)
 
 
