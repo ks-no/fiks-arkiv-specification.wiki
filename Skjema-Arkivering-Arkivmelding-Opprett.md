@@ -57,11 +57,11 @@ Sender man bare en arkivmelding.xml uten hoveddoument eller vedlegg skal `antall
 
 ### `mappe`
 #### Definisjon
-Liste med `mappe` objekter og typer som arver fra `mappe`. Kan inneholde 0 til mange. Se mer om `mappe` [her](#mappe-1) på denne siden.
+Liste med `mappe` objekter og typer som arver fra `mappe`. Kan inneholde 0 til mange. Les mer om [`mappe`](#mappe-1) på denne siden.
 
 ### `registrering`
 #### Definisjon
-Liste med `registrering` objekter og typer som arver fra `registrering`. Kan inneholde 0 til mange. Se mer om `registrering` [her](#registrering-1) på denne siden.
+Liste med `registrering` objekter og typer som arver fra `registrering`. Kan inneholde 0 til mange. Les mer om [`registrering`](#registrering-1) på denne siden.
 
 ---
 
@@ -77,60 +77,60 @@ Et nivå i arkivstrukturen, en arkivenhet. En eller flere registreringer med til
 
 ### `systemID`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#systemid)
 
 ### `mappeID`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#mappeid)
 
 ### `referanseForelderMappe`
 #### Definisjon
 Referanse til forelder-mappe, hvis det er en forelder.
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#referanseforeldermappe)
 
 ### `tittel`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#tittel)
 
 ### `offentligTittel`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#offentligtittel)
 
 ### `beskrivelse`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#beskrivelse)
 
 ### `noekkelord`
 #### Definisjon
-Liste med `noekkelord`. Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Liste med `noekkelord`. Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#noekkelord)
 
 ### `dokumentmedium`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#dokumentmedium)
 
 ### `oppbevaringssted`
 #### Definisjon
-Liste med `oppbevaringssted`. Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Liste med `oppbevaringssted`. Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#oppbevaringssted)
 
 ### `opprettetDato`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#opprettetdato)
 
 ### `opprettetAv`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#opprettetav)
 
 ### `avsluttetDato`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#avsluttetdato)
 
 ### `avsluttetAv`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#avsluttetav)
 
 ### `arkivdel`
 #### Definisjon
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog)
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#arkivdel)
 
 ### `virksomhetsspesifikkeMetadata`
 #### Definisjon
@@ -140,27 +140,27 @@ VSM skal være strukturerte data slik at de kan benyttes senere, fortrinnsvis i 
 
 ### `part`
 #### Definisjon
-Liste med parter. Se mer om datatypen `part` et annet sted på denne siden. 
+Liste med parter. Les mer om datatypen [`part`]() på denne siden. 
 
 ### `kryssreferanse`
 #### Definisjon
-Liste med kryssreferanser. Se mer om datatypen [`kryssreferanse` her]()
+Liste med kryssreferanser. Les mer om datatypen [`kryssreferanse`](#kryssreferanse-1) på denne siden.
 
 ### `merknad`
 #### Definisjon
-Liste med merknader. Se mer om datatypen [`merknad` her]()
+Liste med merknader. Les mer om datatypen [`merknad`](#merknad-1) på denne siden.
 
 ### `skjerming`
 #### Definisjon
-Se mer om datatypen [`skjerming` her]()
+Les mer om datatypen [`skjerming` her]()
 
 ### `gradering`
 #### Definisjon
-Se mer om datatypen [`gradering` her]()
+Les mer om datatypen [`gradering` her]()
 
 ### `klassifikasjon`
 #### Definisjon
-Se mer om datatypen [`klassifikasjon` her]()
+Les mer om datatypen [`klassifikasjon` her]()
 
 ### `referanseEksternNoekkel`
 #### Definisjon
