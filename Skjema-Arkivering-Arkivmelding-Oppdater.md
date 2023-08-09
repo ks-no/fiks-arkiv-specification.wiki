@@ -14,7 +14,7 @@ Meldinger sendt med den meldingstypen skal være i henhold til dette skjema
 
 **Definisjon**
 
-Brukes når man skal oppdatere `mappe`, `saksmappe`, journalpost, eller dokumentbeskrivelser i et arkiv.
+Brukes når man skal oppdatere f.eks. `mappe`, `saksmappe`, journalpost, eller dokumentbeskrivelser i et arkiv.
 Det er også mulig å oppdatere underobjekter som `kryssreferanse`, `punkt` og `part` med egne oppdateringsobjekter. 
 
 **Annen dokumentasjon**
