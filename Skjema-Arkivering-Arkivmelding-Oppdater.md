@@ -21,6 +21,13 @@ Det er også mulig å oppdatere underobjekter som `kryssreferanse`, `punkt` og `
 
 Se gjerne også oppslag på datatyper og objekter arvet fra Noark hos Arkivverket [her](http://arkivverket.metakat.no/) eller forklaringer for ["ord og begreper"](https://www.arkivverket.no/forvaltning-og-utvikling/ord-og-begreper).
 
+**Diagram**
+
+Dette diagrammet viser en oversikt over objektene i meldingstypen og er generert til PlantUML fra xsd skjema.
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/oppdater.svg)
+
+
 
 ## Innhold
 
