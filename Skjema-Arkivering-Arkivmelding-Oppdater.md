@@ -53,7 +53,7 @@ Liste med registreringer som skal oppdateres, som typen 'registreringOppdatering
 
 ### `dokumentbeskrivelseOppdateringer`
 #### Definisjon
-Liste med dokumentbeskrivelser som skal oppdateres, som typen 'dokumentbeksrivelseOppdatering'. Se mer om 'dokumentbeskrivelseOppdatering' lenger nede i denne dokumentasjonen.
+Liste med dokumentbeskrivelser som skal oppdateres, som typen 'dokumentbeskrivelseOppdatering'. Se mer om 'dokumentbeskrivelseOppdatering' lenger nede i denne dokumentasjonen.
 
 ---
 
@@ -176,6 +176,12 @@ Se mer om objektet `klassifikasjonOppdateringer` lenger nede.
 
 ---
 ## `dokumentbeskrivelseOppdatering`
+
+Det er kun mulig å oppdatere en eksisterende `dokumentbeskrivelse` via denne tjenesten. Det er ikke mulig å slette eller legge til nye.
+Dette er fordi en `journalpost` skal være ferdig før man arkiverer og dermed også alle dokumenter. Man kan legge til et dokumentobjekt
+via `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett` meldingstypen, f.eks. for å legge til en offentlig variant av et dokument, 
+men ikke noe som ikke var med i den opprinnelige journalposten.
+
 Dette er referansen til dokumentbeskrivelsen som skal oppdateres via `systemID`, samt hva som skal oppdateres.
 
 **Arv:** Nei
