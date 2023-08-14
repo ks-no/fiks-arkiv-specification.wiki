@@ -14,36 +14,13 @@ Meldinger sendt med den meldingstypen skal være i henhold til dette skjema
 
 **Definisjon**
 
-Brukes når man skal opprette et dokumentobjekt.
+Denne meldinstypen brukes når man skal opprette et dokumentobjekt på en eksisterende `journalpost`.
+Man kan her legge til et dokumentobjekt f.eks. for å legge til en offentlig variant av et dokument, en arkiv versjon osv,
+men ikke noe som ikke var med i den opprinnelige journalposten.
+Dette er fordi en `journalpost` skal være ferdig før man arkiverer og dermed også alle dokumenter.
+
 
 ## Innhold
 
 
-
----
-## nyAvskrivning
-nyAvskrivning er topp-objektet for opprett avskrivning. Inneholder selve avskrivningen som skal opprettes og identifikator/referanse til hvor den skal opprettes.
-
-**Arv:** Nei
-
-### Felter:
-
-### `avskrivning`
-#### Definisjon
-Inneholder objektet som er avskrivningen som skal opprettes. Se definisjonen for `avskrivning` lenger nede.
-
-
-### `mappeOppdateringer`
-#### Definisjon
-
----
-## avskrivning
-En avskrivning
-
-**Arv:** Nei
-
-### Felter:
-
-### `avskrivningsdato`
-#### Definisjon
-
+_Dokumentasjon under arbeid. Innhold kommer_
