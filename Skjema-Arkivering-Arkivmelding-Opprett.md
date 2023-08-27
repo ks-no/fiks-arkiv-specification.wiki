@@ -167,6 +167,8 @@ Les mer om datatypen [`gradering` her]()
 
 ### `klassifikasjon`
 #### Definisjon
+Liste med datatypen klassifikasjon. 
+Rekkefølgen på klassifikasjon er vesentlig, f.eks. må "Primær" være først. 
 Les mer om datatypen [`klassifikasjon` her]()
 
 ### `referanseEksternNoekkel`
