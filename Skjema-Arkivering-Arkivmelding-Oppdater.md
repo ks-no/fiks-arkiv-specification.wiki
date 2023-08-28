@@ -14,7 +14,7 @@ Meldinger sendt med den meldingstypen skal være i henhold til dette skjema
 
 **Definisjon**
 
-Brukes når man skal oppdatere f.eks. `mappe`, `saksmappe`, journalpost, eller dokumentbeskrivelser i et arkiv.
+Denne meldingstypen brukes når man skal oppdatere `mappe`, `saksmappe`, `journalpost`, `registrering` eller `dokumentbeskrivelser` i et arkiv.
 Det er også mulig å oppdatere underobjekter som `kryssreferanse`, `punkt` og `part` med egne oppdateringsobjekter. 
 
 **Annen dokumentasjon**
@@ -172,15 +172,15 @@ Se mer om objektet `planidentOppdateringer` lenger nede.
 ### `punktOppdateringer`
 #### Definisjon
 Dette feltet er et objekt av typen `punktOppdateringer` som består av lister med punkter som skal eventuelt oppdateres, slettes eller legges til.
-Se mer om objektet `klassifikasjonOppdateringer` lenger nede.
+Se mer om objektet `punktOppdateringer` lenger nede.
 
 ---
 ## `dokumentbeskrivelseOppdatering`
 
-Det er kun mulig å oppdatere en eksisterende `dokumentbeskrivelse` via denne tjenesten. Det er ikke mulig å slette eller legge til nye.
-Dette er fordi en `journalpost` skal være ferdig før man arkiverer og dermed også alle dokumenter. Man kan legge til et dokumentobjekt
-via `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett` meldingstypen, f.eks. for å legge til en offentlig variant av et dokument, 
-men ikke noe som ikke var med i den opprinnelige journalposten.
+Det er kun mulig å oppdatere en eksisterende `dokumentbeskrivelse` via denne tjenesten. 
+Det er ikke mulig å slette eller legge til nye da en journalpost med alle dokumentbeskrivelser og dokumentobjekter skal være ferdig før den arkiveres. 
+Man kan legge til et dokumentobjekt via `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett` meldingstypen, f.eks. for å legge til en offentlig variant av et dokument, 
+men ikke et dokument som ikke var med i den opprinnelige journalposten.
 
 Dette er referansen til dokumentbeskrivelsen som skal oppdateres via `systemID`, samt hva som skal oppdateres.
 
@@ -205,13 +205,13 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 
 ### `skjerming`
 #### Definisjon
-Ny `skjerming` for dokumentbeskrivelsen. 
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#skjerming)
+Ny `skjerming` for dokumentbeskrivelsen. Datatypen er definert i arkivmelding og
+detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivering-Arkivmelding-Opprett)
 
 ### `gradering`
 #### Definisjon
-Ny `gradering` for dokumentbeskrivelsen. 
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#gradering)
+Ny `gradering` for dokumentbeskrivelsen. Datatypen er definert i arkivmelding og
+detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Arkivering-Arkivmelding-Opprett)
 
 ---
 ## `kryssreferanseOppdateringer`
@@ -313,6 +313,8 @@ Detaljer om datatypen er definert i dokumentasjonen for [no.ks.fiks.arkiv.v1.ark
 ---
 ## `punktOppdatering`
 Identifiserer punktet som skal oppdateres samt hva som skal oppdateres.
+
+_Datatypen punkt  er under oppdatering og endringer vil komme_
 
 **Arv:** Nei
 
@@ -469,7 +471,7 @@ Oppdatering av `erPersonnavn` for parten.
 Detaljer om datatypen er definert i dokumentasjonen for [metadatkatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#erpersonnavn)
 
 ---
-## `partlett`
+## `partSlett`
 Identifiserer parten som skal slettes.
 
 **Arv:** Nei
@@ -535,7 +537,7 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 Oppdatering av `virksomhetsspesifikkeMetadata` for parten.
 Virksomhetsspesifikke metadata (VSM) benyttes for å arkivere data som det ikke er Noark-felt for.
 Det anbefales å legge fagspesifikke data i felt for VSM, f.eks. data som spesifiserer saksbehandlingen eller søknadsdata som ikke arkiveres som dokumenter.
-VSM skal være.
+VSM skal være strukturerte data slik at de kan benyttes senere, fortrinnsvis i XM.
 
 ### `merknadOppdateringer`
 #### Definisjon
@@ -876,13 +878,16 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 #### Definisjon
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#gardsnummer)
 
-#### `bruksnummer`
+### `bruksnummer`
+#### Definisjon
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#bruksnummer)
 
-#### `festenummer`
+### `festenummer`
+#### Definisjon
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#festenummer)
 
-#### `seksjonsnummer`
+### `seksjonsnummer`
+#### Definisjon
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#seksjonsnummer)
 
 ---
@@ -898,7 +903,7 @@ Detaljer om datatypen `byggident` er definert i dokumentasjonen for [no.ks.fiks.
 
 ### `oppdatering`
 #### Definisjon
-Liste med objekter av typen `byggidenOppdatering` som identifiserer byggident som skal oppdateres og hva som skal oppdateres.
+Liste med objekter av typen `byggidentOppdatering` som identifiserer byggident som skal oppdateres og hva som skal oppdateres.
 Se mer om objektet `byggidentOppdatering` på denne siden.
 
 ### `slett`
