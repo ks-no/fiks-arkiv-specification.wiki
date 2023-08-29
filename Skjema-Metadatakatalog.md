@@ -1442,26 +1442,6 @@ Nei
 Referansen skal være en "sti" (dvs. også inneholde katalogstrukturen) til filnavnet som gjør det mulig å identifisere riktig fil i et arkivuttrekk. Stien skal angis relativt i forhold til filen arkivstruktur.xml.
 
 ---
-### `referanseTilKlasse` 
-###### M219
-#### Definisjon
-Referanse til en annen klasse
-
-#### Arkivenhet
-_klasse_
-
-#### Kilde
-Registreres vanligvis manuelt når klassifikasjonssystemet opprettes
-
-#### Arv
-Nei
-
-#### Betingelser
-
-#### Kommentarer
-Kryssreferansen kan gå til en eller flere klasser innenfor samme klassifikasjonssystem, og til en eller flere klasser i andre klassifika- sjonssystem. Kan brukes for å knytte sammen beslektede klasser som ikke kan utledes fra det hierarkiske klassifikasjonssystemet.
-
----
 ### `referanseForrigeMoete` 
 ###### M221
 #### Definisjon

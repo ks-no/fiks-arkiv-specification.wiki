@@ -324,11 +324,13 @@ Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](ht
 Identifikator for hvilken `klasse` som hører sammen med denne klassifikasjonen.
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#klassifikasjonssystemid)
 
-#### `tittel`
+### `tittel`
+#### Definisjon
 Valgfri tittel på klassifikasjonen.
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#tittel)
 
-#### `erSkjermet`
+### `erSkjermet`
+#### Definisjon
 Boolean som viser om denne er skjermet.
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#erskjermet)
 

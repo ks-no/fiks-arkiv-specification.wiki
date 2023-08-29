@@ -811,20 +811,21 @@ Identifiserer [`klassifikasjon`](https://github.com/ks-no/fiks-arkiv-specificati
 
 ### Felter:
 
-### `klassifikasjonssystemID`
+### `referanseTilKlassifikasjon`
 #### Definisjon
-Identifiserer hvilken `klassifikasjon` som skal oppdateres.
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#klassifikasjonssystemid)
-
-### `klasseID`
-#### Definisjon
-Endre hvilken `klasse` som skal være koblet sammen med klassifkasjon ved denne identifikatoren.
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#klasseid)
+Identifiserer hvilken `klassifikasjon` som skal oppdateres. Identifikator som består av både  `klassifikasjonssystemID` og `klasseID`.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#referanseTilKlassifikasjon)
 
 ### `tittel`
 #### Definisjon
 Oppdatere med ny tittel.
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#tittel)
+
+### `erSkjermet`
+#### Definisjon
+Oppdatere boolean som viser om denne er skjermet.
+Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#erskjermet)
+
 
 --
 ## `klassifikasjonSlett`
