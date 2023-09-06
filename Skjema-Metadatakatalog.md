@@ -3597,6 +3597,43 @@ Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 
 ---
 
+### `referanseTilKlassifikasjon`
+###### M226
+#### Definisjon
+Referanse til en _klassifikasjon_. Inneholder _klassifikasjonssystemID_ og _klasseID_ som til sammen er identifikatorene for en _klassifikasjon_
+Brukes for å identifisere en klassifikasjon ved oppdatering.
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
+
+---
+
+### `referanseTilJournalpost`
+###### M227
+#### Definisjon
+Refererer til eller identifiserer en _journalpost_. Inneholder _systemID_, _registreringsID_, _journalnummer_, _saksJournalpostnummer_ og _referanseEksternNoekkel_ som hver for seg er tilgjengelige identifikatorer for en _journalpost_ 
+
+#### Arkivenhet
+
+#### Kilde
+
+#### Arv
+
+#### Betingelser
+
+#### Kommentarer
+Feltet ble opprettet i metadatakatalog som en del av Fiks Arkiv
+
+---
+
 ### `kommunenummer`
 ###### M314
 #### Definisjon

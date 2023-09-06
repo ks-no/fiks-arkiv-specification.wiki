@@ -250,12 +250,6 @@ Identifiserer kryssreferansen som skal oppdateres samt hva som skal oppdateres.
 Identifiserer hvilken `kryssreferanse` som skal oppdateres.
 Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#kryssreferanseID)
 
-### `referanseTilKlasse`
-#### Definisjon
-Oppdatering av `referanseTilKlasse` for kryssreferanse.
-Detaljer om datatypen er definert i dokumentasjonen for [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/wiki/Skjema-Metadatakatalog#referanseTilKlasse)
-
-
 ### `referanseTilMappe`
 #### Definisjon
 Oppdatering av `referanseTilMappe` for kryssreferanse.
