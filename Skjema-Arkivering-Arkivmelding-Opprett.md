@@ -45,12 +45,16 @@ arkivmelding er topp-objektet for opprett-arkivmelding meldingstypen og innehold
 
 ### `system`
 #### Definisjon
-Identifiserer avsender system. Vil kunne styre hvilke standardverdier som skal kunne settes sammen med feltet `regel`.
+System er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. System vil normalt være det samme som produktnavnet til klienten.
+Vil kunne styre hvilke standardverdier som skal kunne settes sammen med feltet `regel`.
 
 ### `regel`
 #### Definisjon
-Hvis det er lagt til en verdi i feltet regel vil det bestemme hvilket regelsett som skal benyttes for å sette standardverdier. Feltet `system` bestemmer hvilke regelset som er tilgjengelig i arkivsystemet.
-Regel er referanse til regelsettet med standardverdier ref gammelt skjemamottak.
+Regel er en entydig navngiving av et oppsett hos arkivet for et system. 
+Dette kan være generisk som "Rapport", "Brev ut", "Notat" eller mer spesifikt som "Søknad om stilling". 
+Saker/journalposter som skal håndteres likt bør ha samme verdi i regel slik at antall oppsett i arkivet begrenses. 
+Bruk av regel gjør at en klient kan ha ett sett data ved arkiveringen uavhengig av hvilket arkiv det skal arkiveres til. 
+Regel kan da styre tilgangskontroll, arkivering, saksbehandler og annet som vil være forskjellig fra arkiv til arkiv.
 
 ### `tidspunkt`
 #### Definisjon

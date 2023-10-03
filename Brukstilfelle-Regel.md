@@ -1,0 +1,37 @@
+# Bruk av regel ved arkivering
+
+Som klientsystem ønsker jeg ikke å forholde meg til lokale oppsett hos det enkelte arkiv.
+Jeg ønsker at arkivet kan holde styr på koder rundt arkivering, statuser, tilgangskontroll etc. 
+For at arkivet skal kunne gjøre det vil jeg sende med informasjon om hvilket system jeg er (`system`) og hva slags data jeg nå arkiverer (`regel`).
+
+### Regel og system i bruk
+
+De to feltene `system` og `regel` er verdier man kan sette i meldingen for å opprette i arkiv, med meldingstypen `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett`
+
+Utdrag fra xsd med `system` og `regel` under `arkivmelding`:
+```xml
+<xs:complexType name="arkivmelding">
+    <xs:sequence>
+        <xs:element name="system" type="xs:string"/>
+        <xs:element name="regel" type="xs:string" minOccurs="0"/>
+        <xs:element name="antallFiler" type="xs:int"/>
+        <xs:choice>
+            <xs:element name="mappe" type="mappe" minOccurs="0"/>
+            <xs:element name="registrering" type="registrering" minOccurs="0"/>
+        </xs:choice>
+    </xs:sequence>
+</xs:complexType>
+```
+
+#### System
+System er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. 
+System vil normalt være det samme som produktnavnet til klienten.
+
+#### Regel
+Regel er en entydig navngiving av et oppsett hos arkivet for et system. 
+Dette kan være generisk som "Rapport", "Brev ut", "Notat" eller mer spesifikt som "Søknad om stilling". 
+Saker/journalposter som skal håndteres likt bør ha samme verdi i regel slik at antall oppsett i arkivet begrenses. 
+Bruk av regel gjør at en klient kan ha ett sett data ved arkiveringen uavhengig av hvilket arkiv det skal arkiveres til.
+Regel kan da styre tilgangskontroll, arkivering, saksbehandler og annet som vil være forskjellig fra arkiv til arkiv.
+
+
