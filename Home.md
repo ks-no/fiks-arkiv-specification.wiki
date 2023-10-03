@@ -1,4 +1,4 @@
-# Fiks-Arkiv V1 wiki
+# Wiki for Fiks-Arkiv V1 
 
 Fiks Arkiv er en modernisering av GI Arkiv 1.1 og det nye grensesnittet som anbefales brukt når kommunen skal sette opp kommunikasjonen mellom et fagsystem og en arkivløsning.
 
@@ -7,6 +7,21 @@ Fiks Arkiv støtter meldinger for både arkivering og spørring mot arkivet. Gre
 Grensesnittet støtter en rekke ulike behov som saksbehandler i et fagsystem vil ha, ikke bare fagsystem som eByggeSak og ePlanSak, men også andre fagsystem/klientløsninger på andre fagområder som har behov for å hente ut eller legge informasjon i kommunens arkiv.
 
 Datamodellen for Fiks-Arkiv baserer seg på Noark 5, men er en egen standard. Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden)
+
+## Kontrakter og meldingstyper for Fiks Arkiv
+
+Skjema og andre definisjoner for denne protokollen ligger i github prosjektet [fiks-arkiv-specification]() som denne Wikien også henger sammen med. 
+
+
+### Distribuerte bibliotek for Fiks Arkiv V1
+
+KS leverer også bibliotek for Java og .NET som inneholder skjemaene, meldingstyper.json filen, hjelpeklasser og genererte modeller fra skjema.
+
+##### Java
+Maven Central: https://central.sonatype.com/artifact/no.ks.fiks/fiks-arkiv
+
+##### .NET
+Nuget.org: https://www.nuget.org/packages/KS.Fiks.Arkiv.Models.V1
 
 
 ## Dokumentasjon
