@@ -81,7 +81,10 @@ Noarks datamodell er hierarkisk med fire nivåer over mappe. Disse inngår dels 
 
 ## Valgt infrastruktur
 
-Fiks Arkiv baserer seg på asynkron meldingsutveksling via Fiks-Protokoll plattformen. Dette vil si at avsender ikke kan forvente at det vil utføres en handling på bakgrunn av sendt melding med det samme, men at handlingen vil skje en gang i fremtiden.
+Fiks Arkiv baserer seg på asynkron meldingsutveksling via Fiks Protokoll plattformen. Dette vil si at avsender ikke kan forvente at det vil utføres en handling på bakgrunn av sendt melding med det samme, men at handlingen vil skje en gang i fremtiden.
+
+Fiks Protokoll plattformen er et sett med tjenester, hvor Fiks IO er tjenesten som sørger for den asynkrone maskin-til-maskin meldingsutvekslingen. 
+I tillegg til meldingsutveksling via Fiks IO sørger Fiks Protokoll for validering av meldingstyper innenfor protokollen, godkjenning av avsender-system osv. Se mer om dette lenger nede eller les dokumentasjonen for Fiks Protkoll [her](https://developers.fiks.ks.no/tjenester/fiksprotokoll/).
 
 Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldinger ikke nødvendigvis blir utført med en gang, men at man får svar på meldingen på et senere tidspunkt. Det vil være 4 mulige utfall av en melding:
 - Svar som bekrefter at handlingen meldingen skulle utføre var vellykket
@@ -93,23 +96,32 @@ Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldin
 
 Fiks Arkiv vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
 
-Fiks-Protokoll (Fiks-IO) er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan benyttes for å bygge prosesser på tvers av systemer og organisasjoner, for eksempel når et fagsystem skal arkivere et dokument i et arkivsystem eller spørre om informasjon som er lagret i et annet system. Dokumentasjon for hvordan du kommer i gang med Fiks Protokoll finnes [her](https://developers.fiks.ks.no/tjenester/fiksprotokoll/).
 
 ## Fiks Arkiv prinsipper
 
+Her vises prinsippet for meldingsutveksling mellom fagsystem og arkiv.
+
 ![](https://lucid.app/publicSegments/view/da22b28b-e77b-4086-9b1d-a76c2fc595b8/image.png)
 
-Fiks Arkiv bruker en meldingstjeneste som Fiks Protokoll (Fiks IO) til å sende meldinger asynkront mellom to systemer. 
-Les gjerne mer om Fiks Protokoll og Fiks-IO [her](https://developers.fiks.ks.no/tjenester/fiksprotokoll/).
+Fiks Arkiv bruker en meldingstjeneste som [Fiks Protokoll](https://developers.fiks.ks.no/tjenester/fiksprotokoll/) (sammen med Fiks IO) til å sende meldinger asynkront mellom to systemer. 
 
 ### Nettverk
-Siden hver bruker av Fiks Protokoll kopler opp til Fiks Protokoll som står sentralt, vil det kun være nødvendig med åpning mot Fiks Protokoll for alle som bruker GI Arkiv.
+Siden hver bruker av Fiks Protokoll kopler opp til Fiks Protokoll som står sentralt, vil det kun være nødvendig med åpning mot Fiks Protokoll for alle som bruker Fiks Arkiv.
 
 ### Tilgangskontroll
-Hvert system må autentisere seg for å få tilgang til en konto i Fiks Protokoll. Hver konto kan velge hvilke andre kontoer den vil motta meldinger fra. Autentisering foregår med maskinporten og Fiks autentisering. se [developers.fiks.ks.no](https://developers.fiks.ks.no/) for mer detaljer. 
+Hvert system må autentisere seg for å få tilgang til en konto i Fiks Protokoll. Dette gjelder både for å sende meldinger via API og subscribe på meldinger i sin kø.
+Autentisering foregår med maskinporten og Fiks autentisering. se [developers.fiks.ks.no](https://developers.fiks.ks.no/) for mer detaljer. 
+
+### Validering
+Hver konto kan velge hvilke andre kontoer den vil motta meldinger fra, eller sende en forespørsel fra forvaltningssidene om å få lov til å sende meldinger til en annen konto.
+Mottakende konto av forespørsel kan da velge å godkjenne eller avvise forespørsel. 
+Hvis man ikke trenger godkjenning av avsendere kan man velge å ha en "åpen" konto som alle får lov å sende til. 
+Fiks Protokoll vil også bare godta meldingstyper innenfor protokollen kontoen er satt opp med. F.eks. vil en Fiks Arkiv protokoll konto bare kunne motta meldinger innenfor denne protokollen. 
+Unntaket er standard feilmeldingstyper fra Fiks Protokoll (Fiks IO).
+
 
 ### Asynkrone meldinger
-Fiks Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i fremtiden. 
+Fiks Arkiv vil ha asynkrone meldinger, dette betyr at meldingene kan komme fram en tilfeldig tid i fremtiden. 
 En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkivering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høyt kan systemer gå ned og komme opp igjen før den utfører oppgaven. 
 Fiks Protokoll garanterer heller ikke at meldingen kommer fram eller at de kommer fram i den rekkefølgen de ble sendt, så klienten må da ha en egen sjekk på om det er kommet svar og eventuelt prøve på nytt hvis det er fornuftig.
 
