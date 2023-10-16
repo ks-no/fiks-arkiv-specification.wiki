@@ -1,4 +1,4 @@
-# Wiki for Fiks-Arkiv V1 
+# Wiki for Fiks Arkiv V1
 
 Fiks Arkiv er en modernisering av GI Arkiv 1.1 og det nye grensesnittet som anbefales brukt når kommunen skal sette opp kommunikasjonen mellom et fagsystem og en arkivløsning.
 
@@ -6,7 +6,7 @@ Fiks Arkiv støtter meldinger for både arkivering og spørring mot arkivet. Gre
 
 Grensesnittet støtter en rekke ulike behov som saksbehandler i et fagsystem vil ha, ikke bare fagsystem som eByggeSak og ePlanSak, men også andre fagsystem/klientløsninger på andre fagområder som har behov for å hente ut eller legge informasjon i kommunens arkiv.
 
-Datamodellen for Fiks-Arkiv baserer seg på Noark 5, men er en egen standard. Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden)
+Datamodellen for Fiks Arkiv baserer seg på Noark 5, men er en egen standard. Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden)
 
 ## Kontrakter og meldingstyper for Fiks Arkiv
 
@@ -33,11 +33,11 @@ Her er detaljert dokumentasjon for protokollen
 * ### [Brukstilfeller for protokollen](Brukstilfeller)
 
 
-For mer dokumentasjon om Fiks-Arkiv i sammenheng med Fiks-Protokoll og mer implementasjonsdetaljer anbefaler vi også å se på sidene for Fiks-Arkiv protokollen og Fiks-Protokoll på developers.fiks.ks.no.
+For mer dokumentasjon om Fiks Arkiv i sammenheng med Fiks-Protokoll og mer implementasjonsdetaljer anbefaler vi også å se på sidene for Fiks Arkiv protokollen og Fiks-Protokoll på developers.fiks.ks.no.
 Der finner man også flere lenker til Github prosjekter som kan være relevante.
 
-* ### [Fiks-Protokoll (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/)
-* ### [Fiks-Arkiv (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/arkiv/)
+* ### [Fiks Protokoll (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/)
+* ### [Fiks Arkiv (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/arkiv/)
 
 ## Andre kilder til dokumentasjon
 
@@ -81,7 +81,7 @@ Noarks datamodell er hierarkisk med fire nivåer over mappe. Disse inngår dels 
 
 ## Valgt infrastruktur
 
-Fiks-Arkiv baserer seg på asynkron meldingsutveksling via Fiks-Protokoll plattformen. Dette vil si at avsender ikke kan forvente at det vil utføres en handling på bakgrunn av sendt melding med det samme, men at handlingen vil skje en gang i fremtiden.
+Fiks Arkiv baserer seg på asynkron meldingsutveksling via Fiks-Protokoll plattformen. Dette vil si at avsender ikke kan forvente at det vil utføres en handling på bakgrunn av sendt melding med det samme, men at handlingen vil skje en gang i fremtiden.
 
 Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldinger ikke nødvendigvis blir utført med en gang, men at man får svar på meldingen på et senere tidspunkt. Det vil være 4 mulige utfall av en melding:
 - Svar som bekrefter at handlingen meldingen skulle utføre var vellykket
@@ -91,7 +91,7 @@ Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldin
 
 ![](https://ezzwuq.am.files.1drv.com/y4mWyYWe79WHYpmhLHSejZtLOgZq1lDBse8H4kuOjnLAln9j76KQ55KacJGaIWhAwcaBBv6m0xg-Fo4kqpr6GQFi2Vh17vZoqYVewDSE99DNJCtZ7eqzfGTex-a0I1VxmklYABdeA7Z8sjLjlq7C_yvYzsT9fOUUtNOkRSv7gt8iKl3459cR0F7qSeZAOoNdASyEm1lo1qbp007okgZ6j7ZMw)
 
-Fiks-Arkiv vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
+Fiks Arkiv vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
 
 Fiks-Protokoll (Fiks-IO) er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan benyttes for å bygge prosesser på tvers av systemer og organisasjoner, for eksempel når et fagsystem skal arkivere et dokument i et arkivsystem eller spørre om informasjon som er lagret i et annet system. Dokumentasjon for hvordan du kommer i gang med Fiks Protokoll finnes [her](https://developers.fiks.ks.no/tjenester/fiksprotokoll/).
 
