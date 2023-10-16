@@ -99,7 +99,7 @@ Fiks Arkiv vil ha meldinger både for arkivering og spørring mot arkivet. For a
 
 ## Fiks Arkiv prinsipper
 
-Her vises prinsippet for meldingsutveksling mellom fagsystem og arkiv.
+Her vises prinsippet for meldingsutveksling mellom fagsystem og arkiv. Merk at tegningen er forenklet mtp sending og mottak av meldinger, da sending av melding vil gå via et Fiks IO http api, mens mottak av meldinger gjøres via AMQP på en kø. 
 
 ![](https://lucid.app/publicSegments/view/da22b28b-e77b-4086-9b1d-a76c2fc595b8/image.png)
 
