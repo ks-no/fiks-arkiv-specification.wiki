@@ -945,15 +945,17 @@ Foreslåtte verdier:
 - "Delegert møtesak"
 - "Referatsak" 
 - "Interpellasjon"
+- "Annet"
 
 Kodeliste eksempel:
 
 | kode | beskrivelse                  |
 |------|------------------------------|
 | PS   | Politisk sak                 |
-| SD   | Delegert møtesak             |
+| DS   | Delegert møtesak             |
 | RS   | Referatsak                   |
 | FO   | Forespørsel (interpellasjon) |
+| AN   | Annet                        |
 
 
 #### Kommentarer
