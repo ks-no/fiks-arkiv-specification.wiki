@@ -29,7 +29,7 @@ Nuget.org: https://www.nuget.org/packages/KS.Fiks.Arkiv.Models.V1
 Her er detaljert dokumentasjon for protokollen
 
 * ### [Meldingstyper](Meldingstyper)
-* ### [Dokumentasjon for xsd-skjema som brukes i meldingene](Skjema)
+* ### [Xsd-skjema](Skjema)
 * ### [Brukstilfeller for protokollen](Brukstilfeller)
 
 
