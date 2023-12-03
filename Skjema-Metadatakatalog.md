@@ -966,7 +966,7 @@ Noe avvik vil det være fra GI-standarden til Fiks-Arkiv standarden
 ### `slettingstype` 
 ###### M089
 #### Definisjon
-Navn på hvilket objekt som er slettet
+Navn på hvilken type objekt som er slettet
 
 #### Arkivenhet
 _arkivdel_, _dokumentbeskrivelse_
@@ -1544,11 +1544,11 @@ Obligatoriske verdier:
 
 Kodeliste eksempel:
 
-| kode | beskrivelse                          |
-|------|--------------------------------------|
-| F    | Fysisk medium                        |
-| E    | Elektronisk arkiv                    |
-| B    | Blandet fysisk og elektronisk arkiv" |
+| kode | beskrivelse                         |
+|------|-------------------------------------|
+| F    | Fysisk medium                       |
+| E    | Elektronisk arkiv                   |
+| B    | Blandet fysisk og elektronisk arkiv |
 
 #### Kommentarer
 Obligatorisk ved blanding av fysisk og elektronisk arkiv. Er hele arkivet enten fysisk eller elektronisk, er det tilstrekkelig med verdi på arkivnivå. Er en hel arkivdel enten fysisk eller elektronisk, er det tilstrekkelig å angi det på arkivdelnivå. Dersom underordnede arkivdeler inneholder både fysiske og elektroniske dokumenter, må informasjon om dette arves nedover i hierarkiet. Se også kommentar til M208 _referanseArkivdel_.
