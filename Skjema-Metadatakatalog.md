@@ -2163,7 +2163,6 @@ Kodeliste:
 | 6    | Unntatt etter offentlighetsloven § 6         |
 | 11   | Unntatt etter offentlighetsloven § 11        |
 | XX   | Midlertidig sperret                          |
-| XX   | Midlertidig sperret                          |
 
 #### Kommentarer
 
