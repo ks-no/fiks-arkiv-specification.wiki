@@ -786,15 +786,15 @@ Registreres automatisk av systemet eller manuelt
 Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være: 
 - "Merknad fra saksbehandler"
 - "Merknad fra leder"
-- "Merknad fra arkivansvarlig"
+- "Arkivmerknad"
 
 Kodeliste eksempel:
 
-| kode         | beskrivelse                |
-|--------------|----------------------------|
-| MS           | Merknad fra saksbehandler  |
-| ML           | Merknad fra leder          |
-| MA           | Merknad fra arkivansvarlig |
+| kode         | beskrivelse               |
+|--------------|---------------------------|
+| MS           | Merknad fra saksbehandler |
+| ML           | Merknad fra leder         |
+| MA           | Arkivmerknad              |
 
 
 #### Kommentarer
@@ -2072,6 +2072,7 @@ Kodeliste eksempel:
 | B    | Bevares         |
 | K    | Kasseres        |
 | G    | Vurderes senere |
+| U    | Utført          |
 
 #### Kommentarer
 
@@ -3329,11 +3330,12 @@ Kan ikke endres
 
 Kodeliste:
 
-| kode | beskrivelse                                   |
-|------|-----------------------------------------------|
-| P    | Produksjonsformat                             |
-| A    | Arkivformat                                   |
-| O    | Dokument hvor deler av innholdet er skjermet  |
+| kode | beskrivelse                                  |
+|------|----------------------------------------------|
+| P    | Produksjonsformat                            |
+| A    | Arkivformat                                  |
+| O    | Dokument hvor deler av innholdet er skjermet |
+| S    | Digitalt signert dokument                    |
 
 
 #### Kommentarer
