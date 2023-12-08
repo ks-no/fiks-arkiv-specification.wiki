@@ -2148,22 +2148,9 @@ Registreres manuelt ved valg fra liste, kan også registres automatisk
 [_kode_](#kode---fiks-arkiv-001)
 
 #### Betingelser
-Obligatorisk verdier er de som er av typen "Unntatt etter offentlighetsloven ...". Resten er valgfrie verdier
 
-Kodeliste:
+Det er ikke noen felles kodeliste for dette feltet.
 
-| kode | beskrivelse                                  |
-|------|----------------------------------------------|
-| B    | Begrenset etter sikkerhetsinstruksen         |
-| K    | Konfidensielt etter sikkerhetsinstruksen     |
-| H    | Hemmeling etter sikkerhetsinstruksen         |
-| F    | Fortrolig etter sikkerhetsinstruksen         |
-| SF   | Strengt fortrolig etter sikkerhetsinstruksen |
-| 5    | Unntatt etter offentlighetsloven § 5         |
-| 5a   | Unntatt etter offentlighetsloven § 5a        |
-| 6    | Unntatt etter offentlighetsloven § 6         |
-| 11   | Unntatt etter offentlighetsloven § 11        |
-| XX   | Midlertidig sperret                          |
 
 #### Kommentarer
 
@@ -2202,36 +2189,6 @@ Registreres manuelt ved valg fra liste eller annen funksjonalitet, kan også reg
 
 #### Betingelser
 
-Obligatoriske verdier:
-- "Skjerming klasseID"
-- "Skjerming tittel klasse"
-- "Skjerming tittel mappe - unntatt første linje" 
-- "Skjerming tittel mappe - utvalgte ord" 
-- "Skjerming navn part i sak"
-- "Skjerming tittel registrering - unntatt første linje" 
-- "Skjerming tittel registrering - utvalgte ord" 
-- "Skjerming navn avsender"
-- "Skjerming navn mottaker"
-- "Skjerming tittel dokumentbeskrivelse" 
-- "Skjerming merknadstekst"
-- "Midlertidig skjerming"
-
-Kodeliste:
-
-| kode | beskrivelse                                          |
-|------|------------------------------------------------------|
-| KID  | Skjerming klasseID                                   |
-| TKL  | Skjerming tittel klasse                              |
-| TM1  | Skjerming tittel mappe - unntatt første linje        |
-| TMO  | Skjerming tittel mappe - utvalgte ord                |
-| NPS  | Skjerming navn part i sak                            |
-| TR1  | Skjerming tittel registrering - unntatt første linje |
-| TRO  | Skjerming tittel registrering - utvalgte ord         |
-| NA   | Skjerming navn avsender                              |
-| NM   | Skjerming navn mottaker                              |
-| TD   | Skjerming tittel dokumentbeskrivelse                 |
-| MT   | Skjerming merknadstekst                              |
-| M    | Midlertidig skjerming                                |
 
 #### Kommentarer
 Skjerming av klasseID (arkivnøkkel, arkivkode) er f.eks. aktuelt når identifikasjonen er et fødselsnummer. Dersom utvalgte ord fra tittel skjermes, er metadataelementet M025 offentligTittel obligatorisk. Skjerming av navn på part i sak angis for saksmappe, skjerming av navn på avsender og mottaker angis for journalpost, skjerming av merknader angis for saksmappe og journalpost. Ved midlertidig skjerming skal alle metadata ovenfor skjermes, må bare brukes inntil skjermingsbehovet er vurdert.
@@ -3359,19 +3316,8 @@ Registreres automatisk når dokumentet arkiveres
 #### Betingelser
 Kan ikke endres
 
-Kodeliste:
-
-| kode      | beskrivelse              |
-|-----------|--------------------------|
-| RA-TEKST  | Ren tekst                |
-| RA-TIFF6  | TIFF versjon 6           |
-| RA-PDF    | PDF/A - ISO 19005-1:2005 |
-| RA-XML    | XML                      |
-| RA-JPEG   | JPEG                     |
-| RA-MPEG-2 | MPEG-2                   |
-| RA-MP3    | MP3                      |
-
 #### Kommentarer
+Det anbefales å ikke sette noen verdi på dette feltet og overlate til arkivet å sette dette korrekt
 
 ---
 ### `formatDetaljer`
