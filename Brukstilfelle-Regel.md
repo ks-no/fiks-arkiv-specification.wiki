@@ -6,7 +6,9 @@ For at arkivet skal kunne gjøre det vil jeg sende med informasjon om hvilket sy
 
 ## Regel og system i bruk
 
-De to feltene `system` og `regel` er verdier man kan sette i meldingen for å opprette i arkiv, med meldingstypen `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett`
+De to feltene `system` og `regel` er verdier man kan sette i meldingen for å opprette i arkiv, med meldingstypen `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett`.
+
+En regel hos et arkiv er laget for **ett** fagsystem og inneholder deres standardverdier.
 
 Utdrag fra xsd med `system` og `regel` under `arkivmelding`:
 ```xml
