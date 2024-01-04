@@ -9,7 +9,21 @@ Alle meldinger vil gå via Fiks-Protokoll.
 
 ## Meldingsutveksling
 
-### Alternativ 1 - Hent og opprett
+### Alternativ 1 - Opprett med saksmappe
+
+Man har ikke referanse til elevmappe i fagsystem.
+
+I dette tilfellet bruker man opprett-melding og legger alltid med saksmappen (elevmappen).
+ Saksmappen blir da opprettet hvis den ikke eksisterer og blir ignorert i arkivmeldingen hvis den eksisterer. 
+Journalposten blir lagt på den eksisterende eller nye saksmappen. 
+
+Kvitteringen vil vise om Saksmappe ble opprettet som en del av operasjonen eller ikke.
+Dette vises på feltet **opprettetEllerEksisterende** på **mappe** og **registrering** som sier enten _"Opprettet"_ eller _"Eksisterende"_. 
+
+![meldingsuveksling1](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/UseCases/Elevmappe/OpprettMedSaksmappe/meldingsutveksling.png)
+
+
+### Alternativ 2 - Hent og opprett
 
 Man har ikke referanse til elevmappe i fagsystem. 
 
@@ -17,7 +31,7 @@ I dette tilfellet bruker man hent-melding for å se om saksmappen (elevmappen) e
 
 ![meldingsuveksling1](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/UseCases/Elevmappe/HentMappeOgOpprett/meldingsutveksling.png)
 
-### Alternativ 2 - Søk og opprett
+### Alternativ 3 - Søk og opprett
 
 Man har ikke referanse til elevmappe i fagsystem.
 
@@ -27,11 +41,11 @@ Det kan være man kan også bruke søk med søkeresultat nøkler?
 ![meldingsuveksling2](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/UseCases/Elevmappe/SokOgOpprett/meldingsutveksling.png)
 
 
-### Alternativ 3 - Opprett
+### Alternativ 4 - Opprett med referanse i fagsystem
 
-Man **har** referanse til elevmappe i fagsystem.
+Man **har** referanse til korrekt elevmappe i fagsystem.
 
-I dette tilfellet trenger man ikke gjøre noe søk eller hent på mappe, da man allerede har korrekt referanse til elevmappen.
+I dette tilfellet trenger man ikke legge ved saksmappe, eller gjøre noe søk og hent av mappe, da man allerede har korrekt referanse til elevmappen.
 
 ![meldingsuveksling3](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/UseCases/Elevmappe/Opprett/meldingsutveksling.png)
 
