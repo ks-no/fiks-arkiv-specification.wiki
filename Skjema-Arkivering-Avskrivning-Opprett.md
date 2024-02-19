@@ -33,12 +33,18 @@ nyAvskrivning er topp-objektet for opprett avskrivning. Inneholder selve avskriv
 Inneholder objektet som er avskrivningen som skal opprettes. Se definisjonen for `avskrivning` lenger nede.
 
 
-### `mappeOppdateringer`
+### `referanseTilJournalpost`
 #### Definisjon
+Er av datatypen `referanseTilJournalpost`.
+Referer til journalposten som avskrivningen gjelder.
+
+### `korrespondansepartID`
+#### Definisjon
+Er av datatypen `korrespondansepartID`. Id til korrespondansepart.
 
 ---
 ## avskrivning
-En avskrivning
+Avskrivningen 
 
 **Arv:** Nei
 
@@ -47,3 +53,17 @@ En avskrivning
 ### `avskrivningsdato`
 #### Definisjon
 
+### `avskrevetAv`
+#### Definisjon
+
+### `avskrivningsmaate`
+#### Definisjon
+
+### `referanseAvskrivesAvJournalpost`
+#### Definisjon
+Hvis en journalposten som avskrives blir besvart av en annen, skal referanseAvskrivesAvJournalpost referere til den journalposten.
+
+
+### `referanseAvskriverJournalpost`
+#### Definisjon
+Hvis journalpost som avskrives besvarer en annen, skal referanseAvskriverJournalpost referere til den journalposten.
