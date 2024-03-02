@@ -59,7 +59,7 @@ Den personen som har foretatt avskrivningen.
 
 ### `avskrivningsmaate`
 #### Definisjon
-Type avskrivning. Ref. kodeliste. Typiske koder er BU for Brev ut (besvart med utgående brev), NN for Nytt notat (besvart med nytt internt notat) og TE/TO (tatt til etterretning/orientering). BU og NN må angi referanse til en eller flere journalposter. TE og TO har ingen referanse til andre journalposter.
+Type avskrivning. Ref. kodeliste [no.ks.fiks.arkiv.v1.kodelister.avskrivningsmaate](https://github.com/ks-no/fiks-arkiv-specification/tree/main/Schema/V1/kodelister/no.ks.fiks.arkiv.v1.kodelister.avskrivningsmaate). Typiske koder er BU for Brev ut (besvart med utgående brev), NN for Nytt notat (besvart med nytt internt notat) og TE/TO (tatt til etterretning/orientering). BU og NN må angi referanse til en eller flere journalposter. TE og TO har ingen referanse til andre journalposter.
 
 ### `referanseAvskrivesAvJournalpost`
 #### Definisjon
