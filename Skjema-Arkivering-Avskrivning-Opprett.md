@@ -14,7 +14,7 @@ Meldinger sendt med den meldingstypen skal være i henhold til dette skjema
 
 **Definisjon**
 
-Brukes når man skal opprette en avksrivning.
+Brukes når man skal opprette en avskrivning.
 
 ## Innhold
 
@@ -32,7 +32,6 @@ nyAvskrivning er topp-objektet for opprett avskrivning. Inneholder selve avskriv
 #### Definisjon
 Inneholder objektet som er avskrivningen som skal opprettes. Se definisjonen for `avskrivning` lenger nede.
 
-
 ### `referanseTilJournalpost`
 #### Definisjon
 Er av datatypen `referanseTilJournalpost`.
@@ -40,7 +39,7 @@ Referer til journalposten som avskrivningen gjelder.
 
 ### `korrespondansepartID`
 #### Definisjon
-Er av datatypen `korrespondansepartID`. Id til korrespondansepart.
+Er av datatypen `korrespondansepartID`. Id til korrespondansepart som har avskrevet.
 
 ---
 ## avskrivning
@@ -52,18 +51,20 @@ Avskrivningen
 
 ### `avskrivningsdato`
 #### Definisjon
+Datoen avskrivningen ble foretatt.
 
 ### `avskrevetAv`
 #### Definisjon
+Den personen som har foretatt avskrivningen.
 
 ### `avskrivningsmaate`
 #### Definisjon
+Type avskrivning. Ref. kodeliste. Typiske koder er BU for Brev ut (besvart med utgående brev), NN for Nytt notat (besvart med nytt internt notat) og TE/TO (tatt til etterretning/orientering). BU og NN må angi referanse til en eller flere journalposter. TE og TO har ingen referanse til andre journalposter.
 
 ### `referanseAvskrivesAvJournalpost`
 #### Definisjon
-Hvis en journalposten som avskrives blir besvart av en annen, skal referanseAvskrivesAvJournalpost referere til den journalposten.
-
+Hvis journalposten angitt i `referanseTilJournalpost` blir avskrevet (besvart) av en annen journalpost, skal `referanseAvskrivesAvJournalpost` referere til den journalposten.
 
 ### `referanseAvskriverJournalpost`
 #### Definisjon
-Hvis journalpost som avskrives besvarer en annen, skal referanseAvskriverJournalpost referere til den journalposten.
+Hvis journalposten angitt i `referanseTilJournalpost` avskriver (besvarer) en annen, skal `referanseAvskriverJournalpost` referere til den journalposten.
