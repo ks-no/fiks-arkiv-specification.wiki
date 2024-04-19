@@ -4,6 +4,8 @@ Som klientsystem ønsker jeg ikke å forholde meg til lokale oppsett hos det enk
 Jeg ønsker at arkivet kan holde styr på koder rundt arkivering, statuser, tilgangskontroll etc. 
 For at arkivet skal kunne gjøre det vil jeg sende med informasjon om hvilket system jeg er (`system`) og hva slags data jeg nå arkiverer (`regel`).
 
+Det er et krav at arkiv støtter `regel`. 
+
 ## Regel og system i bruk
 
 De to feltene `system` og `regel` er verdier man kan sette i meldingen for å opprette i arkiv, med meldingstypen `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett`.

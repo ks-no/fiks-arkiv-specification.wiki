@@ -1,7 +1,11 @@
 # Brukstilfeller
 
-Her finner du brukstilfeller for Fiks Arkiv protokollen med eksempler på f.eks. hvordan meldingsflyt kan gå mellom fagsystem og arkiv.
+Her finner du brukstilfeller for Fiks Arkiv protokollen.
+
+Brukstilfellene viser hvordan det er tenkt at protokollen skal fungere i diverse tilfeller og inneholder dermed noen krav til hvordan arkivet skal fungere.
+F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan det er tenkt at 'Regel' skal funger og viser også til at det er et krav at arkivet støtter dette.
 
 ## [Søknadssytem med søknadsfrist](Brukstilfelle-Søknadssystem-med-søknadsfrist)
 ## [Elevmappe](Brukstilfelle-Elevmappe)
 ## [Bruk av "Regel" ved arkivering](Brukstilfelle-Regel)
+## [Registrering med eksisterende eksternNoekkel](Brukstilfelle-Registrering-med-eksisterende-eksternNoekkel)

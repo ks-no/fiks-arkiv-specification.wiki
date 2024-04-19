@@ -18,8 +18,6 @@ Brukes når man skal opprette en avskrivning.
 
 ## Innhold
 
-
-
 ---
 ## nyAvskrivning
 nyAvskrivning er topp-objektet for opprett avskrivning. Inneholder selve avskrivningen som skal opprettes og identifikator/referanse til hvor den skal opprettes.
