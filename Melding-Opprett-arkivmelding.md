@@ -2,7 +2,7 @@
 Meldingstype: `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett`
 
 ## Formål 
-Opprette objekter i arkivet som mappe, saksmappe, journalpost, dokumentobjekt osv. 
+Opprette objekter i arkivet som mappe, saksmappe, journalpost, dokumentobjekt m/ dokumentfil (vedlegg) osv. 
 
 ## Skjema
 
