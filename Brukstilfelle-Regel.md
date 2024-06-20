@@ -4,6 +4,8 @@ Som klientsystem ønsker jeg ikke å forholde meg til lokale oppsett hos det enk
 Jeg ønsker at arkivet kan holde styr på koder rundt arkivering, statuser, tilgangskontroll etc. 
 For at arkivet skal kunne gjøre det vil jeg sende med informasjon om hvilket system jeg er (`system`) og hva slags data jeg nå arkiverer (`regel`).
 
+Arkivet vil bruke det som er definert i `regel` for det som ikke er definert for regelen. Altså vil det man sender inn med arkivmeldingen overstyre det som er definert i `regel`.
+
 Det er et krav at arkiv støtter `regel`. 
 
 ## Regel og system i bruk
