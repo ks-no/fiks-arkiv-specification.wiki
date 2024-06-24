@@ -8,4 +8,5 @@ F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan 
 ## [Søknadssytem med søknadsfrist](Brukstilfelle-Søknadssystem-med-søknadsfrist)
 ## [Elevmappe](Brukstilfelle-Elevmappe)
 ## [Bruk av "Regel" ved arkivering](Brukstilfelle-Regel)
+## [Bruk av klassifikasjon og klassifikasjonssystem ved arkivering](Brukstilfelle-Regel)
 ## [Registrering med eksisterende eksternNoekkel](Brukstilfelle-Registrering-med-eksisterende-eksternNoekkel)

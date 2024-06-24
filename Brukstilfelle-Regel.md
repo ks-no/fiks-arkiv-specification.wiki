@@ -12,7 +12,7 @@ Det er et krav at arkiv støtter `regel`.
 
 De to feltene `system` og `regel` er verdier man kan sette i meldingen for å opprette i arkiv, med meldingstypen `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett`.
 
-En regel hos et arkiv er laget for **ett** fagsystem og inneholder deres standardverdier.
+En regel hos et arkiv er laget for **ett** fagsystem og inneholder deres standardverdier. Feltet `system` identifiserer da fagsystemet og `regel` er da regelen som skal brukes hos arkivsystem.
 
 Utdrag fra xsd med `system` og `regel` under `arkivmelding`:
 ```xml
@@ -31,7 +31,7 @@ Utdrag fra xsd med `system` og `regel` under `arkivmelding`:
 
 ### System
 System er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. 
-System vil normalt være det samme som produktnavnet til klienten.
+System vil normalt være det samme som produktnavnet til klienten, eller fagsystemet om du vil. 
 
 ### Regel
 Regel er en entydig navngiving av et oppsett hos arkivet for et system. 
@@ -40,9 +40,13 @@ Saker/journalposter som skal håndteres likt bør ha samme verdi i regel slik at
 Bruk av regel gjør at en klient kan ha ett sett data ved arkiveringen uavhengig av hvilket arkiv det skal arkiveres til.
 Regel kan da styre tilgangskontroll, arkivering, saksbehandler og annet som vil være forskjellig fra arkiv til arkiv.
 
+#### Verdier fra arkivmelding overstyrer regel
+Hvis man angir en verdi til et atributt som også er angitt med en standard verdi i regel, så vil standardverdien overstyres.
+Altså vil det som kommer med i arkivmeldingen gjelde. 
+
 #### Attributter som kan angis 
 
-Regel skal kunne benyttes for å sette standardverdier for ikke angitte data . Følgende attributter i arkivmelding skal kunne angis:
+Regel skal kunne benyttes for å sette standardverdier for ikke angitte data. Følgende attributter i arkivmelding skal kunne angis:
 
 **Mappe**:
 * arkivdel
