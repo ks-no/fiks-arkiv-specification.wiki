@@ -1,4 +1,6 @@
-# Bruk av klassifikasjon ved arkivering
+# UTKAST: Bruk av klassifikasjon ved arkivering
+
+_Under arbeid_
 
 Som klientsystem ønsker jeg ikke å måtte forholde meg til og konfigurere for lokale oppsett hos det enkelte arkiv for klassifikasjon.
 Jeg ønsker at alle arkivleverandører og deres kunder kan motta `klassifikasjon` slik de er definert for klientsystem og mappe det til riktig klassifikasjonssystem hos kunden.
