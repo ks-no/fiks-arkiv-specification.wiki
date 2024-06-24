@@ -9,4 +9,5 @@ F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan 
 ## [Elevmappe](Brukstilfelle-Elevmappe)
 ## [Bruk av "Regel" ved arkivering](Brukstilfelle-Regel)
 ## [Bruk av klassifikasjon og klassifikasjonssystem ved arkivering](Brukstilfelle-Klassifikasjon)
+## [Bruk av "Skjerming" ved arkivering](Brukstilfelle-Skjerming)
 ## [Registrering med eksisterende eksternNoekkel](Brukstilfelle-Registrering-med-eksisterende-eksternNoekkel)
