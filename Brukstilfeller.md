@@ -11,3 +11,4 @@ F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan 
 ## [Bruk av klassifikasjon og klassifikasjonssystem ved arkivering](Brukstilfelle-Klassifikasjon)
 ## [Bruk av "Skjerming" ved arkivering](Brukstilfelle-Skjerming)
 ## [Registrering med eksisterende eksternNoekkel](Brukstilfelle-Registrering-med-eksisterende-eksternNoekkel)
+## [Saksmappe med journalpost (mappe med registrering)](Brukstilfelle-Saksmappe-med-journalpost)
