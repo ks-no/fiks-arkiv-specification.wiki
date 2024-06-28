@@ -48,38 +48,51 @@ Altså vil det som kommer med i arkivmeldingen gjelde.
 
 Regel skal kunne benyttes for å sette standardverdier for ikke angitte data. Følgende attributter i arkivmelding skal kunne angis:
 
-**Mappe**:
+##### Mappe
 * arkivdel
 * skjerming
 * gradering
 * klassifikasjon (se under)
 * mappetype
 
-**Saksmappe:**
+##### Saksmappe
+Saksmappe arver fra mappe og har dermed mange av de samme som mappe
+* arkivdel
+* skjerming
+* gradering
+* klassifikasjon (se under)
+* mappetype
 * administrativEnhet
 * saksansvarlig
 * journalenhet
 * saksstatus
 
-**Registrering:**
+##### Registrering
 * (arkivdel)
 * skjerming
 * gradering
 * korrespondansepart (se under)
 * klassifikasjon (se under)
 
-**Journalpost:**
+##### Journalpost
+Journalpost arver fra registrering og har dermed mange av de samme som registrering
+* (arkivdel)
+* skjerming
+* gradering
+* korrespondansepart (se under)
+* klassifikasjon (se under)
 * journalposttype
 * journalstatus
 * journalenhet
 
-**Dokumentbeskrivelse:**
+##### Dokumentbeskrivelse:
 * dokumentstatus
 * skjerming
 * gradering
 
 
-**Klassifikasjon har flere behov:**
+##### Klassifikasjon 
+Klassifikasjon har flere behov
 
 1. Primær klassifikasjon som alltid skal legges til uavhengig av hva som er angitt fra klienten.
 2. Sekundære klassifikasjoner som alltid skal legges til uavhengig av hva som er angitt fra klienten.
@@ -87,8 +100,11 @@ Regel skal kunne benyttes for å sette standardverdier for ikke angitte data. F�
    1. klassifikasjonsystemID
    2. erSkjermet
 
+Se mer om klassifikasjon og klassifikasjonsystemer i ["Brukstilfelle - Klassifikasjon"](Brukstilfelle-Klassifikasjon.md)
 
-**Korrespondansepart, angivelse av behandlingsansvarlig avsender/mottager der det ikke er angitt noen behandlingsansvarlig:**
+
+##### Korrespondansepart
+Korrespondansepart, angivelse av behandlingsansvarlig avsender/mottager der det ikke er angitt noen behandlingsansvarlig:
 * (korrespondanseparttype) (følger av type journalpost)
 * (erBehandlingsansvarlig) (alltid true)
 * administrativEnhet
