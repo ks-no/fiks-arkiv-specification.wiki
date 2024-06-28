@@ -2,39 +2,45 @@
 
 _Under arbeid_
 
-Som klientsystem ønsker jeg ikke å måtte forholde meg til og konfigurere for lokale oppsett hos det enkelte arkiv for klassifikasjon.
+Som klientsystem ønsker jeg ikke å måtte forholde meg til og levere forskjellige klassifikasjon verdier basert på lokale oppsett hos det enkelte arkiv for klassifikasjonssystemer.
 Jeg ønsker at alle arkivleverandører og deres kunder kan motta `klassifikasjon` slik de er definert for klientsystem og mappe det til riktig klassifikasjonssystem hos kunden.
-Mapping må avtales og testes mellom klientsystem og arkivleverandør/kunde. Arkivsystem kan vite hvilke mappinger som er aktuelle basert på klientsystemet identifiseres via `system` atributtet i arkivmelding.
+Mapping må avtales og testes mellom klientsystem og arkivleverandør/kunde i sammenheng med å definere `regel` for de forskjellige brukstilfellene. 
+Arkivsystem kan vite hvilke mappinger (regler) som er aktuelle basert på klientsystemet identifiseres via `system` og `regel` atributtet i arkivmelding sammen med `klassifikasjonssystemID`.
+Les mer om `regel` [her](Brukstilfelle-Regel.md). 
 
 ### Register for klientsystemenes definisjoner
-Vi oppretter et "register" hvor klientsystemene kan dokumentere hvordan de definerer sine klassifikasjoner. Dette kommer snart og vil bli lenket til her.
+Vi oppretter et "register" hvor klientsystemene kan dokumentere hvordan de definerer sine klassifikasjoner og regler man ønsker dette knyttet til.
+Registeret er et github repository hvor man kan gjøre endringer via pull-requests. KS vil da merge inn ved forespørsel.
+Registeret ligger i repositoriet **fiks-plan-specification-docs** som man finner [her](https://github.com/ks-no/fiks-plan-specification-docs).
 
 
-## Eksempel
+### Eksempel
 
-Eksempel for arkivering av `saksmappe` med 4 stk `klassifikasjon`:
+Eksempel for arkivering av `saksmappe` med 4 stk `klassifikasjon` knyttet til `system` "Klientsystem X" og `regel` med id "regel1":
+
 ```xml
-<system>Klientsystem Applikasjonsnavn</system>
+<system>Klientsystem X</system>
+<regel>regel1</regel>
 <antallFiler>0</antallFiler>
 <mappe xsi:type="saksmappe">
     <tittel>En saksmappe</tittel>
     <klassifikasjon>
-       <klassifikasjonssystemID>K1</klassifikasjonssystemID> <!-- En kort id --> 
+       <klassifikasjonssystemID>X1</klassifikasjonssystemID> <!-- En kort id --> 
        <klasseID>4.16</klasseID> <!-- Klientsystemleverandørens applikasjon -->
        <tittel>Systemnavn</tittel>
     </klassifikasjon>
     <klassifikasjon>
-       <klassifikasjonssystemID>K2</klassifikasjonssystemID> <!-- En kort id -->
+       <klassifikasjonssystemID>X2</klassifikasjonssystemID> <!-- En kort id -->
        <klasseID>4</klasseID> <!-- En type -->
        <tittel>Kartlegginger</tittel> 
     </klassifikasjon>
     <klassifikasjon>
-       <klassifikasjonssystemID>K3</klassifikasjonssystemID> <!-- En kort id -->
+       <klassifikasjonssystemID>X3</klassifikasjonssystemID> <!-- En kort id -->
        <klasseID>**Et orgnr**</klasseID> <!-- En skole identifisert med organisasjonsnummer -->
        <tittel>En test skole</tittel>
     </klassifikasjon>
     <klassifikasjon>
-       <klassifikasjonssystemID>K4</klassifikasjonssystemID> <!-- En kort id -->
+       <klassifikasjonssystemID>X4</klassifikasjonssystemID> <!-- En kort id -->
        <klasseID>**Et fødselsnummer**</klasseID> <!-- En person identifisert med fødselsnummer -->
        <tittel>John Testelev Doe</tittel>
     </klassifikasjon>
@@ -43,13 +49,30 @@ Eksempel for arkivering av `saksmappe` med 4 stk `klassifikasjon`:
 </mappe>
 ```
 
-### System
+### System, regel og klassifikasjonssystemID
 System er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. 
 System vil normalt være det samme som produktnavnet til klienten.
 
+Regel er identifikator for hvilken regel man ønsker at skal benyttes hos arkivsystem. 
+Regel vil fylle ut felter som klientsystemet ikke trenger å fylle ut selv og som alltid skal være likt. 
+Regel vil også da kunne se hvordan mapping skal gjøres mot klassifikasjonssystem hos kunden, basert på klassifikasjonssystemID.
+
+Klientsystem kan da ha forskjellige mappinger som skal gjøres med forskjellige klassifikasjonssystem hos kunden. 
+Mapping gjøres ved å se på `system` + `regel` + `klassifikasjonssystemID`. 
+
+#### Eksempel
+##### **Klientsystem X hos Kommune Y**
+System = "Klientsystem X"
+
+Regel = "regel1"
+
+klassifikasjonssystemID = X1, X2, X3 og X4
+
+Arkivet vet da basert på System og Regel hva de 4 forskjellige klassifikasjonssystemID-ene skal mappes til hos Kommune Y
+
 ### Klassifikasjon
 Rekkefølgen til klassifikasjon elementene er likegyldige og viser ikke til f.eks. primær og sekundær klassifikasjoner.
-Primær og sekunderklassifikasjoner er bestemt i avtalen mellom klientsystem og arkiv, og mappes riktig av arkivsystem.
+Primær og sekunderklassifikasjoner er bestemt i avtalen mellom klientsystem og arkiv for gitt `regel`, og mappes riktig av arkivsystem.
 
 #### KlassifikasjonssystemID
 Kan være et kort navn. Trenger ikke være full beskrivelse av hva de er. 
@@ -60,3 +83,5 @@ Identifiserer f.eks. organsiasjonen (K3, skolen i dette eksempelet), eller perso
 #### Tittel
 Første gang man sender inne en klassifikasjon med en klasseID som ikke eksisterer fra før, så kan arkivet opprette den med den `tittel` som kom med.
 For eksempel personnavn. Hvis man sender en påfølgende melding senere, hvor det følger med en navnendring for personen via `tittel`, vil ikke arkivet garantere at dette blir endret i arkivet for den `klasseID` det gjelder.
+
+
