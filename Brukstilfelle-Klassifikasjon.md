@@ -2,7 +2,7 @@
 
 _Under arbeid_
 
-Som klientsystem ønsker jeg ikke å måtte forholde meg til og levere forskjellige klassifikasjon verdier basert på lokale oppsett hos det enkelte arkiv for klassifikasjonssystemer.
+Som klientsystem ønsker jeg ikke å måtte ha forskjellige konfigurasjoner for klassifikasjon og klassifikasjonssystemer for hvert arkivsystem og kundeinstallasjon.
 Jeg ønsker at alle arkivleverandører og deres kunder kan motta `klassifikasjon` slik de er definert for klientsystem og mappe det til riktig klassifikasjonssystem hos kunden.
 Mapping må avtales og testes mellom klientsystem og arkivleverandør/kunde i sammenheng med å definere `regel` for de forskjellige brukstilfellene. 
 Arkivsystem kan vite hvilke mappinger (regler) som er aktuelle basert på klientsystemet identifiseres via `system` og `regel` atributtet i arkivmelding sammen med `klassifikasjonssystemID`.
@@ -84,5 +84,13 @@ Identifiserer f.eks. organsiasjonen (K3, skolen i dette eksempelet), eller perso
 #### Tittel
 Første gang man sender inne en klassifikasjon med en klasseID som ikke eksisterer fra før, så kan arkivet opprette den med den `tittel` som kom med.
 For eksempel personnavn. Hvis man sender en påfølgende melding senere, hvor det følger med en navnendring for personen via `tittel`, vil ikke arkivet garantere at dette blir endret i arkivet for den `klasseID` det gjelder.
+
+## Svakheter med denne løsningen
+Slik det er definert nå så kan det være et problem hvis klientsystemet har definert et kortnavn for `klassifikasjonssystemID` (X1 fra eksempelet), som man ønsker skal mappes om til korrekt klassifikasjonssystemID men som også faktisk eksisterer i arkivsystemet.
+Da kan arkivsystemet få et problem med å vite om det skal mappes om eller det er slik at klientsystemet ønsket å vise til det faktiske klassifikasjonssystemet som eksisterer hos arkivsystemet.
+
+Regel er definert slik at når man bruker regel for at arkivsystem skal sette standardverdier så skal klientsystem fremdeles kunne sette verdiene selv, og dermed overstyre det regel skulle sette som standardverdi.
+
+Se issue og kommentarer her: https://github.com/ks-no/fiks-arkiv-specification/issues/205
 
 
