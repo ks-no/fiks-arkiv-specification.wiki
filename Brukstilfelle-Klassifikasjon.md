@@ -49,26 +49,27 @@ Eksempel for arkivering av `saksmappe` med 4 stk `klassifikasjon` knyttet til `s
 </mappe>
 ```
 
-### System, regel og klassifikasjonssystemID
-System er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. 
+#### Forklaring til eksempel - system, regel og klassifikasjonssystemID
+`System` er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. 
 System vil normalt være det samme som produktnavnet til klienten.
 
-Regel er identifikator for hvilken regel man ønsker at skal benyttes hos arkivsystem. 
+`Regel` er identifikator for hvilken regel man ønsker at skal benyttes hos arkivsystem. 
 Regel vil fylle ut felter som klientsystemet ikke trenger å fylle ut selv og som alltid skal være likt. 
 Regel vil også da kunne se hvordan mapping skal gjøres mot klassifikasjonssystem hos kunden, basert på klassifikasjonssystemID.
+
+`KlassifikasjonssystemID` er en forkortet identifikator fra klientsystem som arkivsystem mapper til korrekt klassifikasjonssystem hos kunen.
 
 Klientsystem kan da ha forskjellige mappinger som skal gjøres med forskjellige klassifikasjonssystem hos kunden. 
 Mapping gjøres ved å se på `system` + `regel` + `klassifikasjonssystemID`. 
 
-#### Eksempel
-##### **Klientsystem X hos Kommune Y**
+##### Mapping fra eksempel
 System = "Klientsystem X"
 
 Regel = "regel1"
 
 klassifikasjonssystemID = X1, X2, X3 og X4
 
-Arkivet vet da basert på System og Regel hva de 4 forskjellige klassifikasjonssystemID-ene skal mappes til hos Kommune Y
+Arkivsystem vet da basert på `system` og `regel` hva de 4 forskjellige `klassifikasjonssystemID`-ene skal mappes til hos kunden samt hva som evt er primær- og sekundær klassifikasjoner.
 
 ### Klassifikasjon
 Rekkefølgen til klassifikasjon elementene er likegyldige og viser ikke til f.eks. primær og sekundær klassifikasjoner.
