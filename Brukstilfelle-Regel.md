@@ -14,7 +14,7 @@ De to feltene `system` og `regel` er verdier man kan sette i meldingen for å op
 
 En regel hos et arkiv er laget for **ett** fagsystem og inneholder deres standardverdier. Feltet `system` identifiserer da fagsystemet og `regel` er da regelen som skal brukes hos arkivsystem.
 
-Utdrag fra xsd med `system` og `regel` under `arkivmelding`:
+Utdrag fra **xsd** med `system` og `regel` under `arkivmelding`:
 ```xml
 <xs:complexType name="arkivmelding">
     <xs:sequence>
@@ -28,6 +28,29 @@ Utdrag fra xsd med `system` og `regel` under `arkivmelding`:
     </xs:sequence>
 </xs:complexType>
 ```
+
+Her er et eksempel på XML som ikke er fullstendig og gyldig, men viser eksempel på `system` + `regel`.
+Arkivsystemet vil da kunne finne ut hvilke verdier som skal settes til standardverdier basert på avsendende system `FagsystemX` og regel `FXRegel1`:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+              xmlns="https://ks-no.github.io/standarder/fiks-protokoll/fiks-arkiv/arkivmelding/opprett/v1">
+    <system>FagsystemX</system>
+    <regel>FXRegel1</regel>
+    <antallFiler>1</antallFiler>
+    <mappe xsi:type="saksmappe">
+        <tittel>Test av regel</tittel>
+        <!-- Ikke tatt med full XML i dette eksemplet --> 
+    </mappe>
+    <registrering xsi:type="journalpost">
+       <!-- Ikke tatt med full XML i dette eksemplet -->
+    </registrering>
+</arkivmelding>
+```
+
+
+
 
 ### System
 System er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. 
