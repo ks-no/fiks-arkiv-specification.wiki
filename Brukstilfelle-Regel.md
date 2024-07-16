@@ -72,6 +72,7 @@ Altså vil det som kommer med i arkivmeldingen gjelde.
 Regel skal kunne benyttes for å sette standardverdier for ikke angitte data. Følgende attributter i arkivmelding skal kunne angis:
 
 ##### Mappe
+* dokumentmedium
 * arkivdel
 * skjerming
 * gradering
@@ -79,7 +80,8 @@ Regel skal kunne benyttes for å sette standardverdier for ikke angitte data. F�
 * mappetype
 
 ##### Saksmappe
-Saksmappe arver fra mappe og har dermed mange av de samme som mappe
+Saksmappe arver fra mappe og har dermed mange av de samme attributtene som mappe
+* dokumentmedium
 * arkivdel
 * skjerming
 * gradering
@@ -94,37 +96,50 @@ Saksmappe arver fra mappe og har dermed mange av de samme som mappe
 * (arkivdel)
 * skjerming
 * gradering
+* dokumentmedium
 * korrespondansepart (se under)
 * klassifikasjon (se under)
 
 ##### Journalpost
-Journalpost arver fra registrering og har dermed mange av de samme som registrering
+Journalpost arver fra registrering og har dermed mange av de samme attributtene som registrering
 * (arkivdel)
 * skjerming
 * gradering
+* dokumentmedium
 * korrespondansepart (se under)
 * klassifikasjon (se under)
 * journalposttype
 * journalstatus
 * journalenhet
 
+##### Arkivnotat
+Arkivnotat arver fra registrering og har dermed mange av de samme attributtene som registrering
+* (arkivdel)
+* skjerming
+* gradering
+* dokumentmedium
+* korrespondansepart (se under)
+* klassifikasjon (se under)
+
 ##### Dokumentbeskrivelse:
+* (dokumenttype) 1)
 * dokumentstatus
 * skjerming
 * gradering
-
 
 ##### Klassifikasjon 
 Klassifikasjon har flere behov
 
 1. Primær klassifikasjon som alltid skal legges til uavhengig av hva som er angitt fra klienten.
 2. Sekundære klassifikasjoner som alltid skal legges til uavhengig av hva som er angitt fra klienten.
-3. Standardverdier for klassifikasjon der data mangler (begrenset til én klassifikasjon):
+3. Standardverdier for klassifikasjon der data mangler (i samme rekkefølge på klassifikasjoner som de mottatt fra klienten om merr enn én klassifikasjon):
    1. klassifikasjonsystemID
    2. erSkjermet
 
 Se mer om klassifikasjon og klassifikasjonsystemer i ["Brukstilfelle - Klassifikasjon"](Brukstilfelle-Klassifikasjon.md)
 
+##### Part
+* partRolle
 
 ##### Korrespondansepart
 Korrespondansepart, angivelse av behandlingsansvarlig avsender/mottager der det ikke er angitt noen behandlingsansvarlig:
@@ -134,6 +149,9 @@ Korrespondansepart, angivelse av behandlingsansvarlig avsender/mottager der det 
 * saksbehandler (gir også korrespondansepartNavn automatisk)
 * (erSkjermet) (vil vel alltid være false)
 * (erPersonnavn) (reelt sett alltid true, men brukes normalt ikke for interne)
+
+##### Objekter for møter
+Disse vil bli spesifisert sammen med spesifikasjonen av Fiks Politisk behandling.
 
 
 
