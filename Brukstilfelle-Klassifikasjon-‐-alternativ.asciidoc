@@ -21,8 +21,8 @@ Regeloppsettet kan stokke om rekkefølgen ved arkiveringen slik at bl.a. primær
 ### Matching
 1. Klassifikasjoner fra klienten der denne har angitt `klassifikasjonssystemID` kobles mot tilsvarende i `regel`. Dette muliggjør at `regel` definerer skjerming.
 2. Resterende, faste klassifikasjoner i `regel` legges til (`klassifikasjon` med angitt `klasseID`).
-3. Klassifikasjoner fra klienten der `klassifikasjonssystemID` mangler kobles mot første "ledige" i `regel`.
-4. Om første `klassifikasjon` ikke stemmer med det oppsettet for arkivdelen, stokkes klassifikasjonene om. `Regel` kan også angi en bestemt rekkefølge.
+3. Klassifikasjoner fra klienten der `klassifikasjonssystemID` mangler kobles mot første "ledige" (resterende etter 1 og 2) i `regel`.
+4. Om første `klassifikasjon` ikke stemmer med oppsettet for arkivdelen, stokkes klassifikasjonene om. `Regel` kan også angi en bestemt rekkefølge.
 
 ### Eksempel
 
