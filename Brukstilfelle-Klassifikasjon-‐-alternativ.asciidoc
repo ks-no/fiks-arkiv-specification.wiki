@@ -60,7 +60,7 @@ Regel vil fylle ut felter som klientsystemet ikke trenger å fylle ut selv og so
 
 `KlassifikasjonssystemID` er ikke angitt da dette varierer fra kunde til kunde.
 
-Klientsystem kan da ha forskjellige mappinger som skal gjøres med forskjellige klassifikasjonssystem hos kunden. 
+Klientsystem kan da ha forskjellige mappinger som skal gjøres med forskjellige klassifikasjonssystemer hos kunden. 
 Mapping gjøres ved å se på `system` + `regel` + rekkefølge i meldingen. 
 
 ### Klassifikasjon
