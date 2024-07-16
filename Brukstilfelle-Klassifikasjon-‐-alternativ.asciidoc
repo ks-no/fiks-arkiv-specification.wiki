@@ -70,17 +70,17 @@ Rekkefølgen til klassifikasjonselementene er i utgangspunktet likegyldig og vis
 Denne angir hva slags type klassifikasjon dette er, f.eks. arkivnøkkel, ansattnummer, organisasjonsnummer, eiendom. Koden varierer fra kunde til kunde. 
 
 #### KlasseID
-Identifiserer f.eks. organsiasjonen eller eiendommen. For klassifikasjonssystemer som har arkivnøkler, er dette selve arkivkoden. I K-kodesystemet kan dette f.eks. være 033 (Styrer, råd og utvalg) eller L42 .
+Identifiserer f.eks. organsiasjonen eller eiendommen. For klassifikasjonssystemer som har arkivnøkler, er dette selve arkivkoden. I K-kodesystemet kan dette f.eks. være 033 (Styrer, råd og utvalg) eller L42 (Byggesøknad).
 
 #### Tittel
-Første gang man sender inne en klassifikasjon med en `klasseID` som ikke eksisterer fra før, så kan arkivet opprette den med den `tittel` som kom med.
-For eksempel personnavn. Hvis man sender en påfølgende melding senere, hvor det følger med en navnendring for personen via `tittel`, vil ikke arkivet garantere at dette blir endret i arkivet for den `klasseID` det gjelder.
+Første gang man sender inn en klassifikasjon med en `klasseID` som ikke eksisterer fra før kan arkivet opprette den med den `tittel` som var angitt,
+for eksempel navn på person. Hvis man sender en påfølgende melding senere, hvor det følger med en navnendring for personen via `tittel`, vil ikke arkivet garantere at dette blir endret i arkivet for den `klasseID` det gjelder.
 
 #### erSkjermet
 Denne vil ofte være satt på klassifikasjoner som identifiserer personer. Dette kan gjøres via `regel`.
 
 ### Etter håndtering via regel
-Hvis regel har satt at primær klassifikasjon skal være K-koden A29 Grunnskole - Annet kan resultatet bli som følger for `klassering`:
+Hvis regel har sagt at primær klassifikasjon skal være K-koden A29 Grunnskole - Annet kan resultatet bli som følger for `klassering`:
 
 ```xml
 <klassifikasjon>
@@ -102,6 +102,8 @@ Hvis regel har satt at primær klassifikasjon skal være K-koden A29 Grunnskole 
    <erSkjermet>true</erSkjermet>
 </klassifikasjon>
 ```
+
+Her har KKODE blitt satt som første (primære) klassifikasjon, mens ORG og ELEV har beholdt sin innbyrdes rekkefølge. Også rekkefølgen på disse vil kunne konfigureres via `regel`, men det er ikke noe krav om at dette må være mulig.
 
 Se issue og kommentarer her: https://github.com/ks-no/fiks-arkiv-specification/issues/205
 
