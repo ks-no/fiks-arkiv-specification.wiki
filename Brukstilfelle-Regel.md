@@ -122,10 +122,12 @@ Arkivnotat arver fra registrering og har dermed mange av de samme attributtene s
 * klassifikasjon (se under)
 
 ##### Dokumentbeskrivelse:
-* (dokumenttype) 1)
+* (dokumenttype) (se merknad)
 * dokumentstatus
 * skjerming
 * gradering
+
+Dokumenttype vil kunne settes uten bruk av regel ved at første dokumentbeskrivelse i et sett er hoveddokument og resterende vedlegg.
 
 ##### Klassifikasjon 
 Klassifikasjon har flere behov
