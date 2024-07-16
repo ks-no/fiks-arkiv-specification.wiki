@@ -20,9 +20,9 @@ Regeloppsettet kan stokke om rekkefølgen ved arkiveringen slik at bl.a. primær
 
 ### Matching
 1. Klassifikasjoner fra klienten der denne har angitt `klassifikasjonssystemID` kobles mot tilsvarende i `regel`. Dette muliggjør at `regel` definerer skjerming.
-2. Klassifikasjoner fra klienten der `klassifikasjonssystemID` mangler kobles mot første "ledige" i `regel`.
-3. Resterende klassifikasjoner i regel legges til.
-4. Om første klassifikasjon ikke stemmer med det settet man da sitter med, stokkes klassifikasjonene om. Regel kan også angi en bestemt rekkefølge.
+2. Resterende, faste klassifikasjoner i `regel` legges til (`klassifikasjon` med angitt `klasseID`).
+3. Klassifikasjoner fra klienten der `klassifikasjonssystemID` mangler kobles mot første "ledige" i `regel`.
+4. Om første `klassifikasjon` ikke stemmer med det oppsettet for arkivdelen, stokkes klassifikasjonene om. `Regel` kan også angi en bestemt rekkefølge.
 
 ### Eksempel
 
@@ -36,13 +36,13 @@ Eksempel for arkivering av `saksmappe` med 2 stk objekttype `klassifikasjon` kny
     <tittel>En saksmappe</tittel>
     <klassifikasjon>
        <klassifikasjonssystemID></klassifikasjonssystemID>
-       <klasseID>**Et orgnr**</klasseID> <!-- En skole identifisert med organisasjonsnummer -->
-       <tittel>**Navn på organisasjonen**</tittel>
+       <klasseID>123456789</klasseID> <!-- Organisasjonsnummeret til Toppen barneskole -->
+       <tittel>Toppen barneskole</tittel>
     </klassifikasjon>
     <klassifikasjon>
        <klassifikasjonssystemID></klassifikasjonssystemID>
-       <klasseID>**Et fødselsnummer**</klasseID> <!-- En person identifisert med fødselsnummer -->
-       <tittel>**Navn på personen**</tittel>
+       <klasseID>01010012345</klasseID> <!-- Fødselsnummeret til Ola Nordmann -->
+       <tittel>Ola Nordmann</tittel>
     </klassifikasjon>
     ...
 
