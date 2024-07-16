@@ -9,7 +9,7 @@ Arkivsystem kan vite hvilke mappinger (regler) som er aktuelle basert på klient
 Les mer om `regel` [her](Brukstilfelle-Regel.md).
 
 ### Klassifikasjon i arkivmeldingen
-Klienten kan legge ved et vilkårlig antall av objektet `klassifikasjon`. Rekkefølgen er signifikant vs. oppsett i `regel`. D.v.s. at innenfor en `regel` vil det være et fast antall `klassifikasjon` med en fast rekkefølge.
+Klienten kan legge ved et vilkårlig antall av objektet `klassifikasjon`. Rekkefølgen er signifikant vs. oppsett i `regel`. D.v.s. at innenfor en `regel` vil det være et fast antall `klassifikasjon` med en fast rekkefølge. Men rekkefølgen kan gjøres om av arkivsystemet ut fra oppsett. D.v.s. at et klientsystem ikke kan forutsette en bestemt rekkefølge.
 
 Ingen, en eller flere av klassifikasjonene kan angis uten `klassifikasjonssystemID`.
 
