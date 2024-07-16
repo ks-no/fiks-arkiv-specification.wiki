@@ -64,7 +64,7 @@ Klientsystem kan da ha forskjellige mappinger som skal gjøres med forskjellige 
 Mapping gjøres ved å se på `system` + `regel` + rekkefølge i meldingen. 
 
 ### Klassifikasjon
-Rekkefølgen til klassifikasjonselementene er likegyldig og viser ikke til f.eks. primær og sekundær klassifikasjoner. Arkivet vil selv sørge for at den klassifikasjonen som kan være primær klassifikasjon plukkes som denne. Men rekkefølgen fra klienten må være spesifisert for en gitt `regel` hvis regelen skal fylle ut manglende data.
+Rekkefølgen til klassifikasjonselementene er i utgangspunktet likegyldig og viser ikke til f.eks. primær og sekundær klassifikasjon. Arkivet vil selv sørge for at den klassifikasjonen som kan være primær klassifikasjon plukkes som dette. Men rekkefølgen fra klienten må følge rekkefølgen i oppsettet av `regel` hvis regelen skal fylle ut manglende data i elementene. Dette er nærmere beskrevet under.
 
 #### KlassifikasjonssystemID
 Denne angir hva slags type klassifikasjon dette er, f.eks. arkivnøkkel, ansattnummer, organisasjonsnummer, eiendom. Koden varierer fra kunde til kunde. 
