@@ -43,6 +43,8 @@ Her er de andre feltene tatt bort i eksemplet hentet fra xsd-skjema:
 
 Dette eksemplet på en arkivmelding.xml er hentet fra [validatoren](https://forvaltning.fiks.test.ks.no/fiks-validator/NewTestSession) og testcase **"Ny Mappe med Journalpost - Normalsituasjon 1 - Nytt internt notat"**.
 
+**Merk at eksempelet bruker verdier i kodefelt, på saksbehandlere m.m. som ikke vil finnes i et reelt arkiv! Eksempelet bør ses på som et grunnlag for data som kan settes.**
+
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"
