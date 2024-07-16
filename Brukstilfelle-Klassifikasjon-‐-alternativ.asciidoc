@@ -13,6 +13,7 @@ Klienten kan legge ved et vilkårlig antall av objektet `klassifikasjon`. Rekkef
 
 Klassifikasjonene kan angis med eller uten `klassifikasjonssystemID`.
 
+
 ### Klassifikasjon i regel
 Klassifikasjonene i `regel` skal matche klassifikasjonene angitt fra fagsystemet, men kan angi flere klassifikasjoner enn de angitt av fagsystemet. Dette er aktuelt der fagsystemet angir en objekttype klassifikasjon (f.eks. matrikkelnummer eller fødselsnummer), mens arkivet i tillegg skal ha en fast klassifikasjon angitt i arkivnøkkelen.
 
@@ -25,7 +26,6 @@ Regeloppsettet kan stokke om rekkefølgen ved arkiveringen slik at bl.a. primær
 4. Om første `klassifikasjon` ikke stemmer med oppsettet for arkivdelen, stokkes klassifikasjonene om. `Regel` kan også angi en bestemt rekkefølge.
 
 ### Eksempel
-
 Eksempel for arkivering av `saksmappe` med 2 stk objekttype `klassifikasjon` knyttet til `system` "Klientsystem X" og `regel` med id "regel1":
 
 ```xml
@@ -64,8 +64,7 @@ Klientsystem kan da ha forskjellige mappinger som skal gjøres med forskjellige 
 Mapping gjøres ved å se på `system` + `regel` + rekkefølge i meldingen. 
 
 ### Klassifikasjon
-Rekkefølgen til klassifikasjon elementene er likegyldige og viser ikke til f.eks. primær og sekundær klassifikasjoner.
-Primær og sekunderklassifikasjoner er bestemt i avtalen mellom klientsystem og arkiv for gitt `regel`, og mappes riktig av arkivsystem. Men rekkefølgen fra klienten må være spesifisert for en gitt `regel`.
+Rekkefølgen til klassifikasjonselementene er likegyldige og viser ikke til f.eks. primær og sekundær klassifikasjoner. Arkivet vil selv sørge for at den klassifikasjonen som kan være primær klassifikasjon plukkes som denne. Men rekkefølgen fra klienten må være spesifisert for en gitt `regel` hvis regelen skal fylle ut manglende data.
 
 #### KlassifikasjonssystemID
 Denne angir hva slags type klassifikasjon dette er, f.eks. arkivnøkkel, ansattnummer, organisasjonsnummer, eiendom. Koden varierer fra kunde til kunde. 
