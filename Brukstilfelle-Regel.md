@@ -124,9 +124,10 @@ Arkivnotat arver fra registrering og har dermed mange av de samme attributtene s
 ##### Dokumentbeskrivelse:
 * dokumenttype
 * dokumentstatus
+* dokumentmedium
+* (tilknyttetRegistreringSom) (se merknad)
 * skjerming
 * gradering
-* (tilknyttetRegistreringSom) (se merknad)
 
 TilknyttetRegistreringSom vil kunne settes uten bruk av regel ved at første dokumentbeskrivelse i et sett er hoveddokument og resterende vedlegg.
 
