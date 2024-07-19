@@ -129,7 +129,7 @@ Arkivnotat arver fra registrering og har dermed mange av de samme attributtene s
 * skjerming
 * gradering
 
-TilknyttetRegistreringSom vil kunne settes uten bruk av regel ved at første dokumentbeskrivelse i et sett er hoveddokument og resterende vedlegg.
+TilknyttetRegistreringSom vil kunne settes uten bruk av regel ved at første dokumentbeskrivelse i et sett er hoveddokument og resterende vedlegg. Alternativt kan man angi to sett, ett for første dokumentbeskrivelse (første eller den med dokumentnummer 1) og ett for de øvrige (antall vedlegg vil normalt variere hvilket gjør det umulig å lage individuelle regelsett pr. dokumentbeskrivelse).
 
 ##### Klassifikasjon 
 Klassifikasjon har flere behov
