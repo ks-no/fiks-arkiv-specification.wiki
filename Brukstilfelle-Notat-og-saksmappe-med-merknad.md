@@ -1,4 +1,4 @@
-# UTKAST: Notat på en saksmappe ved hjelp av merknad
+# Notat på en saksmappe ved hjelp av merknad
 
 _Under arbeid_
 
