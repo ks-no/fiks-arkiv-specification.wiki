@@ -12,3 +12,5 @@ F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan 
 ## [Bruk av "Skjerming" ved arkivering](Brukstilfelle-Skjerming)
 ## [Registrering med eksisterende eksternNoekkel](Brukstilfelle-Registrering-med-eksisterende-eksternNoekkel)
 ## [Saksmappe med journalpost (mappe med registrering)](Brukstilfelle-Saksmappe-med-journalpost)
+## [Notat og saksmappe med merknad](Brukstilfelle-Notat-og-saksmappe-med-merknad)
+## [Hvordan finne ut hvilket dokumentobjekt som er aktivt](Brukstilfelle-Hvordan-finne-ut-hvilket–dokumentobjekt-som-er–aktivt)
