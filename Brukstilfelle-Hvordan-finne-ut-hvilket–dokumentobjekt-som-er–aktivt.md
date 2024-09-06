@@ -26,7 +26,7 @@ Et alternativ til å angi aktivt dokumentobjekt er å ha et tydelig brukstilfell
 ## Retningslinjer
 
 Når en klient henter dokumenter fra et arkiv, så kan det komme mange dokumentobjekter tilbake i resultatet. Hvilket er da aktivt når det ikke er markert?
-Vi bør beskrive dette ut i fra use-cases. Aktiv ser man ut i fra behov, altså den som henter fra arkiv. Rekkefølge er ikke betydningsfullt for aktiv.
+Vi må da på dette ut i fra use-cases. Aktiv ser man ut i fra behov, altså den som henter fra arkiv. Rekkefølgen dokumentobjektene returneres er ikke betydningsfullt for aktiv.
 Det blir opp til klienten å finne riktig dokument ut i fra use-case.
 
 ### Use-cases
