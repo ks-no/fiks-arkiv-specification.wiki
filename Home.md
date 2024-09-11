@@ -26,14 +26,16 @@ Nuget.org: https://www.nuget.org/packages/KS.Fiks.Arkiv.Models.V1
 
 ## Dokumentasjon
 
-Her er detaljert dokumentasjon for protokollen
+### Fiks Arkiv
 
+* ### [Brukstilfeller for protokollen](Brukstilfeller)
 * ### [Meldingstyper](Meldingstyper)
 * ### [Xsd-skjema](Skjema)
-* ### [Brukstilfeller for protokollen](Brukstilfeller)
 
 
-For mer dokumentasjon om Fiks Arkiv i sammenheng med Fiks-Protokoll og mer implementasjonsdetaljer anbefaler vi også å se på sidene for Fiks Arkiv protokollen og Fiks-Protokoll på developers.fiks.ks.no.
+### Fiks platformen
+
+For mer dokumentasjon om Fiks Arkiv i sammenheng med Fiks-Protokoll og mer implementasjonsdetaljer anbefaler vi også å se på sidene for Fiks Arkiv protokollen og Fiks-Protokoll på [developers.fiks.ks.no](https://developers.fiks.ks.no)
 Der finner man også flere lenker til Github prosjekter som kan være relevante.
 
 * ### [Fiks Protokoll (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/)
@@ -42,7 +44,6 @@ Der finner man også flere lenker til Github prosjekter som kan være relevante.
 ## Andre kilder til dokumentasjon
 
 Hos arkivverket finner man også nyttige ressurser som dokumenterer f.eks. Noark standarden og forklaring på ord og begreper.
-
 
 - ### [Ord og begreper](https://www.arkivverket.no/forvaltning-og-utvikling/ord-og-begreper)
 - ### [Søk på informasjon om elementer](http://arkivverket.metakat.no/)
