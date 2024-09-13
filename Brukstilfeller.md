@@ -14,3 +14,4 @@ F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan 
 ## [Saksmappe med journalpost (mappe med registrering)](Brukstilfelle-Saksmappe-med-journalpost)
 ## [Notat og saksmappe med merknad](Brukstilfelle-Notat-og-saksmappe-med-merknad)
 ## [Hvordan finne ut hvilket dokumentobjekt som er aktivt](Brukstilfelle-Hvordan-finne-ut-hvilket–dokumentobjekt-som-er–aktivt)
+## [Endring fra arkiv tilbake til fagsystem - "synkronisering"](Brukstilfelle-Endring-fra-arkiv-tilbake-til-fagsystem)
