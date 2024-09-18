@@ -1,6 +1,4 @@
-# UTKAST: Bruk av skjerming ved arkivering
-
-_Under arbeid_
+# Bruk av skjerming ved arkivering
 
 Som klientsystem trenger jeg å være trygg på at skjerming blir korrekt, helst uten å måtte konfigurere for lokale oppsett hos det enkelte arkiv for skjerming, og måtte sette atributtene korrekt selv.
 

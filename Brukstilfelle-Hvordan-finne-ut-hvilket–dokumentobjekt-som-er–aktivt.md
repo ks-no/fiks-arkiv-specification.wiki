@@ -1,6 +1,5 @@
-# Hvordan finne ut hvilket dokumentobjekt somer aktivt
+# Hvordan finne ut hvilket dokumentobjekt som er aktivt
 
-_Under arbeid_
 
 ## Problemstilling
 

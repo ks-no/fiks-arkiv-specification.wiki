@@ -1,7 +1,5 @@
 # Søknadssystem med søknadsfrist
 
-*Dette er et foreløpig utkast*
-
 Kommunikasjon mellom søknadssystem og arkiv vha Fiks Arkiv protokollen.
 
 Merk at Fiks-Protokoll/Fiks-IO er utelatt i modellen for å forenkle den. Den er meldingssystem som ligger mellom søknadssystem og arkivsystem.

@@ -1,6 +1,5 @@
 # Elevmappe
 
-*Dette er et foreløpig utkast*
 
 Kommunikasjon mellom fagysystem og arkiv vha Fiks Arkiv protokollen.
 

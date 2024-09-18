@@ -1,7 +1,5 @@
 # Notat på en saksmappe ved hjelp av merknad
 
-_Under arbeid_
-
 Som klientsystem trenger jeg å kunne lagre et notat som "fritekst" på en saksmappe, uten at det må være et dokument.
 Analogien kan være gule lapper på en fysisk saksmappe.
 
