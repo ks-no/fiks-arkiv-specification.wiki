@@ -18,9 +18,9 @@ Klassifikasjonene i `regel` skal matche klassifikasjonene angitt fra fagsystemet
 Regeloppsettet kan stokke om rekkefølgen ved arkiveringen slik at bl.a. primær klassifikasjon blir i henhold til oppsettet angitt for arkivdelen (se matching under).
 
 ### Matching
-1. Klassifikasjoner fra klienten der denne har angitt `klassifikasjonssystemID` kobles mot tilsvarende i `regel`. Dette muliggjør at `regel` definerer skjerming.
-2. Resterende, faste klassifikasjoner i `regel` legges til (`klassifikasjon` med angitt `klasseID`).
-3. Klassifikasjoner fra klienten der `klassifikasjonssystemID` mangler kobles mot første "ledige" (resterende etter 1 og 2) i `regel`.
+1. Klassifikasjoner fra klienten der denne har angitt `klassifikasjonssystemID` kobles mot tilsvarende i `regel` om det finnes en med samme `klassifikasjonssystemID` der. Dette muliggjør at `regel` definerer skjerming.
+2. Resterende, faste klassifikasjoner i `regel` legges til (`klassifikasjon` med angitt `klassifikasjonssystemID` og `klasseID`). Dette muliggjør at `regel` har standard klassifikasjoner, typisk ut fra arkivnøkkel.
+3. Klassifikasjoner fra klienten der `klassifikasjonssystemID` mangler kobles mot første "ledige" (resterende etter 1 og 2) i `regel`. Oppsettet i `regel` for disse vil være med `klassifikasjonssystemID`, men uten `klasseID`. Dette muliggjør at klienten ikke trenger å vite hvilke verdier som benyttes for `klassifikasjonssystemID` i arkivsystemet. `regel` kan også definere skjerming.
 4. Om første `klassifikasjon` ikke stemmer med oppsettet for arkivdelen, stokkes klassifikasjonene om. `Regel` kan også angi en bestemt rekkefølge.
 
 ### Eksempel
@@ -56,10 +56,10 @@ System vil normalt være det samme som produktnavnet til klienten.
 `Regel` er identifikator for hvilken regel man ønsker skal benyttes av arkivsystemet. 
 Regel vil fylle ut felter som klientsystemet ikke trenger å fylle ut selv og som skal være likt for alle mapper/registreringer laget med samme regel. 
 
-`KlassifikasjonssystemID` er ikke angitt da dette varierer fra kunde til kunde.
+`KlassifikasjonssystemID` er ikke angitt da dette varierer fra kunde til kunde. Det er heller ikke angitt skjerming, noe som kan være aktuelt for fødselsnummeret.
 
 Klientsystem kan da ha forskjellige mappinger som skal gjøres med forskjellige klassifikasjonssystemer hos kunden. 
-Mapping gjøres ved å se på `system` + `regel` + rekkefølge i meldingen. 
+Mapping gjøres ved å se på `system` + `regel` + rekkefølge i meldingen.
 
 ### Klassifikasjon
 Rekkefølgen til klassifikasjonselementene er i utgangspunktet likegyldig og viser ikke til f.eks. primær og sekundær klassifikasjon. Arkivet vil selv sørge for at den klassifikasjonen som kan være primær klassifikasjon plukkes som dette. Men rekkefølgen fra klienten må følge rekkefølgen i oppsettet av `regel` hvis regelen skal fylle ut manglende data i elementene. Dette er nærmere beskrevet under.
