@@ -49,17 +49,17 @@ Eksempel for arkivering av `saksmappe` med 2 stk objekttype `klassifikasjon` kny
 
 Regeloppsettet vil kunne legge til ekstra klassifikasjoner i tillegg til utfylling av manglende verdier.
 
-#### Forklaring til eksempel - system, regel og klassifikasjonssystemID
-`System` er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. 
+#### Forklaring til eksempelet over - system, regel og klassifikasjonssystemID
+`System` er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. Feltet er obligatorisk.
 System vil normalt være det samme som produktnavnet til klienten.
 
-`Regel` er identifikator for hvilken regel man ønsker skal benyttes av arkivsystemet. 
-Regel vil fylle ut felter som klientsystemet ikke trenger å fylle ut selv og som skal være likt for alle mapper/registreringer laget med samme regel. 
+`Regel` er identifikator for hvilken regel man ønsker skal benyttes av arkivsystemet. Regel er valgfri.
+Regel, om angitt, vil sørge for å fylle ut felter som klientsystemet ikke trenger å fylle ut selv og som skal være likt for alle mapper/registreringer laget med samme regel. 
 
-`KlassifikasjonssystemID` er ikke angitt da dette varierer fra kunde til kunde. Det er heller ikke angitt skjerming, noe som kan være aktuelt for fødselsnummeret.
+`KlassifikasjonssystemID` er ikke angitt i eksempelet da dette varierer fra kunde til kunde. Det er heller ikke angitt skjerming, noe som kan være aktuelt for fødselsnummeret. `Regel` fyller da inn disse dataene.
 
 Klientsystem kan da ha forskjellige mappinger som skal gjøres med forskjellige klassifikasjonssystemer hos kunden. 
-Mapping gjøres ved å se på `system` + `regel` + rekkefølge i meldingen.
+Mapping kan gjøres ved å se på `system` + `regel` + rekkefølge i meldingen.
 
 ### Klassifikasjon
 Rekkefølgen til klassifikasjonselementene er i utgangspunktet likegyldig og viser ikke til f.eks. primær og sekundær klassifikasjon. Arkivet vil selv sørge for at den klassifikasjonen som kan være primær klassifikasjon plukkes som dette. Men rekkefølgen fra klienten må følge rekkefølgen i oppsettet av `regel` hvis regelen skal fylle ut manglende data i elementene. Dette er nærmere beskrevet under.
