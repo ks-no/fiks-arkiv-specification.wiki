@@ -15,3 +15,4 @@ F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan 
 ## [Notat og saksmappe med merknad](Brukstilfelle-Notat-og-saksmappe-med-merknad)
 ## [Hvordan finne ut hvilket dokumentobjekt som er aktivt](Brukstilfelle-Hvordan-finne-ut-hvilket–dokumentobjekt-som-er–aktivt)
 ## [Endring fra arkiv tilbake til fagsystem - "synkronisering"](Brukstilfelle-Endring-fra-arkiv-tilbake-til-fagsystem)
+## [Delt data mellom klientsystemer](Brukstilfelle-Delt-data-mellom-klientsystemer)
