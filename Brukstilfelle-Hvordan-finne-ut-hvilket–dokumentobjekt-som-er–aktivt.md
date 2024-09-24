@@ -16,7 +16,7 @@ Noark 5 ble laget som avleveringsmodell der kun "aktiv" (egentlig arkivversjon) 
 
 For brukere med full tilgang vil det normalt være siste versjon (høyeste versjonsnummer) som er den aktive og da variant A om denne finnes, ellers variant P.
 
-For brukere med begrenset tilgang til det være siste versjon med variant O om denne finnes, ellers ingen.
+For brukere med begrenset tilgang og der dokumentet er unntatt offentlighet, vil det være siste versjon med variant O om denne finnes, ellers ingen.
 
 Et alternativ til å angi aktivt dokumentobjekt er å ha et tydelig brukstilfelle med anbefalinger.
 
