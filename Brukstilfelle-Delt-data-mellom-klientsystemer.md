@@ -20,3 +20,5 @@ F.eks. et journalsystem og et fagsystem arkivererer og henter samme data fra sam
 ### Tilgangskontroll i arkivsystemet
 Arkivsystemet må se på innkommende melding hvem som er avsender og kunne se hvilke tilganger konto har.
 
+### Bruk av hverandres data
+Det er ingen synkronisering fra den ene klienten til den andre. Har de behov for data den andre klienten har lagt inn eller oppdatert må de utføre søk for å finne dataene.
