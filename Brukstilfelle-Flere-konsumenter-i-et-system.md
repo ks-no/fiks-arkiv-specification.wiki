@@ -6,7 +6,7 @@ En enkelt klient som mottar meldinger "prefetcher" et sett med meldinger ut i fr
 Meldinger som kommer inn på køen kan være avhengige av hverandre.
 For eksempel en melding er for å opprette et objekt, og en annen for å lagre noe på det objektet.
 
-![diagram](https://github.com/ks-no/fiks-arkiv-specification/blob/a7fe50824e55344d6c6702b03a57e0164e7b28da/Dokumentasjon/V1/UseCases/FlereKonsumenter/usecase1.png?raw=true)
+![diagram](https://github.com/ks-no/fiks-arkiv-specification/blob/c99607cf40da7441fea528c2210d35af7a59a85d/Dokumentasjon/V1/UseCases/FlereKonsumenter/usecase1.png?raw=true)
 
 
 ### Utfordring
