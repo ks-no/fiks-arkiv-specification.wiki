@@ -51,6 +51,13 @@ I dette tilfellet trenger man ikke legge ved saksmappe, eller gjøre noe søk og
 
 
 
-## Meldingsdetaljer
+## Bruk av Regel
+
+Som klient/fagsystem kan man slippe å sette verdier som er lik hver gang man skal arkivere i arkivet.
+
+Les mer om bruk av standardverdier ved hjelp av [Regel her](https://github.com/ks-no/fiks-arkiv-specification/wiki/Brukstilfelle-Regel) 
+
+## Klassifikasjon
+Les mer og eksempel for "elevmappe" i brukstilfelle for ["Klassifkasjon"](https://github.com/ks-no/fiks-arkiv-specification/wiki/Brukstilfelle-Klassifikasjon#eksempel-1--elevmappe)
 
 
