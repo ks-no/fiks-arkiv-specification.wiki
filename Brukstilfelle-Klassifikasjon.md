@@ -12,7 +12,8 @@ Registeret er et github repository hvor man kan gjøre endringer via pull-reques
 Registeret ligger i repositoriet **fiks-plan-specification-docs** som man finner [her](https://github.com/ks-no/fiks-plan-specification-docs).
 
 
-### Eksempel
+### Eksempler
+#### Eksempel 1 : Elevmappe
 
 Eksempel for arkivering av `saksmappe` med 4 stk `klassifikasjon` knyttet til `system` "Klientsystem X" og `regel` med id "regel1":
 
@@ -47,7 +48,7 @@ Eksempel for arkivering av `saksmappe` med 4 stk `klassifikasjon` knyttet til `s
 </mappe>
 ```
 
-#### Forklaring til eksempel - system, regel og klassifikasjonssystemID
+##### Forklaring til eksempel 1 - system, regel og klassifikasjonssystemID
 `System` er en entydig definisjon av en klient på tvers av alle mulige klienter som benytter Fiks Arkiv. 
 System vil normalt være det samme som produktnavnet til klienten.
 

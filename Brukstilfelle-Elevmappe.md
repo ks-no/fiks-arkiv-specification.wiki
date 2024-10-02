@@ -1,9 +1,10 @@
 # Elevmappe
 
 
-Kommunikasjon mellom fagysystem og arkiv vha Fiks Arkiv protokollen.
+Kommunikasjon mellom fagysystem som har elevmappe og arkiv vha Fiks Arkiv protokollen.
 
-Merk at Fiks-Protokoll/Fiks-IO er utelatt i modellen for å forenkle den. Den er meldingssystem som ligger mellom søknadssystem og arkivsystem.
+Merk at Fiks-Protokoll/Fiks-IO er utelatt i diagrammene for å forenkle dem. 
+Fiks Protokoll/Fiks-IO er meldingssystem som ligger mellom søknadssystem og arkivsystem.
 Alle meldinger vil gå via Fiks-Protokoll.
 
 ## Meldingsutveksling
