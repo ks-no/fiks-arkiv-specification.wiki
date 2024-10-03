@@ -1,6 +1,5 @@
-<div><img alt="KS Digital logo" width="50" height="50" src="KSDigital.png">&nbsp;<span style="font-size: 50pt; font-weight: bold;">Fiks Arkiv - v1</span></div>
 
-# Fiks Arkiv
+# ![](KSDigital25.png) Fiks Arkiv - v1
 
 1. [Hva er Fiks Arkiv?](#hva-er-fiks-arkiv)
 2. [Spesifikasjonen](#spesifikasjonen)
