@@ -1,13 +1,21 @@
 # Elevmappe
 
-
-Kommunikasjon mellom fagysystem som har elevmappe og arkiv vha Fiks Arkiv protokollen.
+Brukstilfellet viser hvordan kommunikasjon mellom fagysystem som har elevmappe og arkiv kan gjøres vha Fiks Arkiv protokollen.
 
 Merk at Fiks-Protokoll/Fiks-IO er utelatt i diagrammene for å forenkle dem. 
 Fiks Protokoll/Fiks-IO er meldingssystem som ligger mellom søknadssystem og arkivsystem.
 Alle meldinger vil gå via Fiks-Protokoll.
 
+## Kodeeksempler
+
+Det er laget et [integrasjonstest prosjekt](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/tree/main) for .NET som verifiserer diverse brukstilfeller.
+Det ønskes enda flere bidrag til eksempler i dette prosjektet.
+
+- [Integrasjonstester for Elevmappe](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/blob/main/KS.Fiks.Arkiv.Integration.Tests/Tests/Brukstilfeller/Elevmappe/OpprettSaksmappeOgJournalpostForElevmappe.cs)
+
 ## Meldingsutveksling
+
+Her følger forskjellige måter man kan gjøre meldingsutvekslingen for å arkivere elevmapper og journalposter.
 
 ### Alternativ 1 - Opprett med saksmappe
 
