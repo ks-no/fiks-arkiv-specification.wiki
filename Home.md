@@ -1,4 +1,13 @@
-# Wiki for Fiks Arkiv V1
+<div style="font-size: 30pt; font-weight: bold "><img alt="KS Digital logo" width="30" height="30" src="KSDigital.png"><span>Fiks Arkiv - v1</span></div>
+
+1. [Hva er Fiks Arkiv?](#hva-er-fiks-arkiv)
+2. [Spesifikasjonen](#spesifikasjonen)
+3. [Dokumentasjon](#dokumentasjon)
+4. [Hovedobjektene i Fiks Arkiv](#hovedobjektene-i-fiks-arkiv)
+5. [Asynkron meldingsutveksling](#asynkron-meldingsutveksling)
+6. [Meldingstyper og skjema](#meldingstyper-og-skjema)
+
+## Hva er Fiks Arkiv?
 
 Fiks Arkiv er en modernisering av GI Arkiv 1.1 og det nye grensesnittet som anbefales brukt når kommunen skal sette opp kommunikasjonen mellom et fagsystem og en arkivløsning.
 
@@ -8,7 +17,7 @@ Grensesnittet støtter en rekke ulike behov som saksbehandler i et fagsystem vil
 
 Datamodellen for Fiks Arkiv baserer seg på Noark 5, men er en egen standard. Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden)
 
-## Kontrakter og meldingstyper for Fiks Arkiv
+## Spesifikasjonen
 
 Skjema og andre definisjoner for denne protokollen ligger i github prosjektet [fiks-arkiv-specification]() som denne Wikien også henger sammen med. 
 
@@ -41,7 +50,7 @@ Der finner man også flere lenker til Github prosjekter som kan være relevante.
 * ### [Fiks Protokoll (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/)
 * ### [Fiks Arkiv (developers.fiks.ks.no)](https://developers.fiks.ks.no/tjenester/fiksprotokoll/arkiv/)
 
-## Andre kilder til dokumentasjon
+### Andre kilder til dokumentasjon
 
 Hos arkivverket finner man også nyttige ressurser som dokumenterer f.eks. Noark standarden og forklaring på ord og begreper.
 
@@ -80,7 +89,7 @@ Noarks datamodell er hierarkisk med fire nivåer over mappe. Disse inngår dels 
 
 **Klasse** er selve arkivkoden som i et eiendomsarkiv normalt er gårdsnummer/bruksnummer, evt. kommunenummer-gårdsnummer/bruksnummer. I et emne-/funksjonsordnet arkiv kan det være en kode som A40, 001 eller 2.5.13. En saksmappe vil normalt ha en primær klasse som inngår i hierarkiet, men kan også ha sekundære klasser. I GeoIntegrasjon brukes objektet klasse knyttet til (saks-)mappe som inneholder informasjon om både klassifikasjonssystemet og klassen. Mappen kan ha flere klasser. Den første er da den primære og er den som styrer ordningen inn i arkivdelen, men de øvrige er tilleggsinformasjon.
 
-## Valgt infrastruktur
+## Asynkron meldingsutveksling
 
 Fiks Arkiv baserer seg på asynkron meldingsutveksling via Fiks Protokoll plattformen. Dette vil si at avsender ikke kan forvente at det vil utføres en handling på bakgrunn av sendt melding med det samme, men at handlingen vil skje en gang i fremtiden.
 
@@ -133,7 +142,6 @@ Protokollen Fiks Arkiv har et gitt antall meldingstyper som støttes.
 Alle meldinger som har en xml-payload som er standardisert innenfor protokollen har et tilhørende skjema med eventuelle fellesskjema som inneholder felles datatyper.
 
 [Les mer om meldingstypene her.](Meldingstyper)
-
 
 
 Skjema som tilhører en meldingstype sin payload har tilsvarende navn som meldingstypen.
