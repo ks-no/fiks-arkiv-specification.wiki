@@ -5,8 +5,9 @@
 2. [Spesifikasjonen](#spesifikasjonen)
 3. [Dokumentasjon](#dokumentasjon)
 4. [Hovedobjektene i Fiks Arkiv](#hovedobjektene-i-fiks-arkiv)
-5. [Asynkron meldingsutveksling](#asynkron-meldingsutveksling)
-6. [Meldingstyper og skjema](#meldingstyper-og-skjema)
+5. [Øvrige hovedobjekter i Noark5](#øvrige-hovedobjekter-i-noark-5)
+6. [Asynkron meldingsutveksling](#asynkron-meldingsutveksling)
+7. [Meldingstyper og skjema](#meldingstyper-og-skjema)
 
 ## Hva er Fiks Arkiv?
 
