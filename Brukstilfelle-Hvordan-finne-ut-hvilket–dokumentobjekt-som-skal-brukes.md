@@ -7,6 +7,7 @@ Det kan ligge flere dokumentobjekt på en dokumentbeskrivelse. Hvilken av dem so
 
 ### Felt benyttet i utplukket:
 `versjonsnummer` Eldste versjon av dokumentet har versjon 1.
+
 `variantformat` De vanligste formatene er P for produksjonsformat (ofte Word), A for arkivformat (ofte PDF) og O for offentlig sladdet variant
 
 ### Use-cases
