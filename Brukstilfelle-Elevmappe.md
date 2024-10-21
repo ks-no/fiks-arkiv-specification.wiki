@@ -9,7 +9,8 @@ Alle meldinger vil gå via Fiks-Protokoll.
 ## Kodeeksempler
 
 Det er laget et [integrasjonstest prosjekt](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/tree/main) for .NET som verifiserer diverse brukstilfeller.
-Det ønskes enda flere bidrag til eksempler i dette prosjektet.
+
+Integrasjonstestene bygger opp en arkivmelding som inneholder `saksmappe` med `journalpost` og `dokumentbeskrivelse` + `dokumentobjekt` + vedlegg.
 
 - [Integrasjonstester for Elevmappe](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/blob/main/KS.Fiks.Arkiv.Integration.Tests/Tests/Brukstilfeller/Elevmappe/OpprettSaksmappeOgJournalpostForElevmappe.cs)
 
