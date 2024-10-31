@@ -2,22 +2,9 @@
 Meldingstype: `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering`
 
 ## Formål 
-Kvittering for opprettet objekter i arkivet etter mottat `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett` melding. 
-Se 
+Kvittering for opprettet objekter i arkivet etter mottat `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett` melding.
 
-## Skjema
+## Skjema og objekter
 
 [no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering.xsd)
-
-## Model
-
-Generert PlantUML model fra xsd skjema `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering.xsd`
-
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/opprett/kvittering.svg)
-
-
-Generert PlantUML model fra xsd felles skjema [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd) som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering.xsd` for datatyper.
-
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
-For å se hele bildet i full størrelse gå direkte her til [SVG-filen for metadatakatalog](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
 

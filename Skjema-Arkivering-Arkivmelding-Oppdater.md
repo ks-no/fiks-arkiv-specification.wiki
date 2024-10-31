@@ -21,11 +21,25 @@ Det er også mulig å oppdatere underobjekter som `kryssreferanse`, `punkt` og `
 
 Se gjerne også oppslag på datatyper og objekter arvet fra Noark hos Arkivverket [her](http://arkivverket.metakat.no/) eller forklaringer for ["ord og begreper"](https://www.arkivverket.no/forvaltning-og-utvikling/ord-og-begreper).
 
-**Diagram**
+**Diagram - objektene**
 
 Dette diagrammet viser en oversikt over objektene i meldingstypen og er generert til PlantUML fra xsd skjema.
 
 ![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/oppdater.svg)
+
+**Diagram - objektene med releasjoner**
+
+Dette diagrammet viser en oversikt over objektene i meldingstypen med relasjoner. Diagrammet er delvis generert fra xsd skjema og lagt på relasjoner.
+
+Relasjoner vises som -- linjer, mens "extension" fra et objekt til et annet vises som hele linjer.
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/oppdater-relations.svg)
+
+[**Metadatakatalog**](Skjema-Metadatakatalog.md)
+
+Skjema inkluderer og bruker objekter i  [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd).
+
+Les mer og se diagram for metadatakatalog [her](Skjema-Metadatakatalog.md).
 
 
 

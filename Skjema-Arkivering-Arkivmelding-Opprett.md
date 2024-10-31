@@ -1,12 +1,15 @@
-# Arkivmelding opprett
-
-_Dokumentasjonen er under arbeid_
+# Arkivmelding opprett - skjema og objekter
 
 **Meldingstype**
 
 `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett`
 
-Meldinger sendt med den meldingstypen skal være i henhold til dette skjema
+**Forventede svarmeldinger**
+
+`no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.mottatt`
+`no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.kvittering`
+
+Meldinger sendt med den meldingstypen skal være i henhold til følgende skjema
 
 **Skjema**
 
@@ -22,11 +25,25 @@ Oppdatering eller endring på et arkivert objekt gjøres ved egen meldingstype.
 
 Se gjerne også oppslag på datatyper og objekter arvet fra Noark hos Arkivverket [her](http://arkivverket.metakat.no/) eller forklaringer for ["ord og begreper"](https://www.arkivverket.no/forvaltning-og-utvikling/ord-og-begreper).
 
-**Diagram**
+**Diagram - objektene**
 
 Dette diagrammet viser en oversikt over objektene i meldingstypen og er generert til PlantUML fra xsd skjema.
 
 ![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/opprett.svg)
+
+**Diagram - objektene med relasjoner**
+
+Dette diagrammet viser en oversikt over objektene i meldingstypen med relasjoner. Diagrammet er delvis generert fra xsd skjema og lagt på relasjoner.
+
+Relasjoner vises som -- linjer, mens "extension" fra et objekt til et annet vises som hele linjer.
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/opprett-relations.svg)
+
+[**Metadatakatalog**](Skjema-Metadatakatalog.md)
+
+Skjema inkluderer og bruker objekter i  [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd).
+
+Les mer og se diagram for metadatakatalog [her](Skjema-Metadatakatalog.md).
 
 
 ## Innhold
