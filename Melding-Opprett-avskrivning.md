@@ -1,22 +1,25 @@
 # Opprett avskrivning
-Meldingstype `no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett`
+**Meldingstype:**
+
+`no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett`
+
+**Forventede svarmeldinger:**
+
+`no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.mottatt`
+`no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.kvittering`
+
 
 ## Formål 
 Opprette avskrivning
 
-## Skjema
+## Skjema og objekter
 
 [no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd)
 
-## Model
+### Datatyper og objekter i skjema
 
-Generert PlantUML model fra xsd skjema `no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd`
+Dokumentasjon med diagrammer for datatypene og objektene som brukes i meldingen og skjemaet `no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd` og det inkluderte skjemaet `metadatakatalog.xsd` finnes på følgende sider:
 
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/avskrivning/opprett.svg)
+### [Opprett Avskrivning - no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd](Skjema-Arkivering-Avskrivning-Opprett)
 
-
-Generert PlantUML model fra xsd felles skjema [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd) som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd` for datatyper.
-
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
-For å se hele bildet i full størrelse gå direkte her til [SVG-filen for metadatakatalog](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
-
+### [Metadatakatalog - metadatakatalog.xsd](Skjema-Datatyper-Metadatakatalog)

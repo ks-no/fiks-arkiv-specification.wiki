@@ -16,6 +16,29 @@ Meldinger sendt med den meldingstypen skal være i henhold til dette skjema
 
 Brukes når man skal opprette en avskrivning.
 
+**Diagram - objektene**
+
+Generert PlantUML model fra xsd skjema `no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd`
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/avskrivning/opprett.svg)
+
+**Diagram - objektene med relasjoner**
+
+Dette diagrammet viser en oversikt over objektene i meldingstypen med relasjoner. Diagrammet er delvis generert fra xsd skjema og lagt på relasjoner.
+
+Relasjoner vises som -- linjer, mens "extension" fra et objekt til et annet vises som hele linjer.
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/avskrivning/opprett-relations.svg)
+
+
+[**Metadatakatalog**](Skjema-Metadatakatalog.md)
+
+Skjema inkluderer og bruker objekter i  [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd).
+
+Les mer og se diagram for metadatakatalog [her](Skjema-Metadatakatalog.md).
+
+
+
 ## Innhold
 
 ---
