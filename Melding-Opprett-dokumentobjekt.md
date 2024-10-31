@@ -1,26 +1,27 @@
 # Opprett dokumentobjekt
-Meldingstype: `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett`
+
+**Meldingstype:**
+
+`no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett`
+
+**Forventede svarmeldinger:**
+
+`no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.mottatt`
+`no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering`
 
 ## Formål 
-Opprette dokumentobjekt
+Opprette dokumentobjekt og med dette tilhørende "vedlegg" i meldingens payload.
 
-## Skjema
+## Skjema og objekter
 
 [no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.xsd)
 
-## Model
+## Datatyper og objekter i skjema
 
-Generert PlantUML model fra xsd skjema `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.xsd`
+Skjema for opprett Dokumentobjekt bruker datatyper fra opprett Arkivmelding og Metadatakatalog.
 
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/dokumentobjekt/opprett.svg)
+### [Opprett Dokumentobjekt - no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd](Skjema-Arkivering-Dokumentobjekt-Opprett)
 
+### [Opprett Arkivmelding - no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd](Skjema-Arkivering-Arkivmelding-Opprett)
 
-Generert PlantUML model fra xsd felles skjema [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd) som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.xsd` for datatyper.
-
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
-For å se hele bildet i full størrelse gå direkte her til [SVG-filen for metadatakatalog](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
-
-Generert PlantUML model fra xsd felles skjema `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.xsd` for datatypen `dokumentobjekt`.
-
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/opprett.svg)
-For å se hele bildet i full størrelse gå direkte her til [SVG-filen for arkivmelding-opprett](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/no/ks/fiks/arkiv/v1/arkivering/arkivmelding/opprett.svg)
+### [Metadatakatalog - metadatakatalog.xsd](Skjema-Datatyper-Metadatakatalog)

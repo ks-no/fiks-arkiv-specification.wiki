@@ -14,6 +14,8 @@ Opprette avskrivning
 
 ## Skjema og objekter
 
+**Skjema:**
+
 [no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.arkivering.avskrivning.opprett.xsd)
 
 ### Datatyper og objekter i skjema
