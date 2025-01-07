@@ -1,5 +1,13 @@
 # Kvittering for opprett dokumentobjekt
-Meldingstype: `no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering`
+
+**Meldingstype:** 
+
+`no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering`
+
+**Svar på melding:**
+
+`no.ks.fiks.arkiv.v1.arkivering.dokumentobjekt.opprett.kvittering`
+
 
 ## Formål 
 Kvittering for opprettet dokumentobjekt
