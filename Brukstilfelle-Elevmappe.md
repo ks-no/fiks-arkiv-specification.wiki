@@ -12,7 +12,7 @@ Det er laget et [integrasjonstest prosjekt](https://github.com/ks-no/fiks-arkiv-
 
 Integrasjonstestene bygger opp en arkivmelding som inneholder `saksmappe` med `journalpost` og `dokumentbeskrivelse` + `dokumentobjekt` + vedlegg.
 
-- [Integrasjonstester for Elevmappe](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/blob/main/KS.Fiks.Arkiv.Integration.Tests/Tests/Brukstilfeller/Elevmappe/OpprettSaksmappeOgJournalpostForElevmappe.cs)
+- [Integrasjonstester for Elevmappe](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/tree/main/KS.Fiks.Arkiv.Integration.Tests/Tests/Brukstilfeller/Elevmappe)
 
 ## Meldingsutveksling
 

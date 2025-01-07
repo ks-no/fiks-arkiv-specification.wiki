@@ -5,9 +5,18 @@ Kommunikasjon mellom søknadssystem og arkiv vha Fiks Arkiv protokollen.
 Merk at Fiks-Protokoll/Fiks-IO er utelatt i modellen for å forenkle den. Den er meldingssystem som ligger mellom søknadssystem og arkivsystem.
 Alle meldinger vil gå via Fiks-Protokoll.
 
+## Kodeeksempler
+
+Det er laget et [integrasjonstest prosjekt](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/tree/main) for .NET som verifiserer diverse brukstilfeller.
+
+Integrasjonstestene bygger opp arkivmeldinger som inneholder `saksmappe`, `journalpost` og `dokumentbeskrivelse` + `dokumentobjekt` + vedlegg.
+
+- [Integrasjonstester for Søknadssystem](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/tree/main/KS.Fiks.Arkiv.Integration.Tests/Tests/Brukstilfeller/Rekruttering)
+
+
 ## Meldingsutveksling
 
-Denne meldingsutvekslingen viser hvordan man som søknadssystem skal arkivere gjennom en søknadsprosess, fra søknadsprosess starter til den avsluttes.
+Denne meldingsutvekslingen viser hvordan man som søknadssystem kan arkivere gjennom en søknadsprosess, fra søknadsprosess starter til den avsluttes.
 Dette gjelder søknadssystemer hvor det er søknadsfrister.
 Anbefalingen er at søknadsprosesser med søknader som eventuelt endres forblir i søknadssystem til prosjektet avsluttes, som f.eks. søknadsfrist har utgått.
 
