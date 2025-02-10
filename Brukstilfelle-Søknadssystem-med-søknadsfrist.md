@@ -11,7 +11,7 @@ Det er laget et [integrasjonstest prosjekt](https://github.com/ks-no/fiks-arkiv-
 
 Integrasjonstestene bygger opp arkivmeldinger som inneholder `saksmappe`, `journalpost` og `dokumentbeskrivelse` + `dokumentobjekt` + vedlegg.
 
-- [Integrasjonstester for Søknadssystem](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/tree/main/KS.Fiks.Arkiv.Integration.Tests/Tests/Brukstilfeller/Rekruttering)
+- [Integrasjonstester for Søknadssystem](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/tree/main/KS.Fiks.Arkiv.Integration.Tests/Tests/Brukstilfeller/Soeknadssystem)
 
 
 ## Meldingsutveksling
