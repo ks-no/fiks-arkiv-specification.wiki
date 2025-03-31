@@ -1,4 +1,4 @@
-# Soek etter eiendomsopplysninger
+# Søk etter eiendomsopplysninger vha matrikkel
 
 Brukstilfellet viser hvordan man kan søke etter eiendomsopplysninger ved hjelp av matrikkel.
 
