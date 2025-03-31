@@ -17,3 +17,4 @@ F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan 
 ## [Endring fra arkiv tilbake til fagsystem - "synkronisering"](Brukstilfelle-Endring-fra-arkiv-tilbake-til-fagsystem)
 ## [Delt data mellom klientsystemer](Brukstilfelle-Delt-data-mellom-klientsystemer)
 ## [Flere konsumenter i et system](Brukstilfelle-Flere-konsumenter-i-et-system)
+## [Søk etter eiendomsopplysninger vha Matrikkel](Brukstilfelle-Soek-Eiendomsopplysninger)
