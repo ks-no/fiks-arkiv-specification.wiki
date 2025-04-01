@@ -14,7 +14,10 @@ Alle meldinger vil gå via Fiks-Protokoll.
 
 Det er laget et [integrasjonstest prosjekt](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/tree/main) for .NET som viser diverse brukstilfeller.
 
-Det kommer integrasjonstester der for dette også snart.
+Denne integrasjonstesten viser et enkelt utgangspunkt for å gjøre et søk etter saksmapper med matrikkel for deretter å hente saksmappe.
+
+[Søk integrasjonstest](https://github.com/ks-no/fiks-arkiv-integration-tests-dotnet/blob/main/KS.Fiks.Arkiv.Integration.Tests/Tests/Brukstilfeller/SoekEtterEiendom/
+)
 
 ## Meldingsutveksling
 
