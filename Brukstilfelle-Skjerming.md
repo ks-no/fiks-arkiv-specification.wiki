@@ -5,7 +5,9 @@
 Som klientsystem trenger jeg å være trygg på at skjerming blir korrekt, helst uten å måtte konfigurere for lokale oppsett hos det enkelte arkiv for skjerming, og måtte sette atributtene korrekt selv.
 
 ### Regel
-Skjerming kan settes av arkivsystem ved hjelp av `regel` og `system`. Klientsystem har da avtalt med arkivsystem hvordan `regel` skal sette skjerming.
+Skjerming kan settes av arkivsystem ved hjelp av `regel` og `system`. 
+Klientsystem har da avtalt med arkivsystem hvordan `regel` skal sette skjerming.
+For de fleste formål vil dette være hensiktsmessig.
 
 Les mer om regel i [Brukstilfelle - Regel](Brukstilfelle-Regel.md)
 
