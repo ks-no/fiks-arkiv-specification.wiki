@@ -12,7 +12,11 @@ For de fleste formål vil dette være hensiktsmessig.
 Les mer om regel i [Brukstilfelle - Regel](Brukstilfelle-Regel.md)
 
 ### Skjerming i arkivmelding
-Man kan også sette skjerming selv i arkivmelding, eventuelt også overstyre det som er satt i `regel`
+Man kan også sette skjerming selv i arkivmelding, eventuelt også overstyre det som er satt i `regel`.
+
+Man må spesifisere **hva** som skal skjermes.
+
+TODO eksempler
 
 #### Eksempel - Opprette skjermet saksmappe uten bruk av regel
 Eksempel hvor man setter skjerming selv. Eksempel hentet fra fagsystemet _motorferdsel.no_.
