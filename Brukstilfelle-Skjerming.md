@@ -14,7 +14,7 @@ Les mer om regel i [Brukstilfelle - Regel](Brukstilfelle-Regel.md)
 ### Skjerming i arkivmelding
 Man kan også sette skjerming selv i arkivmelding, eventuelt også overstyre det som er satt i `regel`.
 
-Man må spesifisere **hva** som skal skjermes.
+Man må spesifisere **hva** som skal skjermes og **hvorfor**.
 
 TODO eksempler
 
