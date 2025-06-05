@@ -170,6 +170,9 @@ Oppdatering støtter **ikke** bruk av `regel`.
 
 #### Eksempel - Oppdatere til skjermet journalpost
 
+Dette er eksempler. For korrekte koder, ta kontakt med arkivet i den enkelte kommune.
+
+
 ```
 TODO
 ```
