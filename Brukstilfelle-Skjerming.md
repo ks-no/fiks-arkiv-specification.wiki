@@ -16,8 +16,6 @@ Man kan også sette skjerming selv i arkivmelding, eventuelt også overstyre det
 
 Man må spesifisere **hva** som skal skjermes og **hvorfor**.
 
-TODO eksempler
-
 #### Variasjon
 Det vil kunne være variasjon av hvilke koder som støttes av arkivene.
 
