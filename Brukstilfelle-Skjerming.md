@@ -18,6 +18,9 @@ Man må spesifisere **hva** som skal skjermes og **hvorfor**.
 
 TODO eksempler
 
+#### Variasjon
+Det vil kunne være variasjon av hvilke koder som støttes av arkivene.
+
 #### Eksempel - Opprette skjermet saksmappe uten bruk av regel
 Eksempel hvor man setter skjerming selv. Eksempel hentet fra fagsystemet _motorferdsel.no_.
 
@@ -169,14 +172,58 @@ arkiv/metadatakatalog/v1">F</kode>
 ```
 
 ## Oppdatering
-Man kan også sette skjerming ved oppdatering.
+Man kan også slette skjerming og sette skjerming ved oppdatering.
 Oppdatering støtter **ikke** bruk av `regel`.
 
-#### Eksempel - Oppdatere til skjermet journalpost
+#### Eksempel - Slette en skjerming på eksisterende saksmappe
+Merk at man bruker i dette tilfellet`referanseTilMappe` med kjent `referanseEksternNoekkel` for å identifisere saksmappe som skal oppdateres.
+```
+<?xml version="1.0" encoding="utf-8"?>
+
+<arkivmeldingOppdatering
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+        xmlns="https://ks-no.github.io/standarder/fiks-protokoll/fiks-arkiv/arkivmelding/oppdater/v1">
+    <mappeOppdateringer xsi:type="saksmappeOppdatering">
+        <referanseTilMappe>
+            <referanseEksternNoekkel
+                    xmlns="https://ks-no.github.io/standarder/fiks-protokoll/fiks-arkiv/metadatakatalog/v1">
+                <fagsystem>motorferdsel.no</fagsystem>
+                <noekkel>1-skjerming-som-med-ny-nøkkel</noekkel>
+            </referanseEksternNoekkel>
+        </referanseTilMappe>
+        <skjermingOppdateringer>
+            <slett>true</slett>
+        </skjermingOppdateringer>
+    </mappeOppdateringer>
+</arkivmeldingOppdatering>
+```
+
+
+#### Eksempel - Opprette en skjerming på eksisterende saksmappe
+Merk at man bruker i dette tilfellet`referanseTilMappe` med kjent `referanseEksternNoekkel` for å identifisere saksmappe som skal oppdateres.
 
 Dette er eksempler. For korrekte koder, ta kontakt med arkivet i den enkelte kommune.
 
 
 ```
-TODO
+<?xml version="1.0" encoding="utf-8"?>
+<arkivmeldingOppdatering xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="https://ks-no.github.io/standarder/fiks-protokoll/fiks-arkiv/arkivmelding/oppdater/v1">
+    <mappeOppdateringer xsi:type="saksmappeOppdatering">
+        <referanseTilMappe>
+            <referanseEksternNoekkel xmlns="https://ks-no.github.io/standarder/fiks-protokoll/fiks-arkiv/metadatakatalog/v1">
+                <fagsystem>motorferdsel.no</fagsystem>
+                <noekkel>1-skjerming-som-med-ny-nøkkel</noekkel>
+            </referanseEksternNoekkel>
+        </referanseTilMappe>
+        <skjermingOppdateringer>
+            <oppdatering>
+                <tilgangsrestriksjon>
+                    <kode xmlns="https://ks-no.github.io/standarder/fiks-protokoll/fiks-arkiv/metadatakatalog/v1">11</kode>
+                </tilgangsrestriksjon>
+                <skjermingshjemmel>Offentliglova, taushetsplikt §13</skjermingshjemmel>
+            </oppdatering>
+        </skjermingOppdateringer>
+    </mappeOppdateringer>
+</arkivmeldingOppdatering>
 ```
