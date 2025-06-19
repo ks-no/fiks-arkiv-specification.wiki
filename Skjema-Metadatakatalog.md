@@ -11,12 +11,11 @@ Metadatakatalog er ikke en egen meldingstype, men den er importert og brukt i de
 
 **Diagram - metadatakatalog**
 
-Under vises en generert PlantUML model fra xsd felles skjema [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd) som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` for datatyper.
+Under finner man lenke en generert PlantUML model fra xsd felles skjema [metadatakatalog.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/metadatakatalog.xsd) som er inkludert og brukes i `no.ks.fiks.arkiv.v1.arkivering.arkivmelding.opprett.xsd` for datatyper.
 
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog-prettier.svg)
-For å se hele bildet i full størrelse gå direkte her til [SVG-filen for metadatakatalog](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
+Diagrammet er så stort at vi ikke inkluderer det direkte her.
 
-For å se hele bildet i full størrelse gå direkte her til [SVG-filen for metadatakatalog](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
+For å se hele bildet i full størrelse kan finne det her: [SVG-filen for metadatakatalog](https://raw.githubusercontent.com/ks-no/fiks-arkiv-specification/main/Dokumentasjon/V1/SchemaModels/metadatakatalog.svg)
 
 
 **Definisjon**
@@ -3748,6 +3747,7 @@ Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 ###### M322
 
 #### Definisjon
+Landkode i henhold til ISO 3166
 
 #### Arkivenhet
 
@@ -3756,9 +3756,11 @@ Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
 #### Arv
 
 #### Betingelser
+Kode-verdi skal inneholde to-bokstavs kode i hht ISO 3166
 
 #### Kommentarer
-Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0
+Feltet ble opprettet i metadatakatalog som en del av GI Arkiv 2.0.
+Ble så endret i Fiks Arkiv v1 til å være et kode objekt.
 
 ---
 
