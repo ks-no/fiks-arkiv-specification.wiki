@@ -8,6 +8,12 @@ Søk i arkiv
 
 [no.ks.fiks.arkiv.v1.innsyn.sok.xsd](https://github.com/ks-no/fiks-arkiv-specification/blob/main/Schema/V1/no.ks.fiks.arkiv.v1.innsyn.sok.xsd)
 
+### Bruk
+Oppbyggingen av søket gjør at man kan lage et søk som spør om verdier på samme underobjekt.
+I disse tilfellene blir søket et 'AND' søk (som i SQL.
+Eksempelvis:
+Hvis flere felt fra samme underobjekt er angitt, skal disse tilhøre samme objekt (d.v.s. at søk etter sak med klasse.klassifikasjonssystem/FE, klasse.klasseID/123 gir saker med klasse FE/123, men ikke saker med klassene FE/2 og FA/123).
+
 ## Model
 
 Generert PlantUML model fra xsd skjema `no.ks.fiks.arkiv.v1.innsyn.sok.xsd`
