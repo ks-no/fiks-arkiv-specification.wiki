@@ -10,7 +10,7 @@ Søk i arkiv
 
 ### Bruk
 Oppbyggingen av søket gjør at man kan lage et søk som spør om verdier på samme underobjekt.
-I disse tilfellene blir søket et 'AND' søk (som i SQL.
+I disse tilfellene blir søket et 'AND' søk (som i SQL).
 
 Eksempelvis:
 
