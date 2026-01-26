@@ -18,3 +18,4 @@ F.eks. ["Bruk av 'Regel' ved arkivering"](Brukstilfelle-Regel.md) viser hvordan 
 ## [Delt data mellom klientsystemer](Brukstilfelle-Delt-data-mellom-klientsystemer)
 ## [Flere konsumenter i et system](Brukstilfelle-Flere-konsumenter-i-et-system)
 ## [Søk etter eiendomsopplysninger vha Matrikkel](Brukstilfelle-Soek-Eiendomsopplysninger)
+## [Bruk av virksomhetsspesifikke metadata](Brukstilfelle-Virksomhetsspesifikke-metadata)
