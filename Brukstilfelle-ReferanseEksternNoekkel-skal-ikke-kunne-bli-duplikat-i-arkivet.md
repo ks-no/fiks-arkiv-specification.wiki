@@ -24,4 +24,9 @@ Sekvensen under viser et eksempel på hvordan man kan sende inn arkivmeldinger m
 
 [Brukstilfelle: Saksmappe med journalpost](Brukstilfelle-Saksmappe-med-journalpost)
 
+### GitHub issues
+
+- https://github.com/ks-no/fiks-arkiv-specification/issues/289
+- https://github.com/ks-no/fiks-arkiv-specification/issues/290
+
 
