@@ -20,8 +20,8 @@ Sekvensen under viser et eksempel på hvordan man kan sende inn arkivmeldinger m
 
 ## Referanser
 
-[Brukstilfelle: Arkivering med eksisterende eksternNoekkel](Brukstilfelle-Arkivering-med-eksisterende-eksternNoekkel.md)
+[Brukstilfelle: Arkivering med eksisterende eksternNoekkel](Brukstilfelle-Arkivering-med-eksisterende-eksternNoekkel)
 
-[Brukstilfelle: Saksmappe med journalpost](Brukstilfelle-Saksmappe-med-journalpost.md)
+[Brukstilfelle: Saksmappe med journalpost](Brukstilfelle-Saksmappe-med-journalpost)
 
 
